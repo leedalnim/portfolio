@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import profileImg from './assets/profile.png';
 import { store, isDemo } from './store.js';
 
 export default function Login({ onError, toast }) {
@@ -21,7 +22,7 @@ export default function Login({ onError, toast }) {
   return (
     <div className="login">
       <form className="login-card" onSubmit={submit}>
-        <span className="brand-mark lg">L</span>
+        <span className="brand-mark lg"><img src={profileImg} alt="" /></span>
         <h1>포트폴리오 관리자</h1>
         <p className="muted">{isDemo ? '데모 모드예요. 아무 이메일로나 들어가 볼 수 있어요.' : '등록된 관리자 계정으로 로그인해 주세요.'}</p>
         <label className="field">

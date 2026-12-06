@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import profileImg from './assets/profile.png';
 import { store, isDemo, KINDS } from './store.js';
 import Login from './Login.jsx';
 import ProjectList from './ProjectList.jsx';
@@ -135,7 +136,7 @@ export default function App() {
     <div className="shell">
       <aside className="side">
         <div className="brand">
-          <span className="brand-mark">L</span>
+          <span className="brand-mark"><img src={profileImg} alt="" /></span>
           <div>
             <strong>leedalnim</strong>
             <span>포트폴리오 관리자</span>
