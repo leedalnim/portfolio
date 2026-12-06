@@ -482,7 +482,16 @@
   autoScroll();
 
   /* ---------- 방문 기록 (통계용) ----------
-     관리자로 로그인한 브라우저는 빼고, 페이지를 열 때마다 한 번 보낸다. 쿠키·IP는 쓰지 않는다. */
+     관리자로 로그인한 브라우저는 빼고, 페이지를 열 때마다 한 번 보낸다. 쿠키·IP는 쓰지 않는다.
+     주소 끝에 ?me 를 붙여 한 번 열면 그 기기는 앞으로 기록하지 않는다 (휴대폰·회사 PC용). */
+  try {
+    const q = new URLSearchParams(location.search);
+    if (q.has('me')) {
+      localStorage.setItem('pf-no-track', '1');
+      q.delete('me');
+      history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+    }
+  } catch {}
   function track(data) {
     if (!S.track) return;
     try { if (localStorage.getItem('pf-no-track')) return; } catch {}
