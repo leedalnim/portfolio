@@ -504,10 +504,10 @@ html.fv-open{overflow:hidden}
 .nfb{position:relative;display:block;padding:0 .3em;margin:0 -.3em}
 .nfb>span{display:block;white-space:nowrap}
 .nfb>span+span{position:absolute;inset:0;padding:0 .3em}
-.nfb .l0{-webkit-mask-image:linear-gradient(90deg,#000 62%,transparent 74%);mask-image:linear-gradient(90deg,#000 62%,transparent 74%)}
-.nfb .l1{filter:blur(.018em);-webkit-mask-image:linear-gradient(90deg,transparent 60%,#000 68%,#000 73%,transparent 81%);mask-image:linear-gradient(90deg,transparent 60%,#000 68%,#000 73%,transparent 81%)}
-.nfb .l2{filter:blur(.045em);-webkit-mask-image:linear-gradient(90deg,transparent 70%,#000 78%,#000 82%,transparent 90%);mask-image:linear-gradient(90deg,transparent 70%,#000 78%,#000 82%,transparent 90%)}
-.nfb .l3{filter:blur(.085em);-webkit-mask-image:linear-gradient(90deg,transparent 80%,#000 89%);mask-image:linear-gradient(90deg,transparent 80%,#000 89%)}
+.nfb .l0{-webkit-mask-image:linear-gradient(90deg,#000 71%,transparent 81%);mask-image:linear-gradient(90deg,#000 71%,transparent 81%)}
+.nfb .l1{filter:blur(.018em);-webkit-mask-image:linear-gradient(90deg,transparent 69%,#000 76%,#000 80%,transparent 87%);mask-image:linear-gradient(90deg,transparent 69%,#000 76%,#000 80%,transparent 87%)}
+.nfb .l2{filter:blur(.045em);-webkit-mask-image:linear-gradient(90deg,transparent 77%,#000 84%,#000 87%,transparent 93%);mask-image:linear-gradient(90deg,transparent 77%,#000 84%,#000 87%,transparent 93%)}
+.nfb .l3{filter:blur(.085em);-webkit-mask-image:linear-gradient(90deg,transparent 85%,#000 93%);mask-image:linear-gradient(90deg,transparent 85%,#000 93%)}
 .nf-msg{margin:calc(36 * var(--u)) 0 0;font:600 max(18px,calc(30 * var(--u)))/1.5 var(--ko);color:var(--ink);letter-spacing:-.01em}
 .nf-btn{margin-top:calc(28 * var(--u));display:inline-flex;align-items:center;gap:.4em;background:var(--blue);color:#fff;border-radius:100px;padding:max(12px,calc(16 * var(--u))) max(26px,calc(38 * var(--u)));font:600 max(15px,calc(22 * var(--u)))/1 var(--ko);text-decoration:none;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
 .nf-btn::after{content:'→'}
