@@ -498,11 +498,18 @@ html.fv-open{overflow:hidden}
 .fv .close{flex:none;display:flex;align-items:center;gap:8px;font:600 14px/1 var(--en);color:var(--ink)}
 .fv .close:hover .x{transform:rotate(90deg);transition:transform .4s var(--ease)}
 
-/* 404: 격자·끝 블러는 그대로, 가운데 정렬 + 블러가 글자 상자 밖으로 번진 부분도 보이게 */
+/* 404: 격자 위 가운데, 끝 4를 여러 겹 블러로 자연스럽게 흐리기 */
 .hero.nf{display:flex;flex-direction:column;align-items:center;justify-content:center}
-.nf .ttl{position:relative;left:auto;top:auto;justify-content:center}
-.nf .bt .b{inset:-.25em -.4em;padding:.25em .4em;
-  -webkit-mask-image:linear-gradient(100deg,transparent 62%,#000 84%);mask-image:linear-gradient(100deg,transparent 62%,#000 84%)}
-.nf .bt .a{-webkit-mask-image:linear-gradient(100deg,#000 70%,transparent 100%);mask-image:linear-gradient(100deg,#000 70%,transparent 100%)}
-.nf .k-sub{position:relative;left:auto;top:auto;margin-top:calc(40 * var(--u));text-align:center}
-@media (max-width:1023px){.hero.nf{padding-top:0}.nf .k-sub{left:auto;right:auto}}
+.nf .nf-ttl{position:relative;left:auto;top:auto;display:block;font-size:calc(440 * var(--u));line-height:1;animation:rise 1s var(--ease) both .15s}
+.nfb{position:relative;display:block;padding:0 .3em;margin:0 -.3em}
+.nfb>span{display:block;white-space:nowrap}
+.nfb>span+span{position:absolute;inset:0;padding:0 .3em}
+.nfb .l0{-webkit-mask-image:linear-gradient(90deg,#000 62%,transparent 74%);mask-image:linear-gradient(90deg,#000 62%,transparent 74%)}
+.nfb .l1{filter:blur(.018em);-webkit-mask-image:linear-gradient(90deg,transparent 60%,#000 68%,#000 73%,transparent 81%);mask-image:linear-gradient(90deg,transparent 60%,#000 68%,#000 73%,transparent 81%)}
+.nfb .l2{filter:blur(.045em);-webkit-mask-image:linear-gradient(90deg,transparent 70%,#000 78%,#000 82%,transparent 90%);mask-image:linear-gradient(90deg,transparent 70%,#000 78%,#000 82%,transparent 90%)}
+.nfb .l3{filter:blur(.085em);-webkit-mask-image:linear-gradient(90deg,transparent 80%,#000 89%);mask-image:linear-gradient(90deg,transparent 80%,#000 89%)}
+.nf-msg{margin:calc(36 * var(--u)) 0 0;font:600 max(18px,calc(30 * var(--u)))/1.5 var(--ko);color:var(--ink);letter-spacing:-.01em}
+.nf-btn{margin-top:calc(28 * var(--u));display:inline-flex;align-items:center;gap:.4em;background:var(--blue);color:#fff;border-radius:100px;padding:max(12px,calc(16 * var(--u))) max(26px,calc(38 * var(--u)));font:600 max(15px,calc(22 * var(--u)))/1 var(--ko);text-decoration:none;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.nf-btn::after{content:'→'}
+.nf-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,47,178,.25)}
+@media (max-width:1023px){.hero.nf{padding-top:0}.nf .nf-ttl{font-size:min(34vw,200px)}}
