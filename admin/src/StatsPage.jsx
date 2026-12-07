@@ -45,9 +45,33 @@ function ChatList({ list, onDel }) {
   );
 }
 
+// 사이트를 만들며 본인이 들어간 기록이 대부분인 기간은 기본으로 빼고 본다 (기록은 지우지 않음)
+const START_KEY = 'pf-stats-start';
+const DEFAULT_START = '2026-12-08';
+const readStart = () => { try { return localStorage.getItem(START_KEY) || DEFAULT_START; } catch { return DEFAULT_START; } };
+
+function Visits({ list, title }) {
+  if (!list) return <p className="muted sm">불러오는 중…</p>;
+  if (!list.length) return <p className="muted sm">아직 다른 사이트에서 들어온 기록이 없어요.</p>;
+  return (
+    <ul className="st-visits">
+      {list.map((v) => (
+        <li key={v.key}>
+          <div className="st-vh"><b>{refName(v.ref)}</b><span className="st-meta">{fmt(v.ts)} · {v.device === 'mobile' ? '모바일' : v.device === 'tablet' ? '태블릿' : 'PC'} · {v.pages.length}페이지</span></div>
+          <p className="st-path">{v.pages.map((r) => (r.slug ? title(r.slug) : r.path === '/' ? '메인' : r.path.replace(/^\/|\/$/g, ''))).join(' → ')}</p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export default function StatsPage({ projects, onError }) {
   const today0 = kday(Date.now());
-  const [range, setRange] = useState({ from: kday(Date.now() - 29 * DAY), to: today0 });
+  const [start, setStart] = useState(readStart);
+  const [withOld, setWithOld] = useState(false);
+  const saveStart = (v) => { setStart(v); try { localStorage.setItem(START_KEY, v); } catch {} };
+  const [visits, setVisits] = useState(null);
+  const [range, setRange] = useState(() => { const f = kday(Date.now() - 29 * DAY), st = readStart(); return { from: st > f && st <= today0 ? st : f, to: today0 }; });
   const preset = (n) => setRange({ from: kday(Date.now() - (n - 1) * DAY), to: kday(Date.now()) });
   const days = Math.max(1, Math.round((new Date(range.to) - new Date(range.from)) / DAY) + 1);
   const since = new Date(range.from + 'T00:00:00+09:00').toISOString();
@@ -67,9 +91,35 @@ export default function StatsPage({ projects, onError }) {
   useEffect(() => {
     setRows(null);
     Promise.all([store.views(since, until), store.chats(since, until)])
-      .then(([v, c]) => { setRows(v); setChats(c); })
+      .then(([v, c]) => {
+        const cut = new Date(start + 'T00:00:00+09:00').getTime();
+        const keep = (r) => withOld || new Date(r.ts).getTime() >= cut;
+        setRows(v.filter(keep)); setChats(c.filter(keep));
+      })
       .catch((e) => { setRows([]); onError(e.message); });
-  }, [since, until]);
+  }, [since, until, start, withOld]);
+
+  // 다른 사이트에서 들어온 방문: 기간과 상관없이 전체 기록에서, 같은 날 같은 방문자가 본 페이지를 이어서 보여 준다
+  useEffect(() => {
+    const from = new Date('2026-01-01T00:00:00+09:00').toISOString();
+    store.views(from, new Date(Date.now() + DAY).toISOString()).then((all) => {
+      const own = (r) => !r || /(^|\.)leedalnim\.github\.io$/.test(r) || r === 'localhost';
+      const groups = new Map();
+      for (const r of all) {
+        const k = kday(r.ts) + '|' + r.visitor;
+        if (!groups.has(k)) groups.set(k, []);
+        groups.get(k).push(r);
+      }
+      const out = [];
+      for (const [k, list] of groups) {
+        const first = list.find((r) => !own(r.ref));
+        if (!first) continue;
+        const pages = list.filter((r) => r.ts >= first.ts);
+        out.push({ key: k, ref: first.ref, ts: first.ts, device: first.device, pages });
+      }
+      setVisits(out.sort((a, b) => (a.ts < b.ts ? 1 : -1)));
+    }).catch(() => setVisits([]));
+  }, []);
 
   const s = useMemo(() => {
     if (!rows) return null;
@@ -111,7 +161,12 @@ export default function StatsPage({ projects, onError }) {
           <input type="date" className="st-date" value={range.to} min={range.from} max={today0} onChange={(e) => e.target.value && setRange((r) => ({ ...r, to: e.target.value }))} aria-label="종료일" />
         </div>
       </div>
-      <p className="muted sm">접속 주소(IP)는 저장하지 않고, 같은 날 같은 방문자는 한 명으로 셉니다. 관리자로 로그인한 브라우저의 방문은 빠집니다.</p>
+      <p className="muted sm">접속 주소(IP)는 저장하지 않고, 같은 날 같은 방문자는 한 명으로 셉니다. 관리자로 로그인한 브라우저와, 주소 끝에 ?me를 붙여 한 번 연 기기의 방문은 빠집니다.</p>
+      <div className="st-start">
+        <label>집계 시작일 <input type="date" className="st-date" value={start} max={today0} onChange={(e) => e.target.value && saveStart(e.target.value)} /></label>
+        <span className="muted sm">이 날짜 전 기록은 사이트를 만들며 직접 들어간 게 대부분이라 숫자에서 뺍니다. 기록은 지우지 않아요.</span>
+        <label className="st-old"><input type="checkbox" checked={withOld} onChange={(e) => setWithOld(e.target.checked)} /> 이전 기록도 포함</label>
+      </div>
       {!s ? <p className="muted">불러오는 중…</p> : (
         <>
           <div className="st-cards">
@@ -134,6 +189,10 @@ export default function StatsPage({ projects, onError }) {
             <section className="st-box"><h2>페이지</h2><Bars list={s.pages} /></section>
             <section className="st-box"><h2>기기</h2><Bars list={s.dev} /></section>
           </div>
+          <section className="st-box">
+            <h2>다른 사이트에서 들어온 방문 <span className="muted sm">전체 기간 · 최근 순 · 들어온 뒤 본 페이지까지</span></h2>
+            <Visits list={visits} title={(slug) => projects.find((p) => p.slug === slug)?.title || slug} />
+          </section>
           <section className="st-box">
             <div className="st-head">
               <h2>챗봇 질문 <span className="muted sm">기간 내 최근 {Math.min(chats.length, 5)}개</span></h2>
