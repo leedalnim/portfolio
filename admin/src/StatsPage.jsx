@@ -46,9 +46,8 @@ function ChatList({ list, onDel }) {
 }
 
 // 사이트를 만들며 본인이 들어간 기록이 대부분인 기간은 기본으로 빼고 본다 (기록은 지우지 않음)
-const START_KEY = 'pf-stats-start';
-const DEFAULT_START = '2026-12-08';
-const readStart = () => { try { return localStorage.getItem(START_KEY) || DEFAULT_START; } catch { return DEFAULT_START; } };
+const START = '2026-12-08';
+const readStart = () => START;
 
 function Visits({ list, title }) {
   if (!list) return <p className="muted sm">불러오는 중…</p>;
@@ -67,9 +66,8 @@ function Visits({ list, title }) {
 
 export default function StatsPage({ projects, onError }) {
   const today0 = kday(Date.now());
-  const [start, setStart] = useState(readStart);
+  const start = START;
   const [withOld, setWithOld] = useState(false);
-  const saveStart = (v) => { setStart(v); try { localStorage.setItem(START_KEY, v); } catch {} };
   const [visits, setVisits] = useState(null);
   const [range, setRange] = useState(() => { const f = kday(Date.now() - 29 * DAY), st = readStart(); return { from: st > f && st <= today0 ? st : f, to: today0 }; });
   const preset = (n) => setRange({ from: kday(Date.now() - (n - 1) * DAY), to: kday(Date.now()) });
@@ -150,7 +148,10 @@ export default function StatsPage({ projects, onError }) {
   return (
     <div className="page st">
       <div className="page-head">
-        <h1>통계</h1>
+        <div className="st-title">
+          <h1>통계</h1>
+          <label className="st-old"><input type="checkbox" checked={withOld} onChange={(e) => setWithOld(e.target.checked)} /> 이전 기록도 포함</label>
+        </div>
         <div className="st-range">
           {[7, 30, 90].map((n) => {
             const on = range.to === today0 && days === n;
@@ -161,12 +162,7 @@ export default function StatsPage({ projects, onError }) {
           <input type="date" className="st-date" value={range.to} min={range.from} max={today0} onChange={(e) => e.target.value && setRange((r) => ({ ...r, to: e.target.value }))} aria-label="종료일" />
         </div>
       </div>
-      <p className="muted sm">접속 주소(IP)는 저장하지 않고, 같은 날 같은 방문자는 한 명으로 셉니다. 관리자로 로그인한 브라우저와, 주소 끝에 ?me를 붙여 한 번 연 기기의 방문은 빠집니다.</p>
-      <div className="st-start">
-        <label>집계 시작일 <input type="date" className="st-date" value={start} max={today0} onChange={(e) => e.target.value && saveStart(e.target.value)} /></label>
-        <span className="muted sm">이 날짜 전 기록은 사이트를 만들며 직접 들어간 게 대부분이라 숫자에서 뺍니다. 기록은 지우지 않아요.</span>
-        <label className="st-old"><input type="checkbox" checked={withOld} onChange={(e) => setWithOld(e.target.checked)} /> 이전 기록도 포함</label>
-      </div>
+      <p className="muted sm">접속 주소(IP)는 저장하지 않고, 같은 날 같은 방문자는 한 명으로 셉니다. 관리자로 로그인한 브라우저와, 주소 끝에 ?me를 붙여 한 번 연 기기의 방문은 빠집니다. 12/7까지는 사이트를 만들며 직접 들어간 기록이라 기본으로 빼고 봅니다.</p>
       {!s ? <p className="muted">불러오는 중…</p> : (
         <>
           <div className="st-cards">

@@ -273,10 +273,10 @@ code { font: 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; back
 .st h1 { margin: 0; }
 .st-range { display: flex; gap: 6px; }
 .st-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 18px 0; }
-.st-cards > div { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; }
-.st-cards span { font-size: 12.5px; color: var(--sub); }
-.st-cards b { font-size: 28px; font-variant-numeric: tabular-nums; }
-.st-cards em { font-style: normal; font-size: 12.5px; color: var(--sub); }
+.st-cards > div { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 0; }
+.st-cards span { font-size: 12.5px; font-weight: 600; color: var(--accent); margin-bottom: 8px; }
+.st-cards b { font-size: 28px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.st-cards em { font-style: normal; font-size: 12.5px; color: var(--sub); margin-top: 2px; }
 .st-box { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-bottom: 12px; }
 .st-box h2 { margin: 0 0 14px; font-size: 15px; }
 .st-chart { display: flex; align-items: flex-end; gap: 3px; height: 160px; }
@@ -367,11 +367,10 @@ code { font: 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; back
 .lay-tip { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #111; color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 13px; display: flex; gap: 12px; align-items: center; z-index: 30; }
 .lay-tip .link { color: #fff; }
 
-.st-start { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 10px 0 0; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; font-size: 13px; }
-.st-start label { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
-.st-start .st-old { font-weight: 500; margin-left: auto; }
 .st-visits { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
 .st-visits li { padding: 10px 0; border-top: 1px solid var(--line); }
 .st-visits li:first-child { border-top: 0; padding-top: 0; }
 .st-vh { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 13.5px; }
 .st-path { margin: 4px 0 0; font-size: 12.5px; color: var(--sub); word-break: keep-all; overflow-wrap: break-word; }
+.st-title { display: flex; align-items: center; gap: 14px; }
+.st-old { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--sub); cursor: pointer; }
