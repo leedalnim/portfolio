@@ -502,6 +502,7 @@ html.fv-open{overflow:hidden}
 .hero.nf{display:flex;flex-direction:column;align-items:center;justify-content:center}
 .nf .ttl{position:relative;left:auto;top:auto;justify-content:center}
 .nf .bt .b{inset:-.25em -.4em;padding:.25em .4em;
-  -webkit-mask-image:linear-gradient(100deg,transparent 70%,#000 80%);mask-image:linear-gradient(100deg,transparent 70%,#000 80%)}
+  -webkit-mask-image:linear-gradient(100deg,transparent 62%,#000 84%);mask-image:linear-gradient(100deg,transparent 62%,#000 84%)}
+.nf .bt .a{-webkit-mask-image:linear-gradient(100deg,#000 70%,transparent 100%);mask-image:linear-gradient(100deg,#000 70%,transparent 100%)}
 .nf .k-sub{position:relative;left:auto;top:auto;margin-top:calc(40 * var(--u));text-align:center}
 @media (max-width:1023px){.hero.nf{padding-top:0}.nf .k-sub{left:auto;right:auto}}
