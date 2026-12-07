@@ -498,8 +498,10 @@ html.fv-open{overflow:hidden}
 .fv .close{flex:none;display:flex;align-items:center;gap:8px;font:600 14px/1 var(--en);color:var(--ink)}
 .fv .close:hover .x{transform:rotate(90deg);transition:transform .4s var(--ease)}
 
-/* 404 */
-.nf{min-height:calc(100vh - 220px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 16px 80px}
-.nf-num{margin:0;font:700 clamp(120px,18vw,280px)/1 var(--en,inherit);letter-spacing:-.04em;color:var(--ink,#111)}
-.nf-msg{margin:24px 0 0;font:500 max(15px,calc(20 * var(--u)))/1.6 var(--ko);color:var(--g2)}
-.nf-msg a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* 404: 격자·끝 블러는 그대로, 가운데 정렬 + 블러가 글자 상자 밖으로 번진 부분도 보이게 */
+.hero.nf{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.nf .ttl{position:relative;left:auto;top:auto;justify-content:center}
+.nf .bt .b{inset:-.25em -.4em;padding:.25em .4em;
+  -webkit-mask-image:linear-gradient(100deg,transparent 70%,#000 80%);mask-image:linear-gradient(100deg,transparent 70%,#000 80%)}
+.nf .k-sub{position:relative;left:auto;top:auto;margin-top:calc(40 * var(--u));text-align:center}
+@media (max-width:1023px){.hero.nf{padding-top:0}.nf .k-sub{left:auto;right:auto}}
