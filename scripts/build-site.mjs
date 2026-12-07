@@ -352,7 +352,7 @@ async function main() {
   }
   await write('about/index.html', page({ title: 'About — DALNIM', body: about(settings), active: 'about', settings, count: n }));
   await write('ask/index.html', page({ title: 'Ask — DALNIM', body: askPage(settings), active: 'ask', settings, count: n, extra: idx }));
-  await write('404.html', page({ title: '페이지를 찾을 수 없어요 — DALNIM', body: `<section class="hero grid nf" style="--hh:760;--mh:520"><h1 class="ttl nf-ttl"><span class="sr">404</span><span class="nfb" aria-hidden="true"><span class="l0">404</span><span class="l1">404</span><span class="l2">404</span><span class="l3">404</span></span></h1><p class="nf-msg">찾는 페이지가 없어요.</p><a class="nf-btn" href="${BASE}">처음으로</a></section>`, settings, count: n }));
+  await write('404.html', page({ title: '페이지를 찾을 수 없어요 — DALNIM', body: `<section class="hero grid nf" style="--hh:760;--mh:520"><h1 class="nf-ttl"><span class="sr">404</span><img src="${BASE}assets/title/pc-404.webp?v=${V}" alt="" width="903" height="413" decoding="async" fetchpriority="high"></h1><p class="nf-msg">찾는 페이지가 없어요.</p><a class="nf-btn" href="${BASE}">처음으로</a></section>`, settings, count: n }));
   await fs.writeFile(path.join(DIST, '.nojekyll'), '');
   console.log(`[site] ${live ? '실제' : '샘플'} 데이터 · 프로젝트 ${n}개, 이미지 ${[...done.values()].filter(Boolean).length}장으로 만들었어요.`);
 }
