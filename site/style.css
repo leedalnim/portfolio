@@ -232,8 +232,9 @@ span.chip{cursor:default}
 .dt-pts span{display:block;margin-top:10px;font:500 max(13px,calc(16 * var(--u)))/1.6 var(--ko);color:#333;white-space:pre-line}
 .gal{display:grid;gap:calc(20 * var(--u))}
 .gal.c2{grid-template-columns:1fr 1fr}.gal.c3{grid-template-columns:repeat(3,1fr)}
-.gal figure{margin:0}.gal img{width:100%;height:auto}
-.gal figcaption{margin-top:8px;font:500 14px/1.5 var(--ko);color:var(--g1)}
+.gal figure{margin:0;overflow:hidden}.gal img{display:block;width:100%;height:auto;margin-bottom:-2px}
+/* 이미지 맨 아래 1px 어두운 줄(내보내기·축소 때 생김)을 가린다 */
+.gal figcaption{margin-top:10px;font:500 14px/1.5 var(--ko);color:var(--g1)}
 .dt-next{display:flex;align-items:flex-end;gap:24px;border-top:1px solid var(--ink);padding:calc(32 * var(--u)) 0 calc(120 * var(--u))}
 .dt-next small{display:block;font:600 max(11px,calc(13 * var(--u)))/1.2 var(--ko);letter-spacing:0;color:var(--g1);margin-bottom:calc(10 * var(--u))}
 .dt-next strong{display:block;font:700 max(22px,calc(40 * var(--u)))/1.2 var(--ko);letter-spacing:0}
