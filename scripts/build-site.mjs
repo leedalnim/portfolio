@@ -292,14 +292,14 @@ function codeHtml(sec) {
 function about(s) {
   const a = s.about;
   const pos = { 'UX DESIGN': [910, 110], 'VISUAL DESIGN': [1019, 162], 'AI WORKFLOW': [300, 270], 'SOLO BUILD': [150, 322] };
-  const lines = (arr) => `<ul class="lines">${arr.map((r) => `<li><span class="p">${esc(r.period)}</span><b>${esc(r.place)}</b><span>${esc(r.role)}</span><em>${esc(r.note)}</em></li>`).join('')}</ul>`;
+  const lines = (arr) => `<ul class="lines">${arr.map((r, i) => `<li class="rv" style="--d:${i}"><span class="p">${esc(r.period)}</span><b>${esc(r.place)}</b><span>${esc(r.role)}</span><em>${esc(r.note)}</em></li>`).join('')}</ul>`;
   return `<section class="hero grid" style="${cs({ hh: 480, mh: 253, mtop: 102, mfs: 104, mlh: 96, mtt: 72, mtb: 184, mbl: 16 })}">${imgTitle('about', 'ABOUT')}${chips(pos, null)}</section>
 <section class="a-intro"><h2 class="rv">${esc(a.title)}</h2><p class="rv" style="--d:2">${brText(a.body)}</p></section>
-<section class="a-sec"><h2 class="h-en">HOW I WORK</h2><div class="how">${a.how.map((h, i) => `<div class="rv" style="--d:${i}"><span class="tag">${esc(h.chip)}</span><h3>${esc(h.title)}</h3><p>${esc(h.desc)}</p></div>`).join('')}</div></section>
-<section class="a-sec"><h2 class="h-en">EXPERIENCE</h2>${lines(a.experience)}</section>
-<section class="a-sec"><h2 class="h-en">EDUCATION</h2>${lines(a.education)}</section>
-<section class="a-sec"><h2 class="h-en">SKILLS</h2><div class="skills">${a.skills.map((k) => `<span>${esc(k)}</span>`).join('')}</div>${lines(a.certificates)}</section>
-<section class="a-cta"><div><h2><span class="pc-only">${esc(a.pdf_title)}</span><span class="mo-only">${esc(a.pdf_note)}</span></h2><a class="btn-pdf" href="__PDF__" target="_blank" rel="noopener">PDF Download ↓</a></div>${askBox(s, { id: 'about', placeholder: '이달님에 대해 무엇이든 물어보세요', suggestions: a.ask_suggestions?.length ? a.ask_suggestions : null })}</section>`;
+<section class="a-sec"><h2 class="h-en rv">HOW I WORK</h2><div class="how">${a.how.map((h, i) => `<div class="rv" style="--d:${i}"><span class="tag">${esc(h.chip)}</span><h3>${esc(h.title)}</h3><p>${esc(h.desc)}</p></div>`).join('')}</div></section>
+<section class="a-sec"><h2 class="h-en rv">EXPERIENCE</h2>${lines(a.experience)}</section>
+<section class="a-sec"><h2 class="h-en rv">EDUCATION</h2>${lines(a.education)}</section>
+<section class="a-sec"><h2 class="h-en rv">SKILLS</h2><div class="skills">${a.skills.map((k, i) => `<span class="rv" style="--d:${i}">${esc(k)}</span>`).join('')}</div>${lines(a.certificates)}</section>
+<section class="a-cta"><div class="rv"><h2><span class="pc-only">${esc(a.pdf_title)}</span><span class="mo-only">${esc(a.pdf_note)}</span></h2><a class="btn-pdf" href="__PDF__" target="_blank" rel="noopener">PDF Download ↓</a></div>${askBox(s, { id: 'about', placeholder: '이달님에 대해 무엇이든 물어보세요', suggestions: a.ask_suggestions?.length ? a.ask_suggestions : null })}</section>`;
 }
 
 function askPage(s) {
