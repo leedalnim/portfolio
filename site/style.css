@@ -318,7 +318,7 @@ body.locked{overflow:hidden}
 .a-src{margin:14px 0 0;font:500 13px/1.5 var(--ko);color:var(--g4)}
 .chat-in{position:sticky;bottom:0;background:linear-gradient(rgba(250,249,247,0),var(--paper) 30%);padding:60px 0 40px}
 /* 입력창 영역의 세로 격자는 흰 바탕이 짙어지는 만큼만 보이게 (흐려지는 답변 카드 위로 선이 그어져 보이지 않게) */
-.chat-in::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0 calc(var(--col) - 1px),var(--line) calc(var(--col) - 1px) var(--col)) fixed;-webkit-mask-image:linear-gradient(transparent,#000 30%);mask-image:linear-gradient(transparent,#000 30%)}
+.chat-in::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0 calc(var(--col) - 1px),var(--line) calc(var(--col) - 1px) var(--col)) fixed;-webkit-mask-image:linear-gradient(transparent 0 30%,#000 45%);mask-image:linear-gradient(transparent 0 30%,#000 45%)}
 .chat-in>*{position:relative;z-index:1} /* 아래 입력창 영역에도 세로 격자가 이어지게 (화면 기준으로 맞춤) */
 .chat-in .ask-sug,.chat-in .ask-note{justify-content:center;text-align:center;margin-left:0}
 
