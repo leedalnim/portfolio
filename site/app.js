@@ -58,7 +58,19 @@
       }),
     { rootMargin: '0px 0px -8% 0px' },
   );
-  $$('.rv').forEach((el) => io.observe(el));
+  // 코드 섹션(관리자에서 HTML로 짠 목업)도 기본 섹션처럼 큰 덩어리마다 차례로 떠오르게.
+  // 자체 transform(회전 등)이 있는 덩어리는 모양이 바뀌지 않게 투명도만 바꾼다.
+  const markCode = (root) => $$('.dt-code', root).forEach((sec) => {
+    let k = 0;
+    [...sec.children].forEach((el) => {
+      if (el.matches('style,script,link,.lb,.tx,.rv') || el.classList.contains('rv-fade')) return;
+      const t = getComputedStyle(el).transform;
+      el.classList.add(t && t !== 'none' ? 'rv-fade' : 'rv');
+      el.style.setProperty('--d', String(2 + k++ * 2));
+    });
+  });
+  markCode(document);
+  $$('.rv, .rv-fade').forEach((el) => io.observe(el));
 
   /* ---------- 위로 ---------- */
   $$('[data-top]').forEach((b) => b.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' })));
@@ -380,7 +392,8 @@
       (en) => en.forEach((x) => { if (x.isIntersecting) { x.target.classList.add('in'); dio.unobserve(x.target); } }),
       { root: scroller, rootMargin: '0px 0px -8% 0px' },
     );
-    $$('.rv', scroller).forEach((el) => dio.observe(el));
+    markCode(scroller);
+    $$('.rv, .rv-fade', scroller).forEach((el) => dio.observe(el));
     autoScroll(scroller);
     if (push) history[replace ? 'replaceState' : 'pushState']({ detail: url }, '', url);
     if (push) trackView(); // 상세를 겹쳐 열 때도 한 번 기록
