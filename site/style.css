@@ -513,3 +513,6 @@ html.fv-open{overflow:hidden}
 
 /* 폰에서 입력칸을 누르면 화면이 확대되는 것 막기 (iOS는 16px보다 작은 입력 글씨에서 확대함) */
 @media (max-width:1023px){input,textarea,select{font-size:max(16px,1em)!important}}
+
+/* AI 답변 화면에서는 아래 입력창이 늘 붙어 있어 Top 버튼이 답변 카드 위에 겹쳐 보여서 숨긴다 */
+body:has(.chat-in) .to-top{display:none}
