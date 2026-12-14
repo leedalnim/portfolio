@@ -366,7 +366,7 @@ body.locked .to-top{opacity:0;pointer-events:none}
   .m-intro{margin-bottom:40px}
   .m-intro b{font-size:17px}.m-intro span{display:none}
   .ask-box{height:52px;padding-left:20px;border-width:1.5px}
-  .ask-box input{font-size:15px}
+  .ask-box input{font-size:16px}
   .ask-box button{width:40px;height:40px;font-size:20px}
   .ask-sug{flex-wrap:nowrap;overflow-x:auto;margin:16px -16px 0 0;padding-right:16px;gap:20px;font-size:13px;white-space:nowrap;scrollbar-width:none}
   .ask-sug::-webkit-scrollbar{display:none}
@@ -507,3 +507,6 @@ html.fv-open{overflow:hidden}
 .nf-btn::after{content:'→'}
 .nf-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,47,178,.25)}
 @media (max-width:1023px){.hero.nf{padding-top:0}.nf-ttl img{width:min(80vw,420px)}}
+
+/* 폰에서 입력칸을 누르면 화면이 확대되는 것 막기 (iOS는 16px보다 작은 입력 글씨에서 확대함) */
+@media (max-width:1023px){input,textarea,select{font-size:max(16px,1em)!important}}
