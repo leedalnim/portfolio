@@ -516,3 +516,6 @@ html.fv-open{overflow:hidden}
 
 /* AI 답변 화면에서는 아래 입력창이 늘 붙어 있어 Top 버튼이 답변 카드 위에 겹쳐 보여서 숨긴다 */
 body:has(.chat-in) .to-top{display:none}
+
+/* 상세 팝업: 내용이 끝난 아래쪽(폰 주소창이 접힐 때 생기는 공간 포함)으로 뒤 페이지 썸네일이 비치지 않게 바탕을 채운다 */
+.layer .scroll{background:var(--paper)}
