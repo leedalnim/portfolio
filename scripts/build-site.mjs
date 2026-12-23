@@ -161,6 +161,7 @@ function page({ title: t, body, active, settings, count, extra = '', desc }) {
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(t)}</title><meta name="robots" content="noindex,nofollow,noarchive,noimageindex,noai,noimageai"><meta name="googlebot" content="noindex,nofollow,noimageindex"><meta name="description" content="${esc(desc || 'UI/UX 디자이너 이달님의 포트폴리오')}">
 <meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(desc || 'UI/UX 디자이너 이달님의 포트폴리오')}"><meta name="theme-color" content="#FAF9F7">
+<link rel="icon" href="${BASE}favicon.svg" type="image/svg+xml"><link rel="icon" href="${BASE}favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="${BASE}apple-touch-icon.png">
 <link rel="preload" href="${BASE}fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${BASE}fonts/pretendardvariable-dynamic-subset.css"><link rel="stylesheet" href="${BASE}assets/style.css?v=${V}">
 <script>window.SITE=${JSON.stringify(cfg).replace(/</g, '\\u003c')}</script><script src="${BASE}assets/app.js?v=${V}" defer></script></head>
@@ -326,6 +327,12 @@ async function main() {
   await fs.cp(path.join(ROOT, 'site/embed'), path.join(DIST, 'embed'), { recursive: true });
   await fs.copyFile(path.join(ROOT, 'site/style.css'), path.join(DIST, 'assets/style.css'));
   await fs.copyFile(path.join(ROOT, 'site/app.js'), path.join(DIST, 'assets/app.js'));
+  // 파비콘 (브라우저 탭·북마크·홈 화면 아이콘)
+  await fs.copyFile(path.join(ROOT, 'site/favicon.svg'), path.join(DIST, 'favicon.svg'));
+  const favSvg = await fs.readFile(path.join(ROOT, 'site/favicon.svg'));
+  await sharp(favSvg, { density: 600 }).resize(32, 32).png().toFile(path.join(DIST, 'favicon-32.png'));
+  await sharp(favSvg, { density: 1200 }).resize(180, 180).flatten({ background: '#16181c' }).png().toFile(path.join(DIST, 'apple-touch-icon.png'));
+  await sharp(favSvg, { density: 600 }).resize(48, 48).png().toFile(path.join(DIST, 'favicon.ico'));
 
   for (const p of projects) {
     p.filters = (p.filters || []).filter((f) => FILTERS.includes(f));
