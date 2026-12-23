@@ -40,10 +40,21 @@ jobs:
           SITE_DATA: ${{ vars.SITE_DATA || 'sample' }}
           VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+      # 예전 주소(leedalnim.github.io/portfolio)는 새 주소(dalnim.pages.dev)로 넘겨 준다
+      - run: |
+          mkdir -p redirect
+          cat > redirect/index.html <<'HTML'
+          <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+          <title>이달님 포트폴리오 — 주소가 옮겨졌어요</title>
+          <script>var p=location.pathname.replace(/^\/portfolio\/?/,'/');location.replace('https://dalnim.pages.dev'+p+location.search+location.hash)</script>
+          <meta http-equiv="refresh" content="0;url=https://dalnim.pages.dev/"></head>
+          <body><p>포트폴리오 주소가 옮겨졌어요: <a href="https://dalnim.pages.dev/">dalnim.pages.dev</a></p></body></html>
+          HTML
+          cp redirect/index.html redirect/404.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: redirect
 
   deploy:
     needs: build
