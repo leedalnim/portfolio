@@ -222,6 +222,7 @@ span.chip{cursor:default}
 .dt-sec .lb{display:flex;align-items:baseline;margin-bottom:calc(20 * var(--u))}
 .dt-sec .lb b{font:700 max(18px,calc(24 * var(--u)))/1 var(--en);color:var(--blue)}
 .dt-sec .lb span{font:500 max(13px,calc(15 * var(--u)))/1.5 var(--ko);color:var(--g2)}
+.dt-intro p .note,.dt-sec p .note{display:inline-block;font-size:max(12px,calc(14 * var(--u)));line-height:1.6;opacity:.85}
 .dt-sec .tx{display:grid;grid-template-columns:calc(460 * var(--u)) minmax(0,1fr);gap:calc(40 * var(--u));margin-bottom:calc(120 * var(--u))}
 .dt-sec h3{margin:0;font:700 max(24px,calc(40 * var(--u)))/1.35 var(--ko);letter-spacing:-.02em;white-space:pre-line;word-break:keep-all}
 .dt-sec p{margin:4px 0 0;font:500 max(14px,calc(17 * var(--u)))/1.7 var(--ko);color:var(--g2);white-space:pre-line;max-width:760px}

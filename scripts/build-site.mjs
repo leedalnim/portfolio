@@ -243,7 +243,8 @@ function projectsPage(projects, s, counts) {
 
 
 // 단락은 빈 줄(\n\n)로만 나눈다. 단락 안 줄바꿈(\n)은 피그마에서 보기 좋게 끊은 것이라 사이트에서는 이어 붙인다.
-const brText = (t) => String(t || '').split(/\n{2,}/).map((par) => par.split('\n').map((l) => esc(l.trim())).join(' ')).join('<br><br>');
+// 문단이 '* '로 시작하면 작은 안내 글씨로 보여 준다.
+const brText = (t) => String(t || '').split(/\n{2,}/).map((par) => { const h = par.split('\n').map((l) => esc(l.trim())).join(' '); return /^\*\s/.test(par.trim()) ? `<small class="note">${h}</small>` : h; }).join('<br><br>');
 function detail(p, next) {
   const meta = [
     ['플랫폼', p.platform],
