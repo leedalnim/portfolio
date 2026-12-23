@@ -54,3 +54,43 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Cloudflare Pages (dalnim.pages.dev) — 같은 사이트를 루트 경로(/)로 빌드해서 올린다
+  cloudflare:
+    runs-on: ubuntu-latest
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: acbe78e125fa13af12d7e668c1c6ecdf
+      CF_PROJECT: dalnim
+    steps:
+      - if: env.CF_TOKEN != ''
+        uses: actions/checkout@v4
+      - if: env.CF_TOKEN != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - if: env.CF_TOKEN != ''
+        run: npm ci
+      - if: env.CF_TOKEN != ''
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: img-cf-${{ github.run_id }}
+          restore-keys: |
+            img-cf-
+            img-
+      - if: env.CF_TOKEN != ''
+        run: npm run build
+        env:
+          BASE_PATH: /
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+          SITE_DATA: ${{ vars.SITE_DATA || 'sample' }}
+          VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+      - if: env.CF_TOKEN != ''
+        run: npx --yes wrangler@4 pages project create "$CF_PROJECT" --production-branch main || true
+      - if: env.CF_TOKEN != ''
+        run: npx --yes wrangler@4 pages deploy dist --project-name "$CF_PROJECT" --branch main --commit-dirty=true
