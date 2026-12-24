@@ -6,7 +6,7 @@
     "description": "서울형 정원처방은 정원도시서울에서 운영하는 사이트로, 정원과 자연 속에서 마음의 안정을 찾고 스트레스를 덜어낼 수 있도록 서울의 정원에서 열리는 다양한 프로그램을 소개합니다. 핵심 기능은 '나의 마음건강 체크'와 '정원처방 기관 찾기'입니다. 정서상태·우울함·스트레스·외로움 네 가지 척도로 지금 내 마음을 살펴보고, 자치구별로 가까운 정원처방 기관을 찾을 수 있습니다.\n\n'정원처방'이 낯선 사람도 설명을 읽다 지치지 않도록, 메인에서 바로 두 핵심 기능에 닿을 수 있게 구성했습니다. 숲의 초록을 바탕으로 꽃 분홍을 포인트로 주었고, 나무·사람·꽃 모양의 그래픽을 활용해 디자인했습니다.",
     "category": "",
     "client": "서울특별시",
-    "role": "기획 · UX/UI 디자인\nAI를 활용한 인터랙션·퍼블리싱",
+    "role": "기획 · UI/UX 디자인\nAI를 활용한 인터랙션·퍼블리싱",
     "period": "2026",
     "type": "구축",
     "tags": [],
@@ -22,13 +22,13 @@
     "site_url": "",
     "show_on_wall": true,
     "show_on_archive": true,
-    "wall_order": 7,
+    "wall_order": 1,
     "thumbnail": "local:scripts/sample-img/jw3-thumb.webp",
     "sections": [
       {
         "id": "lap",
         "body": "",
-        "html": "<div class=\"lap\">\n  <img class=\"lap-bg\" src=\"{{1}}\" alt=\"\">\n  <div class=\"lap-scr\" data-autoscroll=\"9\"><img src=\"{{2}}\" alt=\"서울형 정원처방 메인 화면\"></div>\n</div>\n<style>\n  .lap { position: relative; aspect-ratio: 1328 / 747; overflow: hidden; }\n  .lap-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }\n  .lap-scr { position: absolute; left: 29.443%; top: 24.632%; width: 41.114%; height: 45.917%; overflow: hidden; background: #fff; }\n  .lap-scr img { display: block; width: 100%; height: auto; }\n</style>",
+        "html": "<div class=\"lap\">\n  <img class=\"lap-bg\" src=\"{{1}}\" alt=\"\">\n  <div class=\"lap-scr\" data-autoscroll=\"9\"><img src=\"{{2}}\" alt=\"서울형 정원처방 메인 화면\"></div>\n</div>\n<style>\n  .lap { position: relative; aspect-ratio: 1328 / 747; overflow: hidden; }\n  .lap-bg { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% + 4px); object-fit: cover; }\n  .lap-scr { position: absolute; left: 29.443%; top: 24.632%; width: 41.114%; height: 45.917%; overflow: hidden; background: #fff; }\n  .lap-scr img { display: block; width: 100%; height: auto; }\n</style>",
         "type": "code",
         "label": "",
         "images": [
@@ -88,39 +88,43 @@
     "custom_css": ""
   },
   {
-    "slug": "gungjung",
-    "title": "궁중문화축전",
-    "summary": "궁중문화축전의 행사 정보를 한눈에 탐색하도록 설계한 마이크로사이트 제안시안",
-    "description": "궁중문화축전 마이크로사이트는 궁궐에서 열리는 축전의 다양한 행사 정보를 한눈에 탐색할 수 있도록\n설계한 제안시안입니다. 전통 궁궐 이미지와 다크 테마를 결합해 축전의 격식과 현대적 감각을 함께 담았습니다.",
+    "slug": "ggac",
+    "title": "경기아트센터 아카이브",
+    "summary": "경기아트센터와 경기도예술단의 공연 기록을 모은 디지털 아카이브",
+    "description": "경기아트센터 디지털 아카이브는 1991년 개관 이후 경기아트센터와 경기도예술단이 쌓아 온 공연기록, 사진, 영상, 문서, 홍보물을 보존하고 공개하는 사이트로, 메뉴 구조부터 화면까지 전부 새로 짠 리뉴얼 프로젝트입니다. 아카이브인 만큼 메인에서 카테고리별로 자료를 쉽게 찾을 수 있어야 했고, 그동안의 연혁을 연도·카테고리·단체별로 보기 쉽게 정리하는 것이 중요했습니다.",
     "category": "",
-    "client": "국가유산진흥원",
-    "role": "UX/UI 디자인",
+    "client": "경기아트센터",
+    "role": "UI/UX 디자인",
     "period": "2026",
-    "type": "제안",
+    "type": "개편",
     "tags": [],
     "kind": "WORK",
-    "platform": "RESPONSIVE WEB",
+    "platform": "PC WEB",
     "extra_tags": [],
     "filters": [
+      "UX DESIGN",
       "VISUAL DESIGN"
     ],
     "contribution": "",
-    "site_url": "",
+    "site_url": "https://archives.ggac.or.kr/service/ServiceMain.do",
     "show_on_wall": true,
     "show_on_archive": true,
     "wall_order": 8,
-    "thumbnail": "local:scripts/sample-img/gj-thumb.webp",
+    "thumbnail": "local:scripts/sample-img/2026-12-07__0faa5a47-1714-47bd-814b-68ebea9b6575-ggac-thumb-token.webp",
     "sections": [
       {
-        "id": "hero",
+        "id": "s0",
         "body": "",
-        "html": "",
-        "type": "basic",
+        "html": "<div class=\"gg-hero\">\n  <img class=\"gg-bg\" src=\"{{1}}\" alt=\"공연장 객석 앞 노트북 속 경기아트센터 아카이브 메인\">\n  <div class=\"gg-scr\" data-autoscroll=\"20\"><img src=\"{{2}}\" alt=\"경기아트센터 아카이브 메인 전체 화면\"></div>\n</div>\n<style>\n  .gg-hero { position: relative; aspect-ratio: 1328 / 747; overflow: hidden; background: #0a0d21; }\n  .gg-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }\n  .gg-scr { position: absolute; left: 21.439%; top: 12.182%; width: 57.123%; height: 64.014%; overflow: hidden; border-radius: calc(3 * var(--u)); background: #fff; }\n  .gg-scr img { display: block; width: 100%; height: auto; }\n</style>",
+        "type": "code",
         "label": "",
         "images": [
           {
-            "alt": "궁중문화축전 PC·모바일 메인 화면 목업",
-            "path": "local:scripts/sample-img/gj-hero.webp",
+            "path": "local:scripts/sample-img/gg-hero.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/gg-pcmain.webp",
             "caption": ""
           }
         ],
@@ -130,23 +134,57 @@
       },
       {
         "id": "s1",
-        "body": "축전이 열리는 궁의 밤 사진을 첫 화면 가득 담고, 다크 테마로 화면 전체의 톤을 맞췄습니다.\n전통적인 격식은 살리면서도 무겁지 않게, 축제의 분위기가 첫 화면에서 바로 전해지도록 했습니다.\n\n여러 날에 걸쳐 열리는 축전의 일정은 Day별 탭으로 나누고, 각 프로그램은 카드로 정리해\n원하는 날짜의 프로그램을 빠르게 찾을 수 있게 했습니다.",
-        "html": "<div class=\"gj-pc\">\n  <div class=\"gj-win\" data-autoscroll=\"11\"><img src=\"{{1}}\" alt=\"궁중문화축전 PC 화면\"></div>\n</div>\n<img class=\"gj-mo\" src=\"{{2}}\" alt=\"궁중문화축전 모바일 화면\">\n<style>\n  .gj-pc { position: relative; aspect-ratio: 1328 / 756; background: #EDE6DC; overflow: hidden; }\n  .gj-win { position: absolute; left: 9.036%; top: 9.524%; width: 81.928%; height: 80.952%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #000; box-shadow: 0 calc(24 * var(--u)) calc(60 * var(--u)) rgba(64, 38, 13, .22); }\n  .gj-win img { display: block; width: 100%; height: auto; }\n  .gj-mo { display: block; width: 100%; height: auto; margin-top: calc(20 * var(--u)); }\n</style>",
-        "type": "code",
-        "label": "메인 제안",
+        "body": "연혁은 디자인으로 풀어내기 가장 까다로웠던 화면입니다. 연대 탭으로 시기를 고르고, 센터이슈·예술단이슈·공연·단체 카테고리와 단체 필터, 키워드 검색을 함께 써서 필요한 기록만 모아 볼 수 있게 정리했습니다.\n\n분류별 기록은 장르·단체·형태 세 가지 기준에 연도와 검색어를 더해 걸러 볼 수 있게 했고, 상세 화면은 등록번호·생산일자 같은 자료 정보와 공연 일정·장소·출연진 같은 공연 정보를 나눠 정리했습니다. 큐레이션은 기획 글과 공연 목록, 관련 기록물을 한 화면에 이어 소장 자료를 이야기처럼 읽을 수 있게 했고, 통합검색은 단체별 결과 수로 나눠 보여 줍니다.",
+        "html": "",
+        "type": "basic",
+        "label": "서브 페이지",
         "images": [
           {
-            "path": "local:scripts/sample-img/gj-pclong.webp",
-            "caption": ""
-          },
-          {
-            "path": "local:scripts/sample-img/gj-mo.webp",
+            "alt": "경기아트센터 아카이브 서브 페이지: 분류별 기록, 큐레이션, 연혁, 통합검색",
+            "path": "local:scripts/sample-img/gg-sub.webp",
             "caption": ""
           }
         ],
         "layout": "1",
         "points": [],
-        "heading": "궁의 밤을\n축제의 첫 화면으로 담았습니다."
+        "heading": "쌓인 기록을\n원하는 기준으로 골라 보게 했습니다."
+      },
+      {
+        "id": "s2",
+        "body": "버튼·인풋·카드를 매번 새로 그리고, 색상 코드와 컴포넌트 이름을 매번 다시 설명해야 하는 문제를 줄이고 싶었습니다.\n\nKRDS를 참고해 컬러·타이포·간격·컴포넌트를 Figma Variables로 정리하고, Claude로 피그마 변수명과 CSS 변수명을 1:1로 맞춰 코드로 옮겼습니다. 경기아트센터에는 컬러 토큰만 브랜드 컬러로 바꾸고 구조와 접근성 규칙은 그대로 두어, 컴포넌트를 다시 만들지 않고 퍼블리싱까지 이어 갔습니다.",
+        "html": "<div class=\"gd\">\n  <section class=\"gd-card\">\n    <h3 class=\"gd-h\"><span>01</span>배경과 문제</h3>\n    <ul class=\"gd-voice\">\n      <li>버튼·인풋·카드… <br>매번 새 파일에 또 그려야 하나요?</li>\n      <li>이 버튼 색상 코드가 뭐예요? <br>매번 찾기가 너무 힘들어요</li>\n      <li>컴포넌트 네이밍이 매번 달라서 <br>다시 설명해야 해요</li>\n      <li>색상 대비, 폰트 크기 등 <br>접근성 기준을 매번 수동으로 확인해야 해요</li>\n    </ul>\n    <div class=\"gd-link\"><span>그래서, 디자인 시스템을 만들었습니다.</span></div>\n    <div class=\"gd-cmp\">\n      <div class=\"gd-as\">\n        <p class=\"gd-tt\"><span>As is</span>디자인 시스템 없을 때</p>\n        <ol>\n          <li>디자인과 코드 간 네이밍이 다름</li>\n          <li>프로젝트마다 컴포넌트를 새로 정의</li>\n          <li>퍼블리셔와 반복적인 소통 필요</li>\n          <li>프로젝트 내 일관성 유지 어려움</li>\n          <li>접근성 기준을 프로젝트마다 매번 수동으로 재점검</li>\n        </ol>\n      </div>\n      <span class=\"gd-arrow\" aria-hidden=\"true\"></span>\n      <div class=\"gd-to\">\n        <p class=\"gd-tt\"><span>To be</span>디자인 시스템 구축 후</p>\n        <ol>\n          <li>약속된 변수명으로 정의되어 디자인·코드 간 일관성 유지</li>\n          <li>공통 컴포넌트 재사용</li>\n          <li>토큰 시스템을 활용해 퍼블리셔뿐만 아니라 기획자·개발자 누구든 손쉽게 참조·유지보수 가능</li>\n          <li>프로젝트 전체에 동일한 시각 기준 적용</li>\n          <li>접근성 기준을 컴포넌트에 담아 점검 피로도를 줄임</li>\n        </ol>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"gd-card\">\n    <h3 class=\"gd-h\"><span>02</span>토큰과 코드화</h3>\n    <div class=\"gd-top\">\n      <div>\n        <p class=\"gd-sub\"><img class=\"gd-ic\" src=\"{{4}}\" alt=\"\">Figma Variables 설계</p>\n        <img class=\"gd-shot\" src=\"{{1}}\" alt=\"Figma 변수 패널: 글자·여백·라운드·버튼 등 63개 변수를 PC·모바일 값으로 정리한 화면\">\n      </div>\n      <div>\n        <p class=\"gd-sub\"><span class=\"gd-ic gd-ic-ai\" aria-hidden=\"true\">✳</span>디자인 시스템을 코드로 연결</p>\n        <div class=\"gd-pr\"><span class=\"gd-tag\">작업목적</span><p>피그마 디자인 시스템을 읽어서 <b>MD 파일(컬러·타이포·간격·접근성 기준 총정리)과 컴포넌트별 MD 파일로 만들고 html/css로 제작해줘</b></p></div>\n        <div class=\"gd-pr\"><span class=\"gd-tag\">생성 규칙</span><p>피그마 변수명과 <b>CSS 변수명 1:1 매칭</b><br><b>PC/Mobile @media 자동 분기</b></p></div>\n        <p class=\"gd-note\">* 전체 프롬프트의 일부입니다</p>\n      </div>\n      <div>\n        <p class=\"gd-sub\"><img class=\"gd-ic\" src=\"{{5}}\" alt=\"\">CSS 변수로 변환된 토큰·컴포넌트</p>\n        <img class=\"gd-shot\" src=\"{{2}}\" alt=\"tokens.css와 component.css: 컬러 토큰과 버튼 컴포넌트가 CSS 변수로 정의된 코드\">\n      </div>\n    </div>\n    <div class=\"gd-cphead\"><p>토큰이 적용된 공통 컴포넌트 일부 예시</p><span>* 토큰만 바뀌어도 모든 컴포넌트가 프로젝트 톤에 맞게 자동 대응</span></div>\n    <div class=\"gd-comps\">\n      <div class=\"gd-c\"><p><b>Button</b><i>m</i></p><div class=\"gd-cv\"><span class=\"gd-btn\">버튼</span></div></div>\n      <div class=\"gd-c\"><p><b>Input</b><i>line</i></p><div class=\"gd-cv\"><span class=\"gd-in\">텍스트를 입력해주세요<svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"9\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M13.5 13.5L17 17\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg></span></div></div>\n      <div class=\"gd-c\"><p><b>Tag</b><i>line</i></p><div class=\"gd-cv\"><span class=\"gd-tg\">태그<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#222\"/><path d=\"M5.5 5.5l5 5M10.5 5.5l-5 5\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg></span></div></div>\n      <div class=\"gd-c\"><p><b>Toggle</b><i>on</i></p><div class=\"gd-cv\"><label class=\"gd-tog\"><input type=\"checkbox\" checked aria-label=\"토글 예시\"><span></span></label></div></div>\n      <div class=\"gd-c\"><p><b>Checkbox</b><i>checked</i></p><div class=\"gd-cv\"><label class=\"gd-chk\"><input type=\"checkbox\" checked aria-label=\"체크박스 예시\"><span></span></label></div></div>\n    </div>\n  </section>\n\n  <section class=\"gd-card\">\n    <h3 class=\"gd-h\"><span>03</span>실제 적용 · 경기아트센터</h3>\n    <img class=\"gd-apply\" src=\"{{3}}\" alt=\"실제 적용: 경기아트센터 분류별 기록 화면에 Tag·Select·Button 토큰이 적용된 모습\">\n  </section>\n</div>\n<style>\n  .gd { display: flex; flex-direction: column; gap: calc(32 * var(--u)); --b: #1A29EE; }\n  .gd-card { background: #fff; padding: calc(48 * var(--u)); }\n  .gd .gd-h { display: flex; letter-spacing: -0.01em; align-items: baseline; gap: calc(10 * var(--u)); margin: 0 0 calc(28 * var(--u)); font: 700 max(17px, calc(20 * var(--u)))/1.3 var(--ko); color: #111; }\n  .gd .gd-h span { font-size: max(13px, calc(15 * var(--u))); color: #162552; }\n  .gd p { margin: 0; }\n  .gd ul, .gd ol { list-style: none; margin: 0; padding: 0; }\n  /* 01 */\n  .gd .gd-voice { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(13 * var(--u)); padding: calc(13 * var(--u)) calc(22 * var(--u)); background: rgba(26,41,238,.05); border-radius: 100px; }\n  .gd-voice li { display: flex; align-items: center; justify-content: center; min-height: calc(64 * var(--u)); padding: calc(10 * var(--u)) calc(20 * var(--u)); background: #fff; border: 1px solid var(--b); border-radius: 100px; text-align: center; font: 600 max(13px, calc(15 * var(--u)))/1.4 var(--ko); color: var(--b); word-break: keep-all; }\n  .gd-link { position: relative; display: flex; justify-content: center; padding: calc(36 * var(--u)) 0; }\n  .gd-link::before { content: \"\"; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px dashed #333; }\n  .gd-link span { position: relative; padding: calc(9 * var(--u)) calc(22 * var(--u)); background: #1B1B24; border-radius: 999px; font: 700 max(13px, calc(16 * var(--u)))/1.3 var(--ko); color: #fff; }\n  .gd-cmp { display: grid; grid-template-columns: 380fr 56fr 664fr; gap: calc(13 * var(--u)); align-items: center; }\n  .gd-as, .gd-to { align-self: stretch; padding: calc(24 * var(--u)); border-radius: calc(22 * var(--u)); }\n  .gd-as { background: #F9F9F9; }\n  .gd-to { background: var(--b); }\n  .gd-tt { display: flex; align-items: center; gap: calc(8 * var(--u)); margin-bottom: calc(20 * var(--u)) !important; font: 700 max(13px, calc(15 * var(--u)))/1.3 var(--ko); color: #444; }\n  .gd-tt span { padding: calc(5 * var(--u)) calc(13 * var(--u)); border-radius: 999px; background: #E6E6E6; font-size: max(11px, calc(13 * var(--u))); }\n  .gd-to .gd-tt { color: #fff; }\n  .gd-to .gd-tt span { background: none; border: 1px solid #fff; }\n  .gd-as ol { counter-reset: n; display: grid; gap: calc(14 * var(--u)); }\n  .gd-as li { counter-increment: n; display: flex; align-items: center; gap: calc(12 * var(--u)); font: 500 max(13px, calc(15 * var(--u)))/1.45 var(--ko); color: #666; word-break: keep-all; }\n  .gd-as li::before { content: counter(n); flex: none; display: grid; place-items: center; width: calc(26 * var(--u)); height: calc(26 * var(--u)); min-width: 22px; min-height: 22px; border: 1px solid #B5B5B5; border-radius: 50%; font: 600 max(11px, calc(13 * var(--u)))/1 var(--ko); color: #666; }\n  .gd-to ol { counter-reset: n; display: grid; gap: calc(8 * var(--u)); }\n  .gd-to li { counter-increment: n; display: flex; align-items: center; gap: calc(12 * var(--u)); padding: calc(11 * var(--u)) calc(16 * var(--u)); background: #fff; border-radius: calc(10 * var(--u)); font: 700 max(13px, calc(15 * var(--u)))/1.45 var(--ko); color: var(--b); word-break: keep-all; }\n  .gd-to li::before { content: counter(n); flex: none; display: grid; place-items: center; width: calc(26 * var(--u)); height: calc(26 * var(--u)); min-width: 22px; min-height: 22px; border-radius: 50%; background: #EEF0FE; font: 700 max(11px, calc(13 * var(--u)))/1 var(--ko); }\n  .gd-arrow { height: calc(140 * var(--u)); background: linear-gradient(90deg, rgba(26,41,238,0), rgba(26,41,238,.55)); clip-path: polygon(0 32%, 45% 32%, 45% 0, 100% 50%, 45% 100%, 45% 68%, 0 68%); }\n  /* 02 */\n  .gd-top { display: grid; grid-template-columns: 395fr 291fr 595fr; gap: calc(24 * var(--u)); }\n  .gd-sub { display: flex; align-items: center; gap: calc(8 * var(--u)); margin-bottom: calc(12 * var(--u)) !important; font: 700 max(13px, calc(16 * var(--u)))/1.3 var(--ko); color: #111; }\n  .gd-ic { flex: none; width: calc(20 * var(--u)); height: calc(20 * var(--u)); min-width: 18px; min-height: 18px; border-radius: 50%; }\n  .gd-ic-ai { display: grid; place-items: center; background: #D97757; color: #fff; font-size: max(11px, calc(13 * var(--u))); line-height: 1; }\n  .gd-shot { display: block; width: 100%; height: auto; border-radius: calc(12 * var(--u)); }\n  .gd-pr { padding: calc(16 * var(--u)) calc(20 * var(--u)); margin-bottom: calc(10 * var(--u)); background: #F3F4F8; border-radius: calc(16 * var(--u)); }\n  .gd-tag { display: inline-block; margin-bottom: calc(10 * var(--u)); padding: calc(4 * var(--u)) calc(10 * var(--u)); border-radius: calc(6 * var(--u)); background: #E5E8FF; font: 700 max(11px, calc(13 * var(--u)))/1.3 var(--ko); color: var(--b); }\n  .gd-pr p { font: 500 max(13px, calc(15 * var(--u)))/1.6 var(--ko); color: #333; word-break: keep-all; }\n  .gd-pr b { color: #111; }\n  .gd-note { font: 500 max(11px, calc(12 * var(--u)))/1.4 var(--ko); color: #888; }\n  .gd-cphead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: calc(32 * var(--u)) 0 calc(12 * var(--u)); }\n  .gd-cphead p { font: 700 max(14px, calc(16 * var(--u)))/1.3 var(--ko); color: #111; }\n  .gd-cphead span { font: 500 max(11px, calc(12 * var(--u)))/1.4 var(--ko); color: #666; }\n  .gd-comps { display: grid; grid-template-columns: repeat(5, 1fr); gap: calc(12 * var(--u)); }\n  .gd-c { padding: calc(16 * var(--u)) calc(18 * var(--u)) calc(22 * var(--u)); border: 1px solid #E3E3E3; border-radius: calc(16 * var(--u)); }\n  .gd-c > p { display: flex; justify-content: space-between; align-items: center; }\n  .gd-c b { font: 700 max(13px, calc(15 * var(--u)))/1.3 var(--ko); color: #111; }\n  .gd-c i { font: 500 max(10px, calc(11 * var(--u)))/1 var(--ko); font-style: normal; color: #999; padding: calc(4 * var(--u)) calc(6 * var(--u)); background: #F5F5F5; border-radius: 4px; }\n  .gd-cv { display: flex; justify-content: center; align-items: center; min-height: calc(70 * var(--u)); padding-top: calc(10 * var(--u)); }\n  .gd-btn { padding: calc(9 * var(--u)) calc(22 * var(--u)); background: #444; border-radius: 6px; font: 500 max(12px, calc(14 * var(--u)))/1.3 var(--ko); color: #fff; }\n  .gd-in, .gd-tg { display: flex; min-width: 0; align-items: center; justify-content: space-between; gap: 8px; width: 100%; padding: calc(9 * var(--u)) calc(14 * var(--u)); border: 1px solid #DADADA; border-radius: 999px; font: 500 max(11px, calc(13 * var(--u)))/1.3 var(--ko); color: #555; white-space: nowrap; overflow: hidden; }\n  .gd-in { text-overflow: ellipsis; }\n  .gd-in svg { flex: none; width: calc(18 * var(--u)); min-width: 15px; color: #333; }\n  .gd-tg { color: #222; }\n  .gd-tg svg { flex: none; width: calc(15 * var(--u)); min-width: 13px; }\n  .gd-tog, .gd-chk { position: relative; display: inline-block; cursor: pointer; }\n  .gd-tog input, .gd-chk input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }\n  .gd-tog span { display: block; width: 46px; height: 26px; border-radius: 999px; background: #CFCFCF; transition: background .2s; }\n  .gd-tog span::after { content: \"\"; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; transition: transform .2s; }\n  .gd-tog input:checked + span { background: #555; }\n  .gd-tog input:checked + span::after { transform: translateX(20px); }\n  .gd-chk span { display: grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid #BDBDBD; border-radius: 5px; background: #fff; }\n  .gd-chk input:checked + span { background: #222; border-color: #222; }\n  .gd-chk input:checked + span::after { content: \"\"; width: 10px; height: 6px; border: solid #fff; border-width: 0 0 2px 2px; transform: translateY(-1px) rotate(-45deg); }\n  .gd-tog input:focus-visible + span, .gd-chk input:focus-visible + span { outline: 2px solid var(--b); outline-offset: 2px; }\n  /* 03 */\n  .gd-apply { display: block; width: 100%; height: auto; }\n  @media (max-width: 1023px) {\n    .gd { gap: 16px; }\n    .gd-card { padding: 22px 18px; }\n    .gd .gd-h { margin-bottom: 16px; }\n    .gd .gd-voice { grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px; border-radius: 18px; }\n    .gd-voice li { border-radius: 14px; padding: 10px 8px; min-height: 0; }\n    .gd-voice li br { display: none; }\n    .gd-link { padding: 20px 0; }\n    .gd-cmp { grid-template-columns: 1fr; gap: 10px; }\n    .gd-as, .gd-to { padding: 18px 16px; border-radius: 16px; }\n    .gd-arrow { width: 56px; height: 40px; justify-self: center; transform: rotate(90deg); }\n    .gd-top { grid-template-columns: 1fr; gap: 24px; }\n    .gd-comps { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; gap: 8px; }\n    .gd-c:nth-child(2) { grid-column: span 2; }\n    .gd-c { padding: 14px; }\n  }\n</style>",
+        "type": "code",
+        "label": "디자인 시스템 · AI 퍼블리싱",
+        "images": [
+          {
+            "alt": "",
+            "path": "local:scripts/sample-img/gg-ds-vars.webp",
+            "caption": ""
+          },
+          {
+            "alt": "",
+            "path": "local:scripts/sample-img/gg-ds-code.webp",
+            "caption": ""
+          },
+          {
+            "alt": "실제 적용: 경기아트센터 분류별 기록 화면에 적용된 Tag·Select·Button 토큰",
+            "path": "local:scripts/sample-img/gg-ds3.webp",
+            "caption": ""
+          },
+          {
+            "alt": "",
+            "path": "local:scripts/sample-img/gg-ic-figma.webp",
+            "caption": ""
+          },
+          {
+            "alt": "",
+            "path": "local:scripts/sample-img/gg-ic-code.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "AI로 디자인 시스템을\n코드까지 연결했습니다."
       }
     ],
     "published": true,
@@ -161,7 +199,7 @@
     "description": "중구청 AI 검색 인트로는 서울 중구청의 AI 검색 서비스 시범 운영을 알리는 랜딩 페이지입니다.\n기능 네 개가 나열돼 있던 초기안을 읽고, 신뢰하고, 시작하는 순서로 다시 짰고,\n섹션마다 다른 움직임을 넣어 설명 없이도 서비스를 이해할 수 있게 했습니다.",
     "category": "",
     "client": "서울특별시 중구",
-    "role": "UX/UI 디자인\nAI를 활용한 모션·퍼블리싱",
+    "role": "UI/UX 디자인\nAI를 활용한 모션·퍼블리싱",
     "period": "2026",
     "type": "구축",
     "tags": [],
@@ -223,7 +261,7 @@
       },
       {
         "id": "s2",
-        "body": "네 개 섹션에 각각 다른 움직임을 직접 구현했습니다.\n질문이 한 글자씩 입력되는 검색창, 답변의 근거 출처를 따라 그려지는 테두리,\n다섯 개 언어로 바뀌는 안내 문구, 낮과 밤이 넘어가는 24시간 다이얼까지\n기능이 실제로 쓰이는 장면을 움직임으로 보여 줍니다.\n\n손이 많이 가는 모션 작업은 AI로 쉽게 풀어내고,\n시안으로는 보이지 않는 움직임을 동작하는 화면과 설명서로 전달했습니다.",
+        "body": "네 개 섹션에 각각 다른 움직임을 직접 구현했습니다.\n질문이 한 글자씩 입력되는 검색창, 답변의 근거 출처를 따라 그려지는 테두리,\n다섯 개 언어로 바뀌는 안내 문구, 낮과 밤이 넘어가는 24시간 다이얼까지\n기능이 실제로 쓰이는 장면을 움직임으로 보여 줍니다.\n\n손이 많이 가는 모션 작업을 AI로 쉽게 풀어내고,\n시안으로는 보이지 않는 움직임을 동작하는 화면과 설명서로 전달했습니다.",
         "html": "<div class=\"ja-grid\">\n  <iframe src=\"{{BASE}}embed/jgai/m.html?s=1\" title=\"자연어 질문: 검색창에 질문이 입력되는 모션\" loading=\"lazy\"></iframe>\n  <iframe src=\"{{BASE}}embed/jgai/m.html?s=2\" title=\"근거 출처 안내: 답변의 출처에 테두리가 그려지는 모션\" loading=\"lazy\"></iframe>\n  <iframe src=\"{{BASE}}embed/jgai/m.html?s=3\" title=\"다국어 지원: 다섯 개 언어로 안내 문구가 바뀌는 모션\" loading=\"lazy\"></iframe>\n  <iframe src=\"{{BASE}}embed/jgai/m.html?s=4\" title=\"24시간 언제나: 낮과 밤이 넘어가는 다이얼 모션\" loading=\"lazy\"></iframe>\n</div>\n<img class=\"ja-seq\" src=\"{{1}}\" alt=\"24시간 다이얼의 해·달 전환 순서\">\n<style>\n  .ja-grid { display: grid; grid-template-columns: 1fr 1fr; gap: calc(20 * var(--u)); }\n  .ja-grid iframe { display: block; width: 100%; aspect-ratio: 570 / 646; border: 0; border-radius: 4.281% / 3.779%; /* 피그마 28 라운드 (654×741 기준) */ background: #fff; overflow: hidden; }\n  .ja-seq { display: block; width: 100%; height: auto; margin-top: calc(20 * var(--u)); border-radius: 2.108% / 2.8%; /* 피그마 28 라운드 (1328×1000 기준) */ }\n  @media (max-width: 767px) { .ja-grid { grid-template-columns: 1fr; } }\n</style>",
         "type": "code",
         "label": "MOTION",
@@ -243,6 +281,583 @@
     "custom_css": ""
   },
   {
+    "slug": "incheon-isum",
+    "title": "인천 섬 포털",
+    "summary": "인천의 섬 관광 정보를 한곳에 모은 사이트",
+    "description": "인천 섬 포털은 인천의 섬 관광 정보를 한곳에 모은 사이트로, 2024년에 문을 열었습니다.\n\n메인은 이달의 추천 섬 사진과 날씨, 테마여행을 바로 볼 수 있게 구성했고, 168개 섬의 정보를 담은 '인천의 섬' 페이지는 바닷속으로 내려가는 인포그래픽으로 꾸몄습니다. 누구와, 언제, 무엇을 할지 골라 찾는 맞춤 검색도 함께 디자인했습니다.",
+    "category": "",
+    "client": "인천관광공사",
+    "role": "UI/UX 디자인",
+    "period": "2024",
+    "type": "구축",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "RESPONSIVE WEB",
+    "extra_tags": [],
+    "filters": [
+      "UX DESIGN",
+      "VISUAL DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "https://isum.incheon.go.kr/index.do",
+    "show_on_wall": false,
+    "show_on_archive": true,
+    "thumbnail": "local:scripts/sample-img/t-incheon.webp",
+    "sections": [
+      {
+        "id": "s0",
+        "body": "",
+        "html": "",
+        "type": "basic",
+        "label": "",
+        "images": [
+          {
+            "alt": "노트북·휴대폰 속 인천 섬 포털 메인 화면 목업",
+            "path": "local:scripts/sample-img/ic-hero.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      },
+      {
+        "id": "s1",
+        "body": "첫 화면은 이달의 추천 섬 사진을 크게 보여 주고, 바로 아래에 날짜와 날씨, 기온 같은 여행 정보를 한 줄로 정리했습니다. 그 아래로 테마여행 A-Z, 섬 소식과 여행 팁, 관광지 사진 카드, 여행 영상이 이어집니다.\n\n168개 섬의 정보를 담은 '인천의 섬' 페이지는 위치와 유인·무인 섬 수, 면적, 해안선 길이, 갯벌 현황을 바닷속으로 내려가듯 이어지는 인포그래픽으로 풀어, 숫자 위주의 정보도 한 장의 그림처럼 볼 수 있게 했습니다.",
+        "html": "<div class=\"ic-two\">\n  <img class=\"ic-hand\" src=\"{{1}}\" alt=\"손에 든 휴대폰 속 인천 섬 포털 모바일 메인\">\n  <div class=\"ic-pc\"><div class=\"ic-win\" data-autoscroll=\"12\"><img src=\"{{2}}\" alt=\"인천 섬 포털 PC 메인 전체 화면\"></div></div>\n</div>\n<div class=\"ic-isl\"><div class=\"ic-win2\" data-autoscroll=\"16\"><img src=\"{{3}}\" alt=\"인천의 섬 인포그래픽 페이지 전체 화면\"></div></div>\n<style>\n  .ic-two { display: grid; grid-template-columns: 1fr 1fr; gap: calc(20 * var(--u)); }\n  .ic-hand { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }\n  .ic-pc { position: relative; aspect-ratio: 1 / 1; background: #EAF1F8; overflow: hidden; }\n  .ic-win { position: absolute; left: 6.116%; top: 6.116%; width: 87.768%; height: 87.768%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #fff; box-shadow: 0 calc(12 * var(--u)) calc(32 * var(--u)) rgba(0, 0, 0, .12); }\n  .ic-isl { position: relative; aspect-ratio: 1328 / 780; background: #EAF1F8; overflow: hidden; margin-top: calc(20 * var(--u)); }\n  .ic-win2 { position: absolute; left: 9.036%; top: 8.205%; width: 81.928%; height: 83.59%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #fff; box-shadow: 0 calc(12 * var(--u)) calc(32 * var(--u)) rgba(0, 0, 0, .12); }\n  .ic-win img, .ic-win2 img { display: block; width: 100%; height: auto; }\n  @media (max-width: 1023px) { .ic-two { grid-template-columns: 1fr; gap: 12px; } .ic-isl { margin-top: 12px; } }\n</style>",
+        "type": "code",
+        "label": "메인 · 인천의 섬",
+        "images": [
+          {
+            "path": "local:scripts/sample-img/ic-hand.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/ic-pcmain.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/ic-islands.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "섬의 풍경이 먼저\n보이도록 했습니다."
+      },
+      {
+        "id": "s2",
+        "body": "검색 창에서는 '친구와 겨울에 체험을 즐기고 싶어요'처럼 누구와, 언제, 무엇을 하고 싶은지 골라 문장을 완성하면 맞춤 결과를 보여 줍니다. 선택지는 누구와 4가지, 언제 4가지, 무엇을 9가지로 나누고, 항목마다 아이콘을 붙여 한눈에 고를 수 있게 했습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "검색",
+        "images": [
+          {
+            "alt": "맞춤 정보 검색: 누구와·언제·무엇을 골라 문장을 완성하는 검색 화면",
+            "path": "local:scripts/sample-img/ic-search.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "문장을 완성하듯\n여행지를 찾게 했습니다."
+      }
+    ],
+    "published": true,
+    "sort_order": 3,
+    "custom_css": ""
+  },
+  {
+    "slug": "seoul-gallery",
+    "title": "서울갤러리",
+    "summary": "서울시 정책을 전시로 소개하는 갤러리의 홈페이지",
+    "description": "서울갤러리 홈페이지 구축 프로젝트로, 현재 실제로 오픈해 운영 중인 사이트입니다. PC·태블릿·모바일 반응형 화면과 국문·영문 페이지까지 함께 디자인했습니다.",
+    "category": "",
+    "client": "서울갤러리",
+    "role": "UI/UX 디자인",
+    "period": "2025",
+    "type": "구축",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "RESPONSIVE WEB",
+    "extra_tags": [],
+    "filters": [
+      "VISUAL DESIGN",
+      "UX DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "https://www.seoul.go.kr/seoulgallery/",
+    "show_on_wall": false,
+    "show_on_archive": true,
+    "thumbnail": "local:scripts/sample-img/t-seoulgallery.webp",
+    "sections": [
+      {
+        "id": "s0",
+        "body": "",
+        "html": "<div class=\"sg-hero\">\n  <img class=\"sg-bg\" src=\"{{1}}\" alt=\"두 손으로 든 태블릿 속 서울갤러리 PC 메인\">\n  <div class=\"sg-scr\" data-autoscroll=\"18\"><img src=\"{{2}}\" alt=\"서울갤러리 PC 메인 전체 화면\"></div>\n</div>\n<style>\n  .sg-hero { position: relative; aspect-ratio: 1328 / 747; overflow: hidden; background: #000817; }\n  .sg-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }\n  .sg-scr { position: absolute; left: 17.613%; top: 12.503%; width: 64.774%; height: 74.766%; overflow: hidden; border-radius: calc(8 * var(--u)); background: #fff; }\n  .sg-scr img { display: block; width: 100%; height: auto; }\n</style>",
+        "type": "code",
+        "label": "",
+        "images": [
+          {
+            "path": "local:scripts/sample-img/sg-hero.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/sg-pcmain.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      },
+      {
+        "id": "s1",
+        "body": "어두운 전시장 사진을 첫 화면에 크게 두고, 바로 아래에 관람 일정 캘린더와 운영 시간을 배치해 방문 전에 필요한 정보를 먼저 확인할 수 있게 했습니다. 이어서 전시관, 프로그램, 대관 안내, 공지사항을 차례로 두고, 같은 구성을 태블릿·모바일과 영문 페이지까지 이어 갔습니다.\n\n갤러리 소개, 공간 안내, 미래서울도시관, 프로그램 일정 같은 서브 페이지도 메인과 같은 톤과 구성 규칙으로 이어 디자인했습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "메인 · 서브",
+        "images": [
+          {
+            "alt": "서울갤러리 PC·모바일 메인 화면 목업",
+            "path": "local:scripts/sample-img/sg-resp.webp",
+            "caption": ""
+          },
+          {
+            "alt": "서울갤러리 전시 공간 사진, 3D 아이콘, 서브 페이지 화면 모음",
+            "path": "local:scripts/sample-img/sg-sub.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "방문 정보를 먼저,\n전시는 크게 보여 줬습니다."
+      }
+    ],
+    "published": true,
+    "sort_order": 4,
+    "custom_css": ""
+  },
+  {
+    "slug": "youth-info",
+    "title": "청년몽땅정보통",
+    "summary": "서울 청년들이 정책과 지원 정보를 한곳에서 찾아보는 서울시 청년정책 플랫폼",
+    "description": "청년몽땅정보통은 서울 청년들이 정책과 지원 정보를 한곳에서 찾아보는 사이트입니다. 이번 고도화에서는\n메인 개편과 정책 필터 개선을 맡았습니다. 사용자가 겪는 불편을 기준으로 구조와 흐름을 다시 짜고,\n정해진 조건 안에서도 원하는 정보에 더 빨리 닿도록 개선했습니다.\n\n* 두 개선안 모두 현재 실제 사이트에는 적용되지 않았습니다.",
+    "category": "",
+    "client": "서울특별시",
+    "role": "개선안 기획 · UI/UX 디자인",
+    "period": "2025",
+    "type": "고도화",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "RESPONSIVE WEB",
+    "extra_tags": [],
+    "filters": [
+      "UX DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "https://youth.seoul.go.kr/index.do",
+    "show_on_wall": true,
+    "show_on_archive": true,
+    "wall_order": 10,
+    "thumbnail": "local:scripts/sample-img/yi-thumb.webp",
+    "sections": [
+      {
+        "id": "hero",
+        "body": "",
+        "html": "",
+        "type": "basic",
+        "label": "",
+        "images": [
+          {
+            "alt": "손에 든 휴대폰 속 청년몽땅정보통 모바일 메인",
+            "path": "local:scripts/sample-img/yi-hero.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      },
+      {
+        "id": "s1",
+        "body": "기존 메인은 강한 초록 배경이 페이지 전체를 압도하고, 카테고리 영역이 상단에 놓여\n시각적 위계가 무너지고 정보를 찾기 불편한 상태였습니다.\n\n콘텐츠를 섹션별로 명확하게 나눠 스크롤 흐름이 자연스럽게 이어지도록 재구성했습니다.\n흩어져 있던 맞춤 콘텐츠는 카드로 정리해 원하는 정보를 한눈에 파악할 수 있게 했고,\n맞춤 콘텐츠부터 지원 정보까지 차례로 읽히도록 섹션을 배치했습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "메인 개편",
+        "images": [
+          {
+            "alt": "메인 개편 설명: 맞춤형 정보 카드, 섹션 단위 재구성",
+            "path": "local:scripts/sample-img/yi-s1a.webp",
+            "caption": ""
+          },
+          {
+            "alt": "청년몽땅정보통 모바일 메인과 메뉴 카테고리 칩",
+            "path": "local:scripts/sample-img/yi-s1b.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "콘텐츠 중심으로\n구조를 재편했습니다."
+      },
+      {
+        "id": "s2",
+        "body": "기존 정책 목록은 셀렉트박스가 많아 모바일에서 공간을 과도하게 차지하고, 탭과 정렬 기준이 모호해 핵심 정보까지 닿기 어려웠습니다. 그래서 복잡한 필터 영역을 정리하고\n페이지 길이를 줄여 달라는 요청이 있었습니다.\n\n여러 개의 셀렉트박스를 필터 버튼 하나로 합쳐 탐색을 시작하는 부담을 줄이고, 탭을 한 줄로 정리한 뒤 목록을 카드형으로 바꿔 원하는 정보에 바로 닿을 수 있게 했습니다.\n그 결과 시안 기준으로 모바일 페이지 길이가 6.8% 줄었습니다.",
+        "html": "<div class=\"yi-pb\">\n  <div class=\"yi-pb-c yi-pb-a\">\n    <div class=\"yi-pb-t\"><span class=\"yi-pb-l\">문제</span><p>셀렉트박스가 많아 모바일에서 공간을 과도하게 차지하고, 탭·정렬 기준이 모호해 핵심 정보까지 닿기 어려웠습니다.</p></div>\n    <img src=\"{{4}}\" alt=\"기존 정책 목록: 셀렉트박스 다섯 개가 나열된 필터 영역\">\n  </div>\n  <span class=\"yi-pb-ar\" aria-hidden=\"true\">→</span>\n  <div class=\"yi-pb-c yi-pb-b\">\n    <div class=\"yi-pb-t\"><span class=\"yi-pb-l\">개선안</span><p>여러 셀렉트박스를 필터 버튼 하나로 합치고 탭을 한 줄로 정리한 뒤 목록을 카드형으로 바꿔, 시안 기준 모바일 페이지 길이를 6.8% 줄였습니다.</p></div>\n    <img src=\"{{5}}\" alt=\"개편한 정책 목록: 필터 버튼 하나와 한 줄 탭, 카드형 목록\">\n  </div>\n</div>\n<div class=\"yi-gal\">\n<img class=\"yi-g\" src=\"{{1}}\" alt=\"정책 필터 개편 설명: 필터 영역 통합, 탭 정리와 카드형 구조\">\n<img class=\"yi-g\" src=\"{{2}}\" alt=\"정책 대상 필터 칩과 모바일 정책 검색 화면\">\n<img class=\"yi-g\" src=\"{{3}}\" alt=\"서울시 정책 검색 PC 화면: 선택한 필터와 정책 카드 목록\">\n</div>\n<style>\n  .yi-pb { display: flex; align-items: center; gap: calc(16 * var(--u)); margin-bottom: calc(60 * var(--u)); }\n  .yi-pb-c { flex: 1; display: flex; gap: calc(10 * var(--u)); height: calc(244 * var(--u)); padding: calc(28 * var(--u)) calc(32 * var(--u)) 0; border-radius: calc(20 * var(--u)); overflow: hidden; box-sizing: border-box; }\n  .yi-pb-a { background: #fff; border: 1px solid #E3E6E8; }\n  .yi-pb-b { background: #121212; }\n  .yi-pb-t { flex: 0 0 calc(222 * var(--u)); }\n  .yi-pb-l { display: inline-block; padding: calc(5 * var(--u)) calc(11 * var(--u)); border-radius: 100px; font: 700 max(12px, calc(13 * var(--u)))/1.25 var(--ko); color: #fff; background: #838383; }\n  .yi-pb-b .yi-pb-l { background: #1D2CEF; }\n  .yi-pb-t p { margin: calc(6 * var(--u)) 0 0; word-break: keep-all; }\n  .yi-pb-a p { font: 500 max(14px, calc(17 * var(--u)))/1.6 var(--ko); color: #333; }\n  .yi-pb-b p { font: 700 max(15px, calc(19 * var(--u)))/1.6 var(--ko); color: #fff; }\n  .yi-pb-c img { flex: 1; min-width: 0; align-self: flex-start; display: block; width: calc(340 * var(--u)); height: auto; border-radius: calc(8 * var(--u)); }\n  .yi-pb-a img { border: 1px solid #E3E6E8; }\n  .yi-pb-ar { flex: none; font: 700 max(18px, calc(24 * var(--u)))/1 var(--ko); color: #1D2CEF; }\n  .yi-gal { display: grid; gap: calc(20 * var(--u)); }\n  .yi-g { display: block; width: 100%; height: auto; }\n  @media (max-width: 1023px) {\n    .yi-pb { flex-direction: column; gap: 12px; margin-bottom: 32px; }\n    .yi-pb-c { width: 100%; height: auto; flex-direction: column; gap: 16px; padding: 22px 20px 0; }\n    .yi-pb-t { flex: none; }\n    .yi-pb-c img { width: 100%; aspect-ratio: 340 / 200; object-fit: cover; object-position: top; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }\n    .yi-pb-ar { transform: rotate(90deg); }\n    .yi-gal { gap: 12px; }\n  }\n</style>",
+        "type": "code",
+        "label": "정책 필터",
+        "images": [
+          {
+            "alt": "정책 필터 개편 설명: 필터 영역 통합, 탭 정리와 카드형 구조",
+            "path": "local:scripts/sample-img/yi-s2a.webp",
+            "caption": ""
+          },
+          {
+            "alt": "정책 대상 필터 칩과 모바일 정책 검색 화면",
+            "path": "local:scripts/sample-img/yi-s2b.webp",
+            "caption": ""
+          },
+          {
+            "alt": "서울시 정책 검색 PC 화면: 선택한 필터와 정책 카드 목록",
+            "path": "local:scripts/sample-img/yi-s2c.webp",
+            "caption": ""
+          },
+          {
+            "alt": "",
+            "path": "local:scripts/sample-img/yi-asis.webp",
+            "caption": ""
+          },
+          {
+            "alt": "",
+            "path": "local:scripts/sample-img/yi-tobe.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "필터를 줄여\n탐색 효율을 높였습니다."
+      }
+    ],
+    "published": true,
+    "sort_order": 5,
+    "custom_css": ""
+  },
+  {
+    "slug": "seoul-raim",
+    "title": "서울로봇인공지능과학관",
+    "title_br": "서울로봇\n인공지능과학관",
+    "summary": "로봇과 인공지능을 다루는 과학관의 홈페이지 개편",
+    "description": "서울로봇인공지능과학관 홈페이지의 메인과 서브 페이지를 새로 디자인한 개편 프로젝트로, 현재 실제로 오픈해 운영 중인 사이트입니다. 고도화 작업으로 PC와 모바일 화면, 방문·전시·교육 서브 페이지까지 함께 디자인했습니다.",
+    "category": "",
+    "client": "서울로봇인공지능과학관",
+    "role": "UI/UX 디자인",
+    "period": "2025",
+    "type": "개편",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "RESPONSIVE WEB",
+    "extra_tags": [],
+    "filters": [
+      "VISUAL DESIGN",
+      "UX DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "https://science.seoul.go.kr/RAIM/index.do",
+    "show_on_wall": false,
+    "show_on_archive": true,
+    "thumbnail": "local:scripts/sample-img/rb-thumb.webp",
+    "sections": [
+      {
+        "id": "hero",
+        "body": "",
+        "html": "",
+        "type": "basic",
+        "label": "",
+        "images": [
+          {
+            "alt": "코발트 조명 속 로봇과 노트북 화면에 띄운 서울로봇인공지능과학관 메인",
+            "path": "local:scripts/sample-img/rb-hero.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      },
+      {
+        "id": "s1",
+        "body": "로봇과 인공지능을 다루는 과학관인 만큼, 미래지향적인 분위기를 살리고 기존 기관 홈페이지의 정형화된 레이아웃에서 벗어난 구성을 목표로 했습니다.\n\n첫 화면 왼쪽에는 예약안내, 관람안내, 온라인전시 메뉴를 큰 글자로 쌓고, 오른쪽에는 로봇 손 사진을 크게 두었습니다. 그 아래로 오시는 길, 단체관람 안내, 주차 같은 바로가기와 알림, 전시, 교육·행사 소식, 서울 RAIM SNS가 차례로 이어지고, 모바일에서도 같은 순서를 지켰습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "메인",
+        "images": [],
+        "layout": "1",
+        "points": [],
+        "heading": "로봇 사진과 큰 메뉴 글자로\n첫 화면을 열었습니다."
+      },
+      {
+        "id": "s1v",
+        "body": "",
+        "html": "<style>\n.dt-sec:has(+ .dt-code .rb-main){margin-bottom:0!important}\n.rb-main{background:#E7EFF1;border-radius:16px;overflow:hidden;padding:56px 7.5% 0}\n.rb-main .rb-win{max-width:1000px;margin:0 auto;aspect-ratio:1000/600;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 40px rgba(15,20,31,.14)}\n.rb-main .rb-win img{width:100%;display:block;animation:rbScroll 16s ease-in-out infinite alternate}\n.rb-main .rb-mo{display:block;width:calc(100% + 17.6%);max-width:none;margin:8px -8.8% 0;height:auto}\n@keyframes rbScroll{0%,12%{transform:translateY(0)}88%,100%{transform:translateY(-66%)}}\n@media (prefers-reduced-motion:reduce){.rb-main .rb-win{overflow-y:auto}.rb-main .rb-win img{animation:none}}\n@media (max-width:640px){.rb-main{padding:28px 5% 0}}\n.rb-main .rb-win:hover img{animation-play-state:paused}\n.rb-main .rb-win{position:relative;z-index:1}\n</style>\n<div class=\"rb-main\">\n  <div class=\"rb-win\" aria-label=\"서울로봇인공지능과학관 PC 메인 화면 (위아래로 천천히 스크롤)\"><img src=\"{{1}}\" alt=\"서울로봇인공지능과학관 PC 메인 전체 화면\"></div>\n  <img class=\"rb-mo\" src=\"{{2}}\" alt=\"서울로봇인공지능과학관 모바일 메인을 위·가운데·아래로 나눠 보여 주는 휴대폰 3대\">\n</div>",
+        "type": "code",
+        "label": "",
+        "images": [
+          {
+            "path": "local:scripts/sample-img/rb-pcmain.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/rb-mobile.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      }
+    ],
+    "published": true,
+    "sort_order": 6,
+    "custom_css": ""
+  },
+  {
+    "slug": "gwangmyeong-upcycle",
+    "title": "광명업사이클아트센터",
+    "title_br": "광명업사이클\n아트센터",
+    "summary": "업사이클 체험 예약과 소재 공유, 에코마켓을 한곳에 모은 온라인 업사이클 플랫폼 제안 시안",
+    "description": "광명업사이클아트센터의 온라인 업사이클 정보·소재 플랫폼 구축 제안 시안으로, 수주된 프로젝트입니다. 체험 프로그램 예약과 업사이클 소재 공유, 우리동네 에코마켓과 에코지표를 한 사이트에서 살펴볼 수 있도록 구성했습니다. 구축 과정에서 디자인이 바뀌어 실제 사이트와는 차이가 있습니다.",
+    "category": "",
+    "client": "광명시 · 광명업사이클아트센터",
+    "role": "UI/UX 디자인",
+    "period": "2023",
+    "type": "제안",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "RESPONSIVE WEB",
+    "extra_tags": [],
+    "filters": [
+      "VISUAL DESIGN",
+      "UX DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "",
+    "show_on_wall": false,
+    "show_on_archive": true,
+    "thumbnail": "local:scripts/sample-img/gm-thumb.webp",
+    "sections": [
+      {
+        "id": "hero",
+        "body": "",
+        "html": "",
+        "type": "basic",
+        "label": "",
+        "images": [
+          {
+            "alt": "업사이클 작업실 사진 위에 띄운 광명업사이클아트센터 메인 화면 브라우저 창",
+            "path": "local:scripts/sample-img/gm-hero.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      },
+      {
+        "id": "s1",
+        "body": "첫 화면에는 업사이클 체험프로그램 소식과 전시관람 예약·소재 공유·대관 예약 같은 자주 쓰는 메뉴를 두고, 아래로 우리동네 에코마켓과 에코지표, 해시태그 갤러리를 이어 배치했습니다. 서브에서는 에코마켓 브랜드의 소개와 제품, 위치 정보를 한 페이지에서 볼 수 있게 했습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "메인 · 서브",
+        "images": [
+          {
+            "alt": "광명업사이클아트센터 PC 메인과 서브(브랜드 상세) 화면 비교",
+            "path": "local:scripts/sample-img/gm-mainsub.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "체험·소재·에코마켓을\n한 흐름으로 모았습니다."
+      }
+    ],
+    "published": true,
+    "sort_order": 7,
+    "custom_css": ""
+  },
+  {
+    "slug": "seoul-youngtech",
+    "title": "서울영테크",
+    "summary": "서울 청년 재무 상담·금융 교육 사이트 고도화 — 재무진단과 메인 핵심 서비스 개선",
+    "description": "서울영테크는 서울 청년의 재무 상담과 금융 교육을 지원하는 사이트입니다. 고도화 사업으로 메인부터 서브 페이지까지 함께 진행했고, 그중 개선 효과가 가장 컸던 재무진단과 메인의 핵심 서비스 영역을 중심으로 정리했습니다. 헤더·푸터·폰트를 바꿀 수 없는 조건 안에서 진행했습니다.",
+    "category": "",
+    "client": "서울특별시",
+    "role": "UI/UX 디자인",
+    "period": "2025",
+    "type": "고도화",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "RESPONSIVE WEB",
+    "extra_tags": [],
+    "filters": [
+      "UX DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "https://youth.seoul.go.kr/youngtech/main",
+    "show_on_wall": true,
+    "show_on_archive": false,
+    "wall_order": 12,
+    "thumbnail": "local:scripts/sample-img/t-yeongtech.webp",
+    "sections": [
+      {
+        "id": "hero",
+        "body": "",
+        "html": "",
+        "type": "basic",
+        "label": "",
+        "images": [
+          {
+            "alt": "서울영테크 재무진단 안내 화면 태블릿·모바일 목업",
+            "path": "local:scripts/sample-img/yt-hero.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      },
+      {
+        "id": "s1",
+        "body": "기존 재무진단은 두 진단 유형의 컬러와 배치가 달라 시선이 분산되고, 모든 질문이 한 페이지에 나열돼 시작하기 전부터 부담을 주는 구조였습니다. 한 페이지에 한 질문씩 답하는 방식을 먼저 제안해 보여 줬습니다. MBTI 재무진단과 기초 금융역량 진단은 같은 비중의 카드로 정리해 두 진단의 차이를 한눈에 보이게 했습니다. 상단에는 지금 몇 단계인지 진행률을 보여 주어, 끝까지 마칠 수 있다는 기대감을 주고 중간에 그만두는 일을 줄이도록 설계했습니다.",
+        "html": "<div class=\"yt-pb\">\n  <div class=\"yt-pb-c yt-pb-a\">\n    <div class=\"yt-pb-t\"><span class=\"yt-pb-l\">문제</span><p>두 진단 유형의 컬러와 배치로 시선이 분산되고, 모든 질문이 한 페이지에 나열돼 시작 전부터 압도감을 주는 구조였습니다.</p></div>\n    <img src=\"{{5}}\" alt=\"기존 재무진단: 모든 질문이 한 페이지에 나열된 화면\">\n  </div>\n  <span class=\"yt-pb-ar\" aria-hidden=\"true\">→</span>\n  <div class=\"yt-pb-c yt-pb-b\">\n    <div class=\"yt-pb-t\"><span class=\"yt-pb-l\">개선안</span><p>별도 요구사항 없이, 모든 질문이 나열된 설문을 한 페이지에 한 질문씩 답하는 방식으로 제안해 적용했습니다.</p></div>\n    <img src=\"{{6}}\" alt=\"개선한 재무진단: 한 페이지에 한 질문씩 답하는 화면\">\n  </div>\n</div>\n<img class=\"yt-img\" src=\"{{1}}\" alt=\"재무진단 개선 화면: 진단 유형 카드, 진행률 표시, 단계별 질문 구성\">\n<div class=\"yt-mo\" aria-label=\"모바일 재무진단 흐름: 안내, 진단, 결과\">\n  <div class=\"yt-cell\" style=\"left:7.982%\"><div class=\"yt-win\"><img src=\"{{2}}\" alt=\"모바일 재무 진단 안내 화면\"></div></div>\n  <div class=\"yt-cell\" style=\"left:37.199%\"><div class=\"yt-win\"><img src=\"{{3}}\" alt=\"모바일 MBTI 재무 진단 질문 화면\"></div></div>\n  <div class=\"yt-cell\" style=\"left:66.416%\"><div class=\"yt-win\"><img src=\"{{4}}\" alt=\"모바일 MBTI 재무 진단 결과 화면\"></div></div>\n</div>\n<style>\n  /* 문제 → 개선안 (피그마 카드 638×244, 이미지 340×260 위 맞춤·아래 넘침) */\n  .yt-pb { display: flex; align-items: center; gap: calc(16 * var(--u)); margin-bottom: calc(60 * var(--u)); }\n  .yt-pb-c { flex: 1; display: flex; gap: calc(10 * var(--u)); height: calc(244 * var(--u)); padding: calc(28 * var(--u)) calc(32 * var(--u)) 0; border-radius: calc(20 * var(--u)); overflow: hidden; box-sizing: border-box; }\n  .yt-pb-a { background: #fff; border: 1px solid #E3E6E8; }\n  .yt-pb-b { background: #121212; }\n  .yt-pb-t { flex: 0 0 calc(222 * var(--u)); }\n  .yt-pb-l { display: inline-block; padding: calc(5 * var(--u)) calc(11 * var(--u)); border-radius: 100px; font: 700 max(12px, calc(13 * var(--u)))/1.25 var(--ko); color: #fff; background: #838383; }\n  .yt-pb-b .yt-pb-l { background: #048B84; }\n  .yt-pb-t p { margin: calc(6 * var(--u)) 0 0; word-break: keep-all; }\n  .yt-pb-a p { font: 500 max(14px, calc(17 * var(--u)))/1.6 var(--ko); color: #333; }\n  .yt-pb-b p { font: 700 max(15px, calc(19 * var(--u)))/1.6 var(--ko); color: #fff; }\n  .yt-pb-c img { flex: 1; min-width: 0; align-self: flex-start; display: block; width: calc(340 * var(--u)); height: auto; border-radius: calc(8 * var(--u)); }\n  .yt-pb-a img { border: 1px solid #E3E6E8; }\n  .yt-pb-ar { flex: none; font: 700 max(18px, calc(24 * var(--u)))/1 var(--ko); color: #048B84; }\n  @media (max-width: 1023px) {\n    .yt-pb { flex-direction: column; gap: 12px; margin-bottom: 32px; }\n    .yt-pb-c { width: 100%; height: auto; flex-direction: column; gap: 16px; padding: 22px 20px 0; }\n    .yt-pb-t { flex: none; }\n    .yt-pb-c img { width: 100%; aspect-ratio: 340 / 200; object-fit: cover; object-position: top; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }\n    .yt-pb-ar { transform: rotate(90deg); }\n  }\n  .yt-img { display: block; width: 100%; height: auto; }\n  /* 피그마 1328×800 타일, 폰 화면 340×700 (x 106 / 494 / 882, y 50), 라운드 28 */\n  .yt-mo { position: relative; margin-top: calc(20 * var(--u)); aspect-ratio: 1328 / 800; background: #E8F3F2; }\n  .yt-cell { position: absolute; top: 6.25%; width: 25.602%; height: 87.5%; }\n  .yt-win { width: 100%; height: 100%; overflow: hidden; background: #fff; border-radius: 8.235% / 4%; box-shadow: 0 calc(16 * var(--u)) calc(40 * var(--u)) rgba(0,0,0,.14); }\n  .yt-win img { display: block; width: 100%; height: auto; }\n</style>",
+        "type": "code",
+        "label": "재무진단",
+        "images": [
+          {
+            "path": "local:scripts/sample-img/yt-diag.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/yt-m1.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/yt-m2.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/yt-m3.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/yt-asis.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/yt-tobe.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "재무진단의\n인지 부하를 줄였습니다."
+      },
+      {
+        "id": "s2",
+        "body": "기존 메인은 핵심 서비스인 재무 상담과 영테크 클래스가 시각적으로 충분히 강조되지 않아, 첫 화면에서 서비스 정체성을 파악하기 어려웠습니다. 고도화 사업 특성상 헤더·푸터·폰트는 바꿀 수 없어, 그 안에서 할 수 있는 개선을 찾았습니다.\n\n재무 상담·영테크 클래스·영:톡스·영:클럽 네 가지 핵심 서비스를 각각의 카드로 나눠 첫 화면에서 바로 보이게 하고, 회원별 추천 교육 콘텐츠 영역을 새로 추가했습니다.",
+        "html": "<img class=\"yt-img\" src=\"{{1}}\" alt=\"메인 개선 화면: 핵심 서비스 카드 4개, 회원별 추천 교육 콘텐츠\">\n<style>\n  .yt-img { display: block; width: 100%; height: auto; }\n</style>",
+        "type": "code",
+        "label": "메인",
+        "images": [
+          {
+            "path": "local:scripts/sample-img/yt-main.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "핵심 서비스를\n돋보이게 했습니다."
+      }
+    ],
+    "published": true,
+    "sort_order": 8,
+    "custom_css": ""
+  },
+  {
+    "slug": "web-portfolio",
+    "title": "웹 포트폴리오",
+    "title_br": "웹\n포트폴리오",
+    "summary": "피그마 설계부터 관리자 페이지·AI 챗봇까지 직접 만든 이 포트폴리오 사이트",
+    "description": "지금 보고 계신 이 포트폴리오 사이트입니다.\n피그마로 PC와 모바일 화면을 직접 설계하고, Claude와 함께 방문자 사이트·관리자 페이지·AI 챗봇까지 구현해 GitHub Pages에 배포했습니다. 관리자 페이지에서 글과 이미지를 고친 뒤 '사이트에 반영' 버튼을 누르면 바로 배포되어, 포트폴리오를 계속 다듬을 수 있습니다.",
+    "category": "",
+    "client": "개인 프로젝트",
+    "role": "기획 · 디자인 · AI 구현",
+    "period": "2026",
+    "type": "개인 프로젝트",
+    "tags": [
+      "Figma",
+      "Claude Code",
+      "Supabase",
+      "GitHub Pages",
+      "Gemini API"
+    ],
+    "kind": "NOT WORK",
+    "platform": "RESPONSIVE WEB",
+    "extra_tags": [],
+    "filters": [
+      "VISUAL DESIGN",
+      "UX DESIGN",
+      "AI WORKFLOW",
+      "SOLO BUILD"
+    ],
+    "contribution": "",
+    "site_url": "https://leedalnim.github.io/portfolio/",
+    "show_on_wall": false,
+    "show_on_archive": true,
+    "thumbnail": "local:scripts/sample-img/wp-thumb.webp",
+    "sections": [
+      {
+        "body": "",
+        "html": "",
+        "type": "basic",
+        "label": "",
+        "images": [
+          {
+            "alt": "노트북과 휴대폰에 띄운 포트폴리오 메인 화면 목업",
+            "path": "local:scripts/sample-img/2026-12-07__80360c05-399c-448e-a093-6432414f6e66-web-pf-hero-2x.webp",
+            "caption": ""
+          }
+        ],
+        "heading": ""
+      },
+      {
+        "body": "첫 화면에 큰 PORT-FOLIO 타이포와 AI 질문창을 두고, 아래로 대표 작업을 벽처럼 펼쳤습니다. 프로젝트 목록은 UX DESIGN, AI WORKFLOW 같은 필터로 원하는 작업만 골라 볼 수 있고, 상세 페이지는 왼쪽에 제목과 역할을 고정한 채 본문을 읽어 내려가는 구조입니다. 포트폴리오 내용을 바탕으로 답하는 AI 챗봇도 붙였습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "메인 · 목록 · AI 챗봇",
+        "images": [
+          {
+            "path": "local:scripts/sample-img/2026-12-07__b95a7f02-fa20-4000-ae8c-52a04fa9ed92-web-pf-user-screens-2x.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/2026-12-07__70e8cb91-cf76-4aed-a284-2fc4e49b4577-web-pf-admin-screens-2x.webp",
+            "caption": "관리자 페이지"
+          },
+          {
+            "alt": "손에 든 폰에 띄운 AI 답변 화면 목업",
+            "path": "local:scripts/sample-img/wp-hand.webp",
+            "caption": ""
+          }
+        ],
+        "heading": "작업은 벽처럼 펼치고,\n궁금한 건 AI에게 묻게 했습니다."
+      }
+    ],
+    "published": true,
+    "sort_order": 9,
+    "custom_css": ""
+  },
+  {
     "slug": "banwol-ax",
     "title": "반월시화 AX 통합지원플랫폼",
     "title_br": "반월시화\nAX 통합지원\n플랫폼",
@@ -250,7 +865,7 @@
     "description": "반월시화 AX 통합지원플랫폼은 반월시화 산업단지의 AI 전환을 돕는 플랫폼 제안시안입니다.\n기업 매칭, 지원 사업, 전문가 멘토링까지 많은 정보를 한 흐름으로 정리했습니다.",
     "category": "",
     "client": "한국산업단지공단",
-    "role": "UX/UI 디자인",
+    "role": "UI/UX 디자인",
     "period": "2026",
     "type": "제안",
     "tags": [],
@@ -263,9 +878,8 @@
     ],
     "contribution": "",
     "site_url": "",
-    "show_on_wall": true,
+    "show_on_wall": false,
     "show_on_archive": true,
-    "wall_order": 11,
     "thumbnail": "local:scripts/sample-img/bw-thumb.webp",
     "sections": [
       {
@@ -311,34 +925,32 @@
       }
     ],
     "published": true,
-    "sort_order": 3,
+    "sort_order": 10,
     "custom_css": ""
   },
   {
-    "slug": "jawon-maru",
-    "title": "자원순환마루",
-    "title_br": "자원순환\n마루",
-    "summary": "폐기물 통계와 자원순환 실천, 관련 시스템을 한곳에 모은 자원순환 정보 포털",
-    "description": "자원순환마루는 폐기물 통계와 자원순환 실천 활동, 관련 시스템을 한곳에 모은 자원순환 정보 포털입니다.\n전달받은 기획안을 바탕으로 화면 구성을 직접 정리하고, 메인 화면을 디자인했습니다.",
+    "slug": "gungjung",
+    "title": "궁중문화축전",
+    "summary": "궁중문화축전의 행사 정보를 한눈에 탐색하도록 설계한 마이크로사이트 제안시안",
+    "description": "궁중문화축전 마이크로사이트는 궁궐에서 열리는 축전의 다양한 행사 정보를 한눈에 탐색할 수 있도록\n설계한 제안시안입니다. 전통 궁궐 이미지와 다크 테마를 결합해 축전의 격식과 현대적 감각을 함께 담았습니다.",
     "category": "",
-    "client": "한국환경공단",
-    "role": "UX/UI 디자인",
+    "client": "국가유산진흥원",
+    "role": "UI/UX 디자인",
     "period": "2026",
-    "type": "구축",
+    "type": "제안",
     "tags": [],
     "kind": "WORK",
     "platform": "RESPONSIVE WEB",
     "extra_tags": [],
     "filters": [
-      "UX DESIGN",
       "VISUAL DESIGN"
     ],
     "contribution": "",
     "site_url": "",
     "show_on_wall": true,
     "show_on_archive": true,
-    "wall_order": 5,
-    "thumbnail": "local:scripts/sample-img/jw-thumb.webp",
+    "wall_order": 11,
+    "thumbnail": "local:scripts/sample-img/gj-thumb.webp",
     "sections": [
       {
         "id": "hero",
@@ -348,8 +960,8 @@
         "label": "",
         "images": [
           {
-            "alt": "자원순환마루 PC·모바일 화면 모음",
-            "path": "local:scripts/sample-img/jw-hero.webp",
+            "alt": "궁중문화축전 PC·모바일 메인 화면 목업",
+            "path": "local:scripts/sample-img/gj-hero.webp",
             "caption": ""
           }
         ],
@@ -359,31 +971,129 @@
       },
       {
         "id": "s1",
-        "body": "전달받은 기획안을 바탕으로 화면 구성을 직접 정리했습니다.\n통계·실천 플랫폼·자료 바로가기가 한 흐름으로 읽히도록 섹션을 배치했습니다.\n\n첫 화면에서 주요 통계를 바로 보여 주고, 그 아래로 자원순환 실천플랫폼, 실적보고·통계,\n소식·가격·종합정보, 관련 시스템 바로가기를 차례로 두어 필요한 정보를 순서대로 찾을 수 있게 했습니다.",
-        "html": "<div class=\"jw-pc\">\n  <div class=\"jw-win\" data-autoscroll=\"15\"><img src=\"{{1}}\" alt=\"자원순환마루 PC 화면\"></div>\n</div>\n<img class=\"jw-mo\" src=\"{{2}}\" alt=\"자원순환마루 모바일 화면\">\n<img class=\"jw-guide\" src=\"{{3}}\" alt=\"자원순환마루 컬러 가이드\">\n<style>\n  .jw-pc { position: relative; aspect-ratio: 1328 / 756; background: #E7F1EC; overflow: hidden; }\n  .jw-win { position: absolute; left: 9.036%; top: 9.524%; width: 81.928%; height: 80.952%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #fff; box-shadow: 0 calc(24 * var(--u)) calc(60 * var(--u)) rgba(20, 30, 50, .18); }\n  .jw-win img { display: block; width: 100%; height: auto; }\n  .jw-mo { display: block; width: 100%; height: auto; margin-top: calc(20 * var(--u)); }\n  .jw-guide { display: block; width: 100%; height: auto; margin-top: calc(20 * var(--u)); }\n</style>",
+        "body": "축전이 열리는 궁의 밤 사진을 첫 화면 가득 담고, 다크 테마로 화면 전체의 톤을 맞췄습니다.\n전통적인 격식은 살리면서도 무겁지 않게, 축제의 분위기가 첫 화면에서 바로 전해지도록 했습니다.\n\n여러 날에 걸쳐 열리는 축전의 일정은 Day별 탭으로 나누고, 각 프로그램은 카드로 정리해\n원하는 날짜의 프로그램을 빠르게 찾을 수 있게 했습니다.",
+        "html": "<div class=\"gj-pc\">\n  <div class=\"gj-win\" data-autoscroll=\"11\"><img src=\"{{1}}\" alt=\"궁중문화축전 PC 화면\"></div>\n</div>\n<img class=\"gj-mo\" src=\"{{2}}\" alt=\"궁중문화축전 모바일 화면\">\n<style>\n  .gj-pc { position: relative; aspect-ratio: 1328 / 756; background: #EDE6DC; overflow: hidden; }\n  .gj-win { position: absolute; left: 9.036%; top: 9.524%; width: 81.928%; height: 80.952%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #000; box-shadow: 0 calc(24 * var(--u)) calc(60 * var(--u)) rgba(64, 38, 13, .22); }\n  .gj-win img { display: block; width: 100%; height: auto; }\n  .gj-mo { display: block; width: 100%; height: auto; margin-top: calc(20 * var(--u)); }\n</style>",
         "type": "code",
-        "label": "메인 디자인",
+        "label": "메인 제안",
         "images": [
           {
-            "path": "local:scripts/sample-img/jw-pclong.webp",
+            "path": "local:scripts/sample-img/gj-pclong.webp",
             "caption": ""
           },
           {
-            "path": "local:scripts/sample-img/jw-mo.webp",
-            "caption": ""
-          },
-          {
-            "path": "local:scripts/sample-img/jw-guide.webp",
+            "path": "local:scripts/sample-img/gj-mo.webp",
             "caption": ""
           }
         ],
         "layout": "1",
         "points": [],
-        "heading": "기획부터 디자인까지\n메시지를 구체화했습니다."
+        "heading": "궁의 밤을\n축제의 첫 화면으로 담았습니다."
       }
     ],
     "published": true,
-    "sort_order": 4,
+    "sort_order": 11,
+    "custom_css": ""
+  },
+  {
+    "slug": "content-design",
+    "title": "콘텐츠 디자인 (이벤트 · 배너)",
+    "summary": "공공·문화기관 사이트를 운영하며 만든 이벤트 · 프로모션 페이지와 배너 · 팝업",
+    "description": "공공·문화기관 사이트를 운영하며 만든 이벤트 페이지와 프로모션 페이지, 배너·팝업을 모았습니다. 기관마다 필요한 이벤트와 운영 소식을 사이트 톤에 맞춰, 방문자가 한눈에 보고 참여하도록 디자인했습니다.",
+    "category": "경험의 폭",
+    "client": "청년몽땅정보통 · 서울영테크 · 예술의전당 · K-공감 · 서울역사편찬원",
+    "role": "콘텐츠 디자인",
+    "period": "2024 – 2026",
+    "type": "운영",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "WEB · MOBILE",
+    "extra_tags": [],
+    "filters": [
+      "VISUAL DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "",
+    "show_on_wall": true,
+    "show_on_archive": true,
+    "wall_order": 9,
+    "thumbnail": "local:scripts/sample-img/2026-11-16__448f82a1-d7b5-40ab-8902-189bd7acff4c-cd-thumb.webp",
+    "sections": [
+      {
+        "id": "hero",
+        "body": "",
+        "html": "",
+        "type": "basic",
+        "label": "",
+        "images": [
+          {
+            "alt": "이벤트 페이지 · 프로모션 페이지 · 배너 · 팝업 콜라주",
+            "path": "local:scripts/sample-img/2026-11-16__e8b78f27-8028-48f6-8bfb-eaed2fe82e2b-cd-hero.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      },
+      {
+        "id": "s1",
+        "body": "청년몽땅정보통에서 만족도 조사, 정책 퀴즈, 댓글 이벤트, 정책 드로잉 등 2024년부터 2026년까지 이벤트 페이지를 만들었습니다. 브랜드 컬러를 살린 오브젝트로 이벤트마다 분위기를 만들고, PC와 모바일 페이지, 메인 배너까지 함께 디자인해 참여 흐름이 끊기지 않게 했습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "이벤트 페이지 · 청년몽땅정보통",
+        "images": [
+          {
+            "alt": "청년몽땅정보통 정책 드로잉 이벤트 PC · 모바일 화면",
+            "path": "local:scripts/sample-img/2026-11-16__0f56d4d4-381a-43b4-bf55-9a1279e30684-cd-s1-main.webp",
+            "caption": ""
+          },
+          {
+            "alt": "댓글 이벤트와 퀴즈 이벤트 첫 화면",
+            "path": "local:scripts/sample-img/2026-11-16__6d057c1f-fede-41ba-a96a-e52204e53b93-cd-s1-cmp.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "정책을 알리는 이벤트를\n참여하고 싶게 만들었습니다."
+      },
+      {
+        "id": "s2",
+        "body": "예술의전당 공연 「물의 정령」 프로모션 페이지와 K-공감의 K-희망사다리 정책 특집 페이지를 디자인했습니다. 공연 페이지는 포스터의 분위기를 바탕으로 화면을 구성했고, 정책 특집은 오프라인 브로슈어를 토대로 웹에서 읽기 쉬운 정보 구성으로 다시 정리했습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "프로모션 페이지 · 예술의전당 · K-공감",
+        "images": [
+          {
+            "alt": "예술의전당 물의 정령 공연 프로모션 페이지와 K-희망사다리 정책 특집 페이지",
+            "path": "local:scripts/sample-img/2026-11-16__3216589a-7bea-428e-b070-947f7ae01c9b-cd-s2.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "공연과 정책, 주제에 맞는\n프로모션 페이지를 만들었습니다."
+      },
+      {
+        "id": "s3",
+        "body": "서울영테크 사이트를 운영하며 모집 공고, 정책 안내, 만족도 조사, 서비스 일시 중단 같은 소식을 메인 배너와 팝업으로 알렸습니다. K-공감 뉴스레터 구독 이벤트와 홍보 배너, 서울역사편찬원 만족도 조사 배너도 함께 디자인했습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "배너 · 팝업 · 서울영테크 · K-공감 · 서울역사편찬원",
+        "images": [
+          {
+            "alt": "서울영테크 메인 배너 · 팝업, K-공감 뉴스레터 이벤트 · 홍보 배너, 서울역사편찬원 만족도 조사 배너",
+            "path": "local:scripts/sample-img/2026-11-16__c19493d4-613d-472d-ac68-a39fc7ce3dc4-cd-s3.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "사이트 운영에 필요한\n배너와 팝업을 만들었습니다."
+      }
+    ],
+    "published": true,
+    "sort_order": 12,
     "custom_css": ""
   },
   {
@@ -391,10 +1101,10 @@
     "title": "중구청 메인 개편",
     "title_br": "중구청\n메인 개편",
     "summary": "서울 중구청 홈페이지 첫 화면을 새로 설계한 메인 개편",
-    "description": "중구청 메인 개편은 서울 중구청 홈페이지의 첫 화면을 새로 설계한 개편 시안입니다.\n주요 서비스, 소식, 생애주기별 정책까지 많은 정보를 한 화면에 담으면서도 원하는 정보를 빠르게 찾도록 구성했습니다.\n이 페이지는 처음 제안한 디자인을 기준으로 정리했습니다. 이후 협의를 거치며 일부 화면이 조정되어 실제 오픈된 사이트와는 차이가 있습니다.",
+    "description": "중구청 메인 개편은 서울 중구청 홈페이지의 첫 화면을 새로 설계한 개편 시안입니다.\n주요 서비스, 소식, 생애주기별 정책까지 많은 정보를 한 화면에 담으면서도, AI 검색과 맞춤 정보 영역으로 원하는 정보를 빠르게 찾도록 구성했습니다.\n이 페이지는 처음 제안한 디자인을 기준으로 정리했습니다. 이후 협의를 거치며 일부 화면이 조정되어 실제 오픈된 사이트와는 차이가 있습니다.",
     "category": "",
     "client": "서울특별시 중구",
-    "role": "UX/UI 디자인",
+    "role": "UI/UX 디자인",
     "period": "2026",
     "type": "개편",
     "tags": [],
@@ -476,292 +1186,19 @@
       }
     ],
     "published": true,
-    "sort_order": 5,
+    "sort_order": 13,
     "custom_css": ""
   },
   {
-    "slug": "youth-info",
-    "title": "청년몽땅정보통",
-    "summary": "서울 청년들이 정책과 지원 정보를 한곳에서 찾아보는 서울시 청년정책 플랫폼",
-    "description": "청년몽땅정보통은 서울 청년들이 정책과 지원 정보를 한곳에서 찾아보는 사이트입니다. 이번 고도화에서는\n메인 개편과 정책 필터 개선을 맡았습니다. 사용자가 겪는 불편을 기준으로 구조와 흐름을 다시 짜고,\n클라이언트의 요청 사항을 지키면서도 원하는 정보에 더 빨리 닿도록 개선했습니다.\n\n두 개선안 모두 디자인을 완료했지만, 운영 측 내부 사정으로\n아직 실제 사이트에는 적용되지 않았습니다.",
+    "slug": "jawon-maru",
+    "title": "자원순환마루",
+    "title_br": "자원순환\n마루",
+    "summary": "폐기물 통계와 자원순환 실천, 관련 시스템을 한곳에 모은 자원순환 정보 포털",
+    "description": "자원순환마루는 폐기물 통계와 자원순환 실천 활동, 관련 시스템을 한곳에 모은 자원순환 정보 포털입니다.\n전달받은 기획안을 바탕으로 화면 구성을 직접 정리하고, 메인 화면을 디자인했습니다.",
     "category": "",
-    "client": "서울특별시",
-    "role": "UX/UI 디자인",
-    "period": "2025",
-    "type": "고도화",
-    "tags": [],
-    "kind": "WORK",
-    "platform": "RESPONSIVE WEB",
-    "extra_tags": [],
-    "filters": [
-      "UX DESIGN"
-    ],
-    "contribution": "",
-    "site_url": "https://youth.seoul.go.kr/index.do",
-    "show_on_wall": true,
-    "show_on_archive": true,
-    "wall_order": 10,
-    "thumbnail": "local:scripts/sample-img/yi-thumb.webp",
-    "sections": [
-      {
-        "id": "hero",
-        "body": "",
-        "html": "",
-        "type": "basic",
-        "label": "",
-        "images": [
-          {
-            "alt": "손에 든 휴대폰 속 청년몽땅정보통 모바일 메인",
-            "path": "local:scripts/sample-img/yi-hero.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": ""
-      },
-      {
-        "id": "s1",
-        "body": "기존 메인은 강한 초록 배경이 페이지 전체를 압도하고, 카테고리 영역이 상단에 놓여\n시각적 위계가 무너지고 정보를 찾기 불편한 상태였습니다.\n\n콘텐츠를 섹션별로 명확하게 나눠 스크롤 흐름이 자연스럽게 이어지도록 재구성했습니다.\n흩어져 있던 맞춤 콘텐츠는 카드로 정리해 원하는 정보를 한눈에 파악할 수 있게 했고,\n맞춤 콘텐츠부터 지원 정보까지 차례로 읽히도록 섹션을 배치했습니다.",
-        "html": "",
-        "type": "basic",
-        "label": "메인 개편",
-        "images": [
-          {
-            "alt": "메인 개편 설명: 맞춤형 정보 카드, 섹션 단위 재구성",
-            "path": "local:scripts/sample-img/yi-s1a.webp",
-            "caption": ""
-          },
-          {
-            "alt": "청년몽땅정보통 모바일 메인과 메뉴 카테고리 칩",
-            "path": "local:scripts/sample-img/yi-s1b.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": "콘텐츠 중심으로\n구조를 재편했습니다."
-      },
-      {
-        "id": "s2",
-        "body": "기존 정책 목록은 셀렉트박스가 많아 모바일에서 공간을 과도하게 차지하고, 탭과 정렬 기준이 모호해 핵심 정보까지 닿기 어려웠습니다. 그래서 복잡한 필터 영역을 정리하고\n페이지 길이를 줄여 달라는 요청이 있었습니다.\n\n여러 개의 셀렉트박스를 필터 버튼 하나로 합쳐 탐색을 시작하는 부담을 줄이고, 탭을 한 줄로 정리한 뒤 목록을 카드형으로 바꿔 원하는 정보에 바로 닿을 수 있게 했습니다.\n그 결과 모바일 기준 페이지 길이가 6.8% 줄었습니다.",
-        "html": "<div class=\"yi-pb\">\n  <div class=\"yi-pb-c yi-pb-a\">\n    <div class=\"yi-pb-t\"><span class=\"yi-pb-l\">문제</span><p>셀렉트박스가 많아 모바일에서 공간을 과도하게 차지하고, 탭·정렬 기준이 모호해 핵심 정보까지 닿기 어려웠습니다.</p></div>\n    <img src=\"{{4}}\" alt=\"기존 정책 목록: 셀렉트박스 다섯 개가 나열된 필터 영역\">\n  </div>\n  <span class=\"yi-pb-ar\" aria-hidden=\"true\">→</span>\n  <div class=\"yi-pb-c yi-pb-b\">\n    <div class=\"yi-pb-t\"><span class=\"yi-pb-l\">개선안</span><p>여러 셀렉트박스를 필터 버튼 하나로 합치고 탭을 한 줄로 정리한 뒤 목록을 카드형으로 바꿔, 모바일 기준 페이지 길이를 6.8% 줄였습니다.</p></div>\n    <img src=\"{{5}}\" alt=\"개편한 정책 목록: 필터 버튼 하나와 한 줄 탭, 카드형 목록\">\n  </div>\n</div>\n<div class=\"yi-gal\">\n<img class=\"yi-g\" src=\"{{1}}\" alt=\"정책 필터 개편 설명: 필터 영역 통합, 탭 정리와 카드형 구조\">\n<img class=\"yi-g\" src=\"{{2}}\" alt=\"정책 대상 필터 칩과 모바일 정책 검색 화면\">\n<img class=\"yi-g\" src=\"{{3}}\" alt=\"서울시 정책 검색 PC 화면: 선택한 필터와 정책 카드 목록\">\n</div>\n<style>\n  .yi-pb { display: flex; align-items: center; gap: calc(16 * var(--u)); margin-bottom: calc(60 * var(--u)); }\n  .yi-pb-c { flex: 1; display: flex; gap: calc(10 * var(--u)); height: calc(244 * var(--u)); padding: calc(28 * var(--u)) calc(32 * var(--u)) 0; border-radius: calc(20 * var(--u)); overflow: hidden; box-sizing: border-box; }\n  .yi-pb-a { background: #fff; border: 1px solid #E3E6E8; }\n  .yi-pb-b { background: #121212; }\n  .yi-pb-t { flex: 0 0 calc(222 * var(--u)); }\n  .yi-pb-l { display: inline-block; padding: calc(5 * var(--u)) calc(11 * var(--u)); border-radius: 100px; font: 700 max(12px, calc(13 * var(--u)))/1.25 var(--ko); color: #fff; background: #838383; }\n  .yi-pb-b .yi-pb-l { background: #1D2CEF; }\n  .yi-pb-t p { margin: calc(6 * var(--u)) 0 0; word-break: keep-all; }\n  .yi-pb-a p { font: 500 max(14px, calc(17 * var(--u)))/1.6 var(--ko); color: #333; }\n  .yi-pb-b p { font: 700 max(15px, calc(19 * var(--u)))/1.6 var(--ko); color: #fff; }\n  .yi-pb-c img { flex: 1; min-width: 0; align-self: flex-start; display: block; width: calc(340 * var(--u)); height: auto; border-radius: calc(8 * var(--u)); }\n  .yi-pb-a img { border: 1px solid #E3E6E8; }\n  .yi-pb-ar { flex: none; font: 700 max(18px, calc(24 * var(--u)))/1 var(--ko); color: #1D2CEF; }\n  .yi-gal { display: grid; gap: calc(20 * var(--u)); }\n  .yi-g { display: block; width: 100%; height: auto; }\n  @media (max-width: 1023px) {\n    .yi-pb { flex-direction: column; gap: 12px; margin-bottom: 32px; }\n    .yi-pb-c { width: 100%; height: auto; flex-direction: column; gap: 16px; padding: 22px 20px 0; }\n    .yi-pb-t { flex: none; }\n    .yi-pb-c img { width: 100%; aspect-ratio: 340 / 200; object-fit: cover; object-position: top; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }\n    .yi-pb-ar { transform: rotate(90deg); }\n    .yi-gal { gap: 12px; }\n  }\n</style>",
-        "type": "code",
-        "label": "정책 필터",
-        "images": [
-          {
-            "alt": "정책 필터 개편 설명: 필터 영역 통합, 탭 정리와 카드형 구조",
-            "path": "local:scripts/sample-img/yi-s2a.webp",
-            "caption": ""
-          },
-          {
-            "alt": "정책 대상 필터 칩과 모바일 정책 검색 화면",
-            "path": "local:scripts/sample-img/yi-s2b.webp",
-            "caption": ""
-          },
-          {
-            "alt": "서울시 정책 검색 PC 화면: 선택한 필터와 정책 카드 목록",
-            "path": "local:scripts/sample-img/yi-s2c.webp",
-            "caption": ""
-          },
-          {
-            "alt": "",
-            "path": "local:scripts/sample-img/yi-asis.webp",
-            "caption": ""
-          },
-          {
-            "alt": "",
-            "path": "local:scripts/sample-img/yi-tobe.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": "필터를 줄여\n탐색 효율을 높였습니다."
-      }
-    ],
-    "published": true,
-    "sort_order": 6,
-    "custom_css": ""
-  },
-  {
-    "slug": "seoul-youngtech",
-    "title": "서울영테크",
-    "summary": "서울 청년 재무 상담·금융 교육 사이트 고도화 — 재무진단과 메인 핵심 서비스 개선",
-    "description": "서울영테크는 서울 청년의 재무 상담과 금융 교육을 지원하는 사이트입니다. 고도화 사업으로 메인부터 서브 페이지까지 함께 진행했고, 그중 개선 효과가 가장 컸던 재무진단과 메인의 핵심 서비스 영역을 중심으로 정리했습니다. 헤더·푸터·폰트를 바꿀 수 없는 조건 안에서 진행했습니다.",
-    "category": "",
-    "client": "서울특별시",
-    "role": "UX/UI 디자인",
-    "period": "2025",
-    "type": "고도화",
-    "tags": [],
-    "kind": "WORK",
-    "platform": "RESPONSIVE WEB",
-    "extra_tags": [],
-    "filters": [
-      "UX DESIGN"
-    ],
-    "contribution": "",
-    "site_url": "https://youth.seoul.go.kr/youngtech/main",
-    "show_on_wall": true,
-    "show_on_archive": true,
-    "wall_order": 12,
-    "thumbnail": "local:scripts/sample-img/t-yeongtech.webp",
-    "sections": [
-      {
-        "id": "hero",
-        "body": "",
-        "html": "",
-        "type": "basic",
-        "label": "",
-        "images": [
-          {
-            "alt": "서울영테크 재무진단 안내 화면 태블릿·모바일 목업",
-            "path": "local:scripts/sample-img/yt-hero.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": ""
-      },
-      {
-        "id": "s1",
-        "body": "기존 재무진단은 두 진단 유형의 컬러와 배치가 달라 시선이 분산되고, 모든 질문이 한 페이지에 나열돼 시작하기 전부터 부담을 주는 구조였습니다. 한 페이지에 한 질문씩 답하는 방식을 먼저 제안하여 보여주었습니다. MBTI 재무진단과 기초 금융역량 진단은 같은 비중의 카드로 정리해 두 진단의 차이를 한눈에 보이게 했습니다. 상단에는 지금 몇 단계인지 진행률을 보여 주어, 끝까지 마칠 수 있다는 기대감을 주고 중간에 그만두는 일을 줄이도록 설계했습니다.",
-        "html": "<div class=\"yt-pb\">\n  <div class=\"yt-pb-c yt-pb-a\">\n    <div class=\"yt-pb-t\"><span class=\"yt-pb-l\">문제</span><p>두 진단 유형의 컬러와 배치로 시선이 분산되고, 모든 질문이 한 페이지에 나열돼 시작 전부터 압도감을 주는 구조였습니다.</p></div>\n    <img src=\"{{5}}\" alt=\"기존 재무진단: 모든 질문이 한 페이지에 나열된 화면\">\n  </div>\n  <span class=\"yt-pb-ar\" aria-hidden=\"true\">→</span>\n  <div class=\"yt-pb-c yt-pb-b\">\n    <div class=\"yt-pb-t\"><span class=\"yt-pb-l\">개선안</span><p>별도 요구사항 없이, 모든 질문이 나열된 설문을 한 페이지에 한 질문씩 답하는 방식으로 제안하여 적용하였습니다.</p></div>\n    <img src=\"{{6}}\" alt=\"개선한 재무진단: 한 페이지에 한 질문씩 답하는 화면\">\n  </div>\n</div>\n<img class=\"yt-img\" src=\"{{1}}\" alt=\"재무진단 개선 화면: 진단 유형 카드, 진행률 표시, 단계별 질문 구성\">\n<div class=\"yt-mo\" aria-label=\"모바일 재무진단 흐름: 안내, 진단, 결과\">\n  <div class=\"yt-cell\" style=\"left:7.982%\"><div class=\"yt-win\"><img src=\"{{2}}\" alt=\"모바일 재무 진단 안내 화면\"></div></div>\n  <div class=\"yt-cell\" style=\"left:37.199%\"><div class=\"yt-win\"><img src=\"{{3}}\" alt=\"모바일 MBTI 재무 진단 질문 화면\"></div></div>\n  <div class=\"yt-cell\" style=\"left:66.416%\"><div class=\"yt-win\"><img src=\"{{4}}\" alt=\"모바일 MBTI 재무 진단 결과 화면\"></div></div>\n</div>\n<style>\n  /* 문제 → 개선안 (피그마 카드 638×244, 이미지 340×260 위 맞춤·아래 넘침) */\n  .yt-pb { display: flex; align-items: center; gap: calc(16 * var(--u)); margin-bottom: calc(60 * var(--u)); }\n  .yt-pb-c { flex: 1; display: flex; gap: calc(10 * var(--u)); height: calc(244 * var(--u)); padding: calc(28 * var(--u)) calc(32 * var(--u)) 0; border-radius: calc(20 * var(--u)); overflow: hidden; box-sizing: border-box; }\n  .yt-pb-a { background: #fff; border: 1px solid #E3E6E8; }\n  .yt-pb-b { background: #121212; }\n  .yt-pb-t { flex: 0 0 calc(222 * var(--u)); }\n  .yt-pb-l { display: inline-block; padding: calc(5 * var(--u)) calc(11 * var(--u)); border-radius: 100px; font: 700 max(12px, calc(13 * var(--u)))/1.25 var(--ko); color: #fff; background: #838383; }\n  .yt-pb-b .yt-pb-l { background: #048B84; }\n  .yt-pb-t p { margin: calc(6 * var(--u)) 0 0; word-break: keep-all; }\n  .yt-pb-a p { font: 500 max(14px, calc(17 * var(--u)))/1.6 var(--ko); color: #333; }\n  .yt-pb-b p { font: 700 max(15px, calc(19 * var(--u)))/1.6 var(--ko); color: #fff; }\n  .yt-pb-c img { flex: 1; min-width: 0; align-self: flex-start; display: block; width: calc(340 * var(--u)); height: auto; border-radius: calc(8 * var(--u)); }\n  .yt-pb-a img { border: 1px solid #E3E6E8; }\n  .yt-pb-ar { flex: none; font: 700 max(18px, calc(24 * var(--u)))/1 var(--ko); color: #048B84; }\n  @media (max-width: 1023px) {\n    .yt-pb { flex-direction: column; gap: 12px; margin-bottom: 32px; }\n    .yt-pb-c { width: 100%; height: auto; flex-direction: column; gap: 16px; padding: 22px 20px 0; }\n    .yt-pb-t { flex: none; }\n    .yt-pb-c img { width: 100%; aspect-ratio: 340 / 200; object-fit: cover; object-position: top; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }\n    .yt-pb-ar { transform: rotate(90deg); }\n  }\n  .yt-img { display: block; width: 100%; height: auto; }\n  /* 피그마 1328×800 타일, 폰 화면 340×700 (x 106 / 494 / 882, y 50), 라운드 28 */\n  .yt-mo { position: relative; margin-top: calc(20 * var(--u)); aspect-ratio: 1328 / 800; background: #E8F3F2; }\n  .yt-cell { position: absolute; top: 6.25%; width: 25.602%; height: 87.5%; }\n  .yt-win { width: 100%; height: 100%; overflow: hidden; background: #fff; border-radius: 8.235% / 4%; box-shadow: 0 calc(16 * var(--u)) calc(40 * var(--u)) rgba(0,0,0,.14); }\n  .yt-win img { display: block; width: 100%; height: auto; }\n</style>",
-        "type": "code",
-        "label": "재무진단",
-        "images": [
-          {
-            "path": "local:scripts/sample-img/yt-diag.webp",
-            "caption": ""
-          },
-          {
-            "path": "local:scripts/sample-img/yt-m1.webp",
-            "caption": ""
-          },
-          {
-            "path": "local:scripts/sample-img/yt-m2.webp",
-            "caption": ""
-          },
-          {
-            "path": "local:scripts/sample-img/yt-m3.webp",
-            "caption": ""
-          },
-          {
-            "path": "local:scripts/sample-img/yt-asis.webp",
-            "caption": ""
-          },
-          {
-            "path": "local:scripts/sample-img/yt-tobe.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": "재무진단의\n인지 부하를 줄였습니다."
-      },
-      {
-        "id": "s2",
-        "body": "기존 메인은 핵심 서비스인 재무 상담과 영테크 클래스가 시각적으로 충분히 강조되지 않아, 첫 화면에서 서비스 정체성을 파악하기 어려웠습니다. 고도화 사업 특성상 헤더·푸터·폰트는 바꿀 수 없어, 그 안에서 할 수 있는 개선을 찾았습니다.\n\n재무 상담·영테크 클래스·영:톡스·영:클럽 네 가지 핵심 서비스를 각각의 카드로 나눠 첫 화면에서 바로 보이게 하고, 회원별 추천 교육 콘텐츠 영역을 새로 추가했습니다.",
-        "html": "<img class=\"yt-img\" src=\"{{1}}\" alt=\"메인 개선 화면: 핵심 서비스 카드 4개, 회원별 추천 교육 콘텐츠\">\n<style>\n  .yt-img { display: block; width: 100%; height: auto; }\n</style>",
-        "type": "code",
-        "label": "메인",
-        "images": [
-          {
-            "path": "local:scripts/sample-img/yt-main.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": "핵심 서비스를\n돋보이게 했습니다."
-      }
-    ],
-    "published": true,
-    "sort_order": 7,
-    "custom_css": ""
-  },
-  {
-    "slug": "seoul-gallery",
-    "title": "서울갤러리",
-    "summary": "서울시 정책을 전시로 소개하는 갤러리의 홈페이지",
-    "description": "서울갤러리 홈페이지 구축 프로젝트로, 현재 실제로 오픈해 운영 중인 사이트입니다. PC·태블릿·모바일 반응형 화면과 국문·영문 페이지까지 함께 디자인했습니다.",
-    "category": "",
-    "client": "서울갤러리",
-    "role": "UX/UI 디자인",
-    "period": "2025",
-    "type": "구축",
-    "tags": [],
-    "kind": "WORK",
-    "platform": "RESPONSIVE WEB",
-    "extra_tags": [],
-    "filters": [
-      "VISUAL DESIGN",
-      "UX DESIGN"
-    ],
-    "contribution": "",
-    "site_url": "https://www.seoul.go.kr/seoulgallery/",
-    "show_on_wall": false,
-    "show_on_archive": true,
-    "thumbnail": "local:scripts/sample-img/t-seoulgallery.webp",
-    "sections": [
-      {
-        "id": "s0",
-        "body": "",
-        "html": "<div class=\"sg-hero\">\n  <img class=\"sg-bg\" src=\"{{1}}\" alt=\"두 손으로 든 태블릿 속 서울갤러리 PC 메인\">\n  <div class=\"sg-scr\" data-autoscroll=\"18\"><img src=\"{{2}}\" alt=\"서울갤러리 PC 메인 전체 화면\"></div>\n</div>\n<style>\n  .sg-hero { position: relative; aspect-ratio: 1328 / 747; overflow: hidden; background: #000817; }\n  .sg-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }\n  .sg-scr { position: absolute; left: 17.613%; top: 12.503%; width: 64.774%; height: 74.766%; overflow: hidden; border-radius: calc(8 * var(--u)); background: #fff; }\n  .sg-scr img { display: block; width: 100%; height: auto; }\n</style>",
-        "type": "code",
-        "label": "",
-        "images": [
-          {
-            "path": "local:scripts/sample-img/sg-hero.webp",
-            "caption": ""
-          },
-          {
-            "path": "local:scripts/sample-img/sg-pcmain.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": ""
-      },
-      {
-        "id": "s1",
-        "body": "어두운 전시장 사진을 첫 화면에 크게 두고, 바로 아래에 관람 일정 캘린더와 운영 시간을 배치해 방문 전에 필요한 정보를 먼저 확인할 수 있게 했습니다. 이어서 전시관, 프로그램, 대관 안내, 공지사항을 차례로 두고, 같은 구성을 태블릿·모바일과 영문 페이지까지 이어 갔습니다.\n\n갤러리 소개, 공간 안내, 미래서울도시관, 프로그램 일정 같은 서브 페이지도 메인과 같은 톤과 구성 규칙으로 이어 디자인했습니다.",
-        "html": "",
-        "type": "basic",
-        "label": "메인 · 서브",
-        "images": [
-          {
-            "alt": "서울갤러리 PC·모바일 메인 화면 목업",
-            "path": "local:scripts/sample-img/sg-resp.webp",
-            "caption": ""
-          },
-          {
-            "alt": "서울갤러리 전시 공간 사진, 3D 아이콘, 서브 페이지 화면 모음",
-            "path": "local:scripts/sample-img/sg-sub.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": "방문 정보를 먼저,\n전시는 크게 보여 줬습니다."
-      }
-    ],
-    "published": true,
-    "sort_order": 8,
-    "custom_css": ""
-  },
-  {
-    "slug": "incheon-isum",
-    "title": "인천 섬 포털",
-    "summary": "인천의 섬 관광 정보를 한곳에 모은 사이트",
-    "description": "인천 섬 포털은 인천의 섬 관광 정보를 한곳에 모은 사이트로, 2024년에 문을 열었습니다.\n\n메인은 이달의 추천 섬 사진과 날씨, 테마여행을 바로 볼 수 있게 구성했고, 168개 섬의 정보를 담은 '인천의 섬' 페이지는 바닷속으로 내려가는 인포그래픽으로 꾸몄습니다. 누구와, 언제, 무엇을 할지 골라 찾는 맞춤 검색도 함께 디자인했습니다.",
-    "category": "",
-    "client": "인천관광공사",
-    "role": "UX/UI 디자인",
-    "period": "2024",
+    "client": "한국환경공단",
+    "role": "UI/UX 디자인",
+    "period": "2026",
     "type": "구축",
     "tags": [],
     "kind": "WORK",
@@ -772,21 +1209,22 @@
       "VISUAL DESIGN"
     ],
     "contribution": "",
-    "site_url": "https://isum.incheon.go.kr/index.do",
-    "show_on_wall": false,
+    "site_url": "",
+    "show_on_wall": true,
     "show_on_archive": true,
-    "thumbnail": "local:scripts/sample-img/t-incheon.webp",
+    "wall_order": 5,
+    "thumbnail": "local:scripts/sample-img/jw-thumb.webp",
     "sections": [
       {
-        "id": "s0",
+        "id": "hero",
         "body": "",
         "html": "",
         "type": "basic",
         "label": "",
         "images": [
           {
-            "alt": "노트북·휴대폰 속 인천 섬 포털 메인 화면 목업",
-            "path": "local:scripts/sample-img/ic-hero.webp",
+            "alt": "자원순환마루 PC·모바일 화면 모음",
+            "path": "local:scripts/sample-img/jw-hero.webp",
             "caption": ""
           }
         ],
@@ -796,55 +1234,38 @@
       },
       {
         "id": "s1",
-        "body": "첫 화면은 이달의 추천 섬 사진을 크게 보여 주고, 바로 아래에 날짜와 날씨, 기온 같은 여행 정보를 한 줄로 정리했습니다. 그 아래로 테마여행 A-Z, 섬 소식과 여행 팁, 관광지 사진 카드, 여행 영상이 이어집니다.\n\n168개 섬의 정보를 담은 '인천의 섬' 페이지는 위치와 유인·무인 섬 수, 면적, 해안선 길이, 갯벌 현황을 바닷속으로 내려가듯 이어지는 인포그래픽으로 풀어, 숫자 위주의 정보도 한 장의 그림처럼 볼 수 있게 했습니다.",
-        "html": "<div class=\"ic-two\">\n  <img class=\"ic-hand\" src=\"{{1}}\" alt=\"손에 든 휴대폰 속 인천 섬 포털 모바일 메인\">\n  <div class=\"ic-pc\"><div class=\"ic-win\" data-autoscroll=\"12\"><img src=\"{{2}}\" alt=\"인천 섬 포털 PC 메인 전체 화면\"></div></div>\n</div>\n<div class=\"ic-isl\"><div class=\"ic-win2\" data-autoscroll=\"16\"><img src=\"{{3}}\" alt=\"인천의 섬 인포그래픽 페이지 전체 화면\"></div></div>\n<style>\n  .ic-two { display: grid; grid-template-columns: 1fr 1fr; gap: calc(20 * var(--u)); }\n  .ic-hand { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }\n  .ic-pc { position: relative; aspect-ratio: 1 / 1; background: #EAF1F8; overflow: hidden; }\n  .ic-win { position: absolute; left: 6.116%; top: 6.116%; width: 87.768%; height: 87.768%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #fff; box-shadow: 0 calc(12 * var(--u)) calc(32 * var(--u)) rgba(0, 0, 0, .12); }\n  .ic-isl { position: relative; aspect-ratio: 1328 / 780; background: #EAF1F8; overflow: hidden; margin-top: calc(20 * var(--u)); }\n  .ic-win2 { position: absolute; left: 9.036%; top: 8.205%; width: 81.928%; height: 83.59%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #fff; box-shadow: 0 calc(12 * var(--u)) calc(32 * var(--u)) rgba(0, 0, 0, .12); }\n  .ic-win img, .ic-win2 img { display: block; width: 100%; height: auto; }\n  @media (max-width: 1023px) { .ic-two { grid-template-columns: 1fr; gap: 12px; } .ic-isl { margin-top: 12px; } }\n</style>",
+        "body": "전달받은 기획안을 바탕으로 화면 구성을 직접 정리했습니다.\n통계·실천 플랫폼·자료 바로가기가 한 흐름으로 읽히도록 섹션을 배치했습니다.\n\n첫 화면에서 주요 통계를 바로 보여 주고, 그 아래로 자원순환 실천플랫폼, 실적보고·통계,\n소식·가격·종합정보, 관련 시스템 바로가기를 차례로 두어 필요한 정보를 순서대로 찾을 수 있게 했습니다.",
+        "html": "<div class=\"jw-pc\">\n  <div class=\"jw-win\" data-autoscroll=\"15\"><img src=\"{{1}}\" alt=\"자원순환마루 PC 화면\"></div>\n</div>\n<img class=\"jw-mo\" src=\"{{2}}\" alt=\"자원순환마루 모바일 화면\">\n<img class=\"jw-guide\" src=\"{{3}}\" alt=\"자원순환마루 컬러 가이드\">\n<style>\n  .jw-pc { position: relative; aspect-ratio: 1328 / 756; background: #E7F1EC; overflow: hidden; }\n  .jw-win { position: absolute; left: 9.036%; top: 9.524%; width: 81.928%; height: 80.952%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #fff; box-shadow: 0 calc(24 * var(--u)) calc(60 * var(--u)) rgba(20, 30, 50, .18); }\n  .jw-win img { display: block; width: 100%; height: auto; }\n  .jw-mo { display: block; width: 100%; height: auto; margin-top: calc(20 * var(--u)); }\n  .jw-guide { display: block; width: 100%; height: auto; margin-top: calc(20 * var(--u)); }\n</style>",
         "type": "code",
-        "label": "메인 · 인천의 섬",
+        "label": "메인 디자인",
         "images": [
           {
-            "path": "local:scripts/sample-img/ic-hand.webp",
+            "path": "local:scripts/sample-img/jw-pclong.webp",
             "caption": ""
           },
           {
-            "path": "local:scripts/sample-img/ic-pcmain.webp",
+            "path": "local:scripts/sample-img/jw-mo.webp",
             "caption": ""
           },
           {
-            "path": "local:scripts/sample-img/ic-islands.webp",
+            "path": "local:scripts/sample-img/jw-guide.webp",
             "caption": ""
           }
         ],
         "layout": "1",
         "points": [],
-        "heading": "섬의 풍경이 먼저\n보이도록 했습니다."
-      },
-      {
-        "id": "s2",
-        "body": "검색 창에서는 '친구와 겨울에 체험을 즐기고 싶어요'처럼 누구와, 언제, 무엇을 하고 싶은지 골라 문장을 완성하면 맞춤 결과를 보여 줍니다. 선택지는 누구와 4가지, 언제 4가지, 무엇을 9가지로 나누고, 항목마다 아이콘을 붙여 한눈에 고를 수 있게 했습니다.",
-        "html": "",
-        "type": "basic",
-        "label": "검색",
-        "images": [
-          {
-            "alt": "맞춤 정보 검색: 누구와·언제·무엇을 골라 문장을 완성하는 검색 화면",
-            "path": "local:scripts/sample-img/ic-search.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": "문장을 완성하듯\n여행지를 찾게 했습니다."
+        "heading": "기획부터 디자인까지\n메시지를 구체화했습니다."
       }
     ],
     "published": true,
-    "sort_order": 9,
+    "sort_order": 14,
     "custom_css": ""
   },
   {
     "slug": "yamyamlog",
     "title": "얌얌로그",
-    "summary": "고양이 네 마리가\n어떤 간식을 잘 먹는지\n기록하는 앱입니다.",
-    "description": "얌얌로그는 고양이 네 마리가 어떤 간식을 잘 먹는지 기록하는 앱입니다. 입맛이 까다로운 아이들이라 잘 먹은 간식과 남긴 간식을 적어 두고, 다시 살 때 참고하려고 만들었습니다. 반응은 숫자 대신 표정으로 남기고, 제품 사진은 이름으로 찾아 바로 넣을 수 있게 했습니다. 디자인부터 구현까지 AI와 함께 했고, 홈 화면에 설치해 유용하게 사용하고 있습니다.",
+    "summary": "고양이가 어떤 간식을 잘 먹는지\n기록하는 앱입니다.",
+    "description": "얌얌로그는 고양이가 어떤 간식을 잘 먹는지 기록하는 앱입니다. 입맛이 까다로운 고양이들이 잘 먹은 간식과 남긴 간식을 적어 두고, 다시 살 때 참고하려고 만들었습니다. 반응은 숫자 대신 표정으로 남기고, 제품 사진은 이름으로 찾아 바로 넣을 수 있게 했습니다. 디자인부터 구현까지 AI와 함께 했고, 홈 화면에 설치해 유용하게 사용하고 있습니다.",
     "category": "",
     "client": "",
     "role": "기획 · 디자인 · 개발",
@@ -890,7 +1311,7 @@
       },
       {
         "id": "s1",
-        "body": "한 번의 기록에는 제품 이름과 고양이별 표정이 기본으로 들어가고, 필요하면 사진·종류·원료·메모를 더 남길 수 있습니다. 종류는 습식·간식·트릿·츄르처럼 칩으로 고르고, 원료도 닭가슴살·연어·북어처럼 눌러서 고릅니다. 이렇게 모인 기록으로 고양이별 통계를 만들었습니다. 아이마다 좋아하는 것 TOP 3와 좋아하는 원료 비율, 잘 안 먹는 피하는 것 목록을 따로 보여 줘서, 다음 간식을 살 때 어떤 원료를 고르면 되는지 바로 알 수 있습니다.",
+        "body": "기록에는 제품 이름과 고양이마다 남긴 표정이 들어가고, 필요하면 사진·종류·원료·메모를 더합니다. 종류는 습식·간식·트릿·츄르처럼 칩으로 고르고, 원료도 닭가슴살·연어·북어처럼 눌러서 고릅니다. 이렇게 모인 기록으로 고양이마다 통계를 볼 수 있게 했습니다. 좋아하는 것 TOP 3와 좋아하는 원료 비율, 잘 안 먹는 간식을 모은 '피하는 것' 목록을 따로 보여 줘서, 다음 간식을 살 때 어떤 원료를 고르면 되는지 바로 알 수 있습니다.",
         "label": "표정",
         "images": [
           {
@@ -913,19 +1334,19 @@
         "points": [
           [
             "문제",
-            "네 마리 입맛이 제각각이라, 다시 살 때 누가 무엇을 잘 먹었는지 기억만으로는 헷갈렸습니다."
+            "고양이들의 입맛이 제각각이라, 각자의 기호를 기억만으로는 정확히 떠올리기 어려웠습니다."
           ],
           [
             "가설",
-            "점수 대신 표정 하나로 남기면 기록이 부담스럽지 않아 꾸준히 쌓일 거라고 봤습니다."
+            "점수 대신 표정으로 가볍게 기록하고 좋아하는 성분까지 남겨, 쌓인 데이터로 실패 없는 구매를 돕고자 했습니다."
           ],
           [
             "설계 결정",
-            "반응은 표정 3단계로 남기고, 종류·원료는 칩으로 고르고, 이름만 치면 제품 정보와 사진이 채워지게 했습니다."
+            "반응은 표정 3단계, 종류·원료는 칩으로 고르고 이름만 입력하면 네이버 이미지 검색으로 사진이 채워지게 했습니다."
           ],
           [
             "결과",
-            "할인하는 간식을 살 때도 기록을 보고 먹던 맛을 바로 고릅니다. 재구매를 정할 때 늘 확인하고, 취향이 바뀌면 고쳐 적습니다."
+            "간식이나 습식을 살 때 기록을 보고 잘 먹던 맛을 실패 없이 고르고, 취향이 바뀌어도 그때그때 고쳐 둡니다."
           ]
         ],
         "heading": "표정 하나로\n기호도를 읽게 했습니다."
@@ -942,12 +1363,130 @@
           }
         ],
         "layout": "1",
-        "heading": "디자인은 직접,\n구현은 AI와 함께 했습니다."
+        "heading": "디자인 규칙은 직접 정하고, 구현은 AI와 함께 했습니다."
       }
     ],
     "published": true,
-    "sort_order": 10,
-    "custom_css": ".dt-pts{gap:calc(20 * var(--u));counter-reset:pt;margin-bottom:calc(120 * var(--u))}\n.dt-pts div{border:1px solid #E3DBD4;border-radius:calc(24 * var(--u));background:#fff;padding:calc(32 * var(--u));counter-increment:pt}\n.dt-pts div:last-child{background:#FF6411;border-color:#FF6411}\n.dt-pts b{font:700 max(12px,calc(14 * var(--u)))/1.4 var(--ko);color:#FF6411}\n.dt-pts b::before{content:counter(pt,decimal-leading-zero) \"\\00a0\\00a0\"}\n.dt-pts span{margin-top:calc(14 * var(--u));font:600 max(15px,calc(18 * var(--u)))/1.6 var(--ko);color:#33292A;word-break:keep-all}\n.dt-pts div:last-child b,.dt-pts div:last-child span{color:#fff}\n@media (max-width:1023px){.dt-pts{gap:12px;margin-bottom:40px}.dt-pts div{padding:22px 20px}}"
+    "sort_order": 15,
+    "custom_css": ".dt-pts{gap:calc(20 * var(--u));counter-reset:pt;margin-bottom:calc(120 * var(--u))}\n.dt-pts div{border:1px solid #E3DBD4;border-radius:calc(24 * var(--u));background:#fff;padding:calc(32 * var(--u));counter-increment:pt}\n.dt-pts div:last-child{background:#FF6411;border-color:#FF6411}\n.dt-pts b{font:700 max(12px,calc(14 * var(--u)))/1.4 var(--ko);color:#FF6411}\n.dt-pts b::before{content:counter(pt,decimal-leading-zero) \"\\00a0\\00a0\"}\n.dt-pts span{margin-top:calc(14 * var(--u));font:600 max(15px,calc(18 * var(--u)))/1.6 var(--ko);color:#33292A;word-break:keep-all}\n.dt-pts div:last-child b,.dt-pts div:last-child span{color:#fff}\n@media (max-width:1023px){.dt-pts{gap:12px;margin-bottom:40px}.dt-pts div{padding:22px 20px}}\n/* 맨 아래 이미지의 흰 바탕이 페이지 배경과 어긋나지 않게 */\n.dt-main .dt-sec:nth-last-of-type(1) .gal figure{background:var(--paper)}\n.dt-main .dt-sec:nth-last-of-type(1) .gal img{mix-blend-mode:multiply}"
+  },
+  {
+    "slug": "smart-stroke",
+    "title": "Smart Stroke",
+    "title_br": "Smart\nStroke",
+    "summary": "대한뇌졸중학회 뇌졸중 예후 예측·관리 앱",
+    "description": "Smart Stroke는 대한뇌졸중학회의 뇌졸중 예후 예측·관리 앱입니다. 시민에게는 뇌졸중에 대한 올바른 인식과 위험성을 알리고, 의료진에게는 환자 관리와 처치를 돕고, 환자에게는 혈압·복용 약물 관리와 약물 알람으로 재발 관리를 돕습니다. 2018년 2~3월에 작업해 출시했고, 앱 화면 디자인을 혼자 맡았습니다.",
+    "category": "",
+    "client": "대한뇌졸중학회",
+    "role": "UI 디자인 (디자인 100%)",
+    "period": "2018",
+    "type": "구축",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "APP",
+    "extra_tags": [],
+    "filters": [
+      "UX DESIGN",
+      "VISUAL DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "",
+    "show_on_wall": false,
+    "show_on_archive": false,
+    "thumbnail": "local:scripts/sample-img/t-smartstroke.webp",
+    "sections": [
+      {
+        "id": "hero",
+        "body": "",
+        "html": "",
+        "type": "basic",
+        "label": "",
+        "images": [
+          {
+            "alt": "Smart Stroke 주요 화면 목업: 사용자 선택, 메인, 혈압 그래프",
+            "path": "local:scripts/sample-img/sk-hero.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      },
+      {
+        "id": "s1",
+        "body": "처음 화면에서 일반인인지 의료진인지 고르면 그에 맞는 카테고리로 메뉴가 보이도록 설계했습니다. 환자는 혈압을 기록해 그래프로 흐름을 보고, 복용하는 약을 등록해 알람을 받을 수 있습니다. 자주 쓰는 작업은 플로팅 액션 버튼으로 바로 할 수 있게 하고, 밝고 팬시한 색으로 친근한 이미지를 주도록 했습니다.",
+        "html": "<img class=\"sk-img\" src=\"{{1}}\" alt=\"Smart Stroke 화면 목업: 환자 정보, 플로팅 메뉴, 약물 리스트와 알람, 약물 추가, 약 선택\">\n<div class=\"sk-cs\" aria-label=\"컬러 시스템\">\n  <ul><li class=\"sk-c\" style=\"background:#FFFFFF\"><b>white</b><span>#FFFFFF</span></li><li class=\"sk-c\" style=\"background:#58D3EF\"><b>aqua</b><span>#58D3EF</span></li><li class=\"sk-c sk-w\" style=\"background:#8A86F5\"><b>purple</b><span>#8A86F5</span></li><li class=\"sk-c\" style=\"background:#FFE200\"><b>yellow</b><span>#FFE200</span></li><li class=\"sk-c sk-w\" style=\"background:#5499F4\"><b>blue</b><span>#5499F4</span></li><li class=\"sk-c sk-w\" style=\"background:#3B4D5B\"><b>deep gray</b><span>#3B4D5B</span></li></ul>\n</div>\n<style>\n  .sk-img { display: block; width: 100%; height: auto; }\n  .sk-cs { margin-top: calc(20 * var(--u)); padding: calc(40 * var(--u)); background: #F1F2F6; }\n  .sk-cs ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(12 * var(--u)); }\n  .sk-c { display: flex; flex-direction: column; justify-content: space-between; height: calc(180 * var(--u)); padding: calc(24 * var(--u)); border-radius: calc(14 * var(--u)); box-sizing: border-box; color: #111; }\n  .sk-w { color: #fff; }\n  .sk-c b { font: 700 max(15px, calc(18 * var(--u)))/1.3 var(--ko); }\n  .sk-c span { font: 500 max(12px, calc(14 * var(--u)))/1.3 var(--ko); }\n  @media (max-width: 1023px) {\n    .sk-cs { margin-top: 12px; padding: 16px; }\n    .sk-cs ul { grid-template-columns: 1fr 1fr; gap: 8px; }\n    .sk-c { height: 104px; padding: 16px; border-radius: 12px; }\n  }\n</style>",
+        "type": "code",
+        "label": "구성",
+        "images": [
+          {
+            "path": "local:scripts/sample-img/sk-screens.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "사용자에 따라 메뉴를 나누고,\n환자의 매일을 기록하게."
+      }
+    ],
+    "published": false,
+    "sort_order": 16,
+    "custom_css": ""
+  },
+  {
+    "slug": "kocom-wallpad",
+    "title": "Kocom 월패드",
+    "summary": "",
+    "description": "",
+    "category": "",
+    "client": "",
+    "role": "",
+    "period": "2019",
+    "type": "개인 프로젝트",
+    "tags": [],
+    "kind": "NOT WORK",
+    "platform": "",
+    "extra_tags": [],
+    "filters": [
+      "UX DESIGN",
+      "VISUAL DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "",
+    "show_on_wall": false,
+    "show_on_archive": false,
+    "sections": [],
+    "published": false,
+    "sort_order": 17,
+    "custom_css": ""
+  },
+  {
+    "slug": "weekly-chest",
+    "title": "Weekly Chest Cases",
+    "summary": "",
+    "description": "",
+    "category": "",
+    "client": "",
+    "role": "",
+    "period": "2017",
+    "type": "구축",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "APP",
+    "extra_tags": [],
+    "filters": [
+      "UX DESIGN",
+      "VISUAL DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "",
+    "show_on_wall": false,
+    "show_on_archive": false,
+    "thumbnail": "local:scripts/sample-img/t-wcc.webp",
+    "sections": [],
+    "published": false,
+    "sort_order": 18,
+    "custom_css": ""
   },
   {
     "slug": "med-tracker",
@@ -972,7 +1511,7 @@
     "site_url": "",
     "show_on_wall": true,
     "show_on_archive": true,
-    "wall_order": 6,
+    "wall_order": 3,
     "thumbnail": "local:scripts/sample-img/t-bokyak.webp",
     "sections": [
       {
@@ -1016,18 +1555,85 @@
       },
       {
         "id": "s2",
-        "body": "아이디어 구상과 필요한 기능은 직접 정하고, 시안 없이 AI와 바로 화면을 만들었습니다. 핸드폰에 설치해 매일 써 보며 불편한 점을 찾았고, 그때마다 AI와 함께 고쳐 나갔습니다. 복용 중인 약의 다음 복용 시각에 맞춰 알림이 정확히 오도록, 서버가 그 시각에 알림을 보내는 구조로 만들었습니다.",
-        "html": "<div class=\"mt-dark\">\n  <h4>AI와 함께 설계한 알림 구조</h4>\n  <ol class=\"mt-flow\"><li class=\"mt-st\"><b>앱</b><span>다음 복용 시각 예약</span></li><li class=\"mt-st\"><b>Supabase</b><span>예약 저장</span></li><li class=\"mt-st\"><b>pg_cron</b><span>1분마다 확인</span></li><li class=\"mt-st\"><b>Edge Function</b><span>때가 된 알림만 발송</span></li><li class=\"mt-st mt-last\"><b>핸드폰</b><span>APNs로 알림 도착</span></li></ol>\n  <ul class=\"mt-stack\"><li><span>AI</span><b>Claude Code</b></li><li><span>프론트엔드</span><b>Vanilla JS · PWA</b></li><li><span>데이터</span><b>localStorage · Supabase 백업</b></li><li><span>배포</span><b>GitHub Pages</b></li></ul>\n</div>\n<div class=\"mt-fixes\">\n  <h4>써 보며 찾은 문제, AI와 이렇게 고쳤습니다</h4>\n  <ol><li class=\"mt-fx\"><em>01</em><div class=\"mt-q\"><small>문제</small><b>알림이 늦게 도착</b></div><i aria-hidden=\"true\">→</i><div class=\"mt-a\"><small>개선안</small><p>AI와 원인을 찾아보니, 기본 우선순위 알림은 모였다가 늦게 배달되는 경우가 있었습니다. 알림을 높은 우선순위로 보내도록 바꿨습니다.</p></div></li><li class=\"mt-fx\"><em>02</em><div class=\"mt-q\"><small>문제</small><b>매일 알림이 하루 만에 멈춤</b></div><i aria-hidden=\"true\">→</i><div class=\"mt-a\"><small>개선안</small><p>매일 알림이 다음 날로 이어지지 않는 원인을 AI와 짚고, 알림을 보낸 직후 서버가 다음 날 같은 시각으로 다시 예약하게 했습니다.</p></div></li><li class=\"mt-fx\"><em>03</em><div class=\"mt-q\"><small>문제</small><b>구독이 끊기면 복구되지 않음</b></div><i aria-hidden=\"true\">→</i><div class=\"mt-a\"><small>개선안</small><p>구독이 끊기면 다시 살아나지 않는 것을 확인하고, AI와 함께 앱을 열 때마다 구독을 확인해 끊겼으면 다시 등록하게 했습니다.</p></div></li></ol>\n</div>\n<style>\n  .mt-dark { background: #18181B; padding: calc(56 * var(--u)) calc(64 * var(--u)); color: #fff; }\n  .mt-dark h4, .mt-fixes h4 { margin: 0 0 calc(32 * var(--u)); font: 700 max(17px, calc(20 * var(--u)))/1.4 var(--ko); }\n  .mt-flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: calc(48 * var(--u)); }\n  .mt-st { position: relative; display: flex; flex-direction: column; gap: calc(8 * var(--u)); padding: calc(24 * var(--u)); min-height: calc(120 * var(--u)); box-sizing: border-box; background: #26262B; border-radius: calc(16 * var(--u)); }\n  .mt-st:not(.mt-last)::after { content: \"→\"; position: absolute; right: calc(-34 * var(--u)); top: 50%; transform: translateY(-50%); color: #71717A; font: 700 max(16px, calc(22 * var(--u)))/1 var(--ko); }\n  .mt-st b { font: 700 max(15px, calc(19 * var(--u)))/1.3 var(--ko); }\n  .mt-st span { color: #A1A1AA; font: 500 max(12px, calc(15 * var(--u)))/1.4 var(--ko); }\n  .mt-last { background: #D65B54; }\n  .mt-last span { color: #FFE9E7; }\n  .mt-stack { list-style: none; margin: calc(48 * var(--u)) 0 0; padding: calc(32 * var(--u)) 0 0; border-top: 1px solid #2E2E33; display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(24 * var(--u)); }\n  .mt-stack li { display: flex; flex-direction: column; gap: calc(6 * var(--u)); }\n  .mt-stack span { color: #8B8B93; font: 500 max(12px, calc(14 * var(--u)))/1.4 var(--ko); }\n  .mt-stack b { font: 700 max(14px, calc(17 * var(--u)))/1.4 var(--ko); }\n  .mt-fixes { background: #fff; padding: calc(56 * var(--u)) calc(64 * var(--u)); }\n  .mt-fixes h4 { color: #111114; padding-bottom: calc(24 * var(--u)); margin-bottom: 0; border-bottom: 1px solid #E4E4E7; }\n  .mt-fixes ol { list-style: none; margin: 0; padding: 0; }\n  .mt-fx { display: grid; grid-template-columns: calc(60 * var(--u)) 1fr calc(48 * var(--u)) 1.7fr; align-items: center; gap: calc(16 * var(--u)); padding: calc(20 * var(--u)) 0; border-bottom: 1px solid #E4E4E7; }\n  .mt-fx:last-child { border-bottom: 0; padding-bottom: 0; }\n  .mt-fx em { font: 700 max(13px, calc(15 * var(--u)))/1 var(--ko); font-style: normal; color: #D65B54; }\n  .mt-fx small { display: block; margin-bottom: calc(6 * var(--u)); font: 700 max(11px, calc(12 * var(--u)))/1 var(--ko); color: #9A9AA2; }\n  .mt-q b { font: 700 max(15px, calc(18 * var(--u)))/1.4 var(--ko); color: #111114; }\n  .mt-fx i { font: 700 max(16px, calc(22 * var(--u)))/1 var(--ko); font-style: normal; color: #D65B54; text-align: center; }\n  .mt-a { background: #F4F4F5; border-radius: calc(12 * var(--u)); padding: calc(16 * var(--u)) calc(20 * var(--u)); }\n  .mt-a small { color: #D65B54; }\n  .mt-a p { margin: 0; font: 600 max(13px, calc(16 * var(--u)))/1.6 var(--ko); color: #26262B; }\n  @media (max-width: 1023px) {\n    .mt-dark, .mt-fixes { padding: 24px 20px; }\n    .mt-dark h4, .mt-fixes h4 { margin-bottom: 16px; }\n    .mt-fixes h4 { padding-bottom: 16px; margin-bottom: 0; }\n    .mt-flow { grid-template-columns: 1fr; gap: 28px; }\n    .mt-st { min-height: 0; padding: 16px; border-radius: 12px; }\n    .mt-st:not(.mt-last)::after { content: \"↓\"; right: auto; left: 50%; top: auto; bottom: -24px; transform: translateX(-50%); }\n    .mt-stack { grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; padding-top: 20px; }\n    .mt-fx { grid-template-columns: 1fr; gap: 10px; padding: 18px 0; }\n    .mt-fx i { display: none; }\n    .mt-a { padding: 14px 16px; border-radius: 10px; }\n  }\n</style>",
+        "body": "아이디어 구상과 필요한 기능은 직접 정하고, 시안 없이 AI와 바로 화면을 만들었습니다. 핸드폰에 설치해 매일 써 보며 불편한 점을 찾았고, 그때마다 AI와 함께 고쳐 나갔습니다. 복용과 기록을 잊지 않도록 정해진 시각마다 서버가 알림을 보내게 했고, 다음 복용까지 남은 시간을 한눈에 보여 줘 최소 간격 안에 다시 먹지 않도록 했습니다.",
+        "html": "<div class=\"mt-dark\">\n  <h4>알림이 도착하는 구조</h4>\n  <ol class=\"mt-flow\"><li class=\"mt-st\"><b>앱</b><span>다음 복용 시각 예약</span></li><li class=\"mt-st\"><b>Supabase</b><span>예약 저장</span></li><li class=\"mt-st\"><b>pg_cron</b><span>1분마다 확인</span></li><li class=\"mt-st\"><b>Edge Function</b><span>때가 된 알림만 발송</span></li><li class=\"mt-st mt-last\"><b>핸드폰</b><span>APNs로 알림 도착</span></li></ol>\n  <ul class=\"mt-stack\"><li><span>AI</span><b>Claude Code</b></li><li><span>프론트엔드</span><b>Vanilla JS · PWA</b></li><li><span>데이터</span><b>localStorage · Supabase 백업</b></li><li><span>배포</span><b>GitHub Pages</b></li></ul>\n</div>\n<div class=\"mt-fixes\">\n  <h4>사용하며 찾은 문제, AI와 이렇게 고쳤습니다</h4>\n  <ol><li class=\"mt-fx\"><em>01</em><div class=\"mt-q\"><small>문제</small><b>알림이 늦게 도착</b></div><i aria-hidden=\"true\">→</i><div class=\"mt-a\"><small>개선안</small><p>기본 우선순위 알림은 모였다가 늦게 배달되는 경우가 있어, 높은 우선순위로 보내도록 바꿨습니다.</p></div></li><li class=\"mt-fx\"><em>02</em><div class=\"mt-q\"><small>문제</small><b>매일 알림이 하루 만에 멈춤</b></div><i aria-hidden=\"true\">→</i><div class=\"mt-a\"><small>개선안</small><p>알림을 보낸 직후 서버가 다음 날 같은 시각으로 다시 예약하게 했습니다.</p></div></li><li class=\"mt-fx\"><em>03</em><div class=\"mt-q\"><small>문제</small><b>알림 등록이 풀리면 다시 연결되지 않음</b></div><i aria-hidden=\"true\">→</i><div class=\"mt-a\"><small>개선안</small><p>앱을 열 때마다 알림 등록 상태를 확인해, 풀렸으면 다시 등록하게 했습니다.</p></div></li></ol>\n</div>\n<style>\n  .mt-dark { background: #18181B; padding: calc(56 * var(--u)) calc(64 * var(--u)); color: #fff; }\n  .mt-dark h4, .mt-fixes h4 { margin: 0 0 calc(32 * var(--u)); font: 700 max(17px, calc(20 * var(--u)))/1.4 var(--ko); }\n  .mt-flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: calc(48 * var(--u)); }\n  .mt-st { position: relative; display: flex; flex-direction: column; gap: calc(8 * var(--u)); padding: calc(24 * var(--u)); min-height: calc(120 * var(--u)); box-sizing: border-box; background: #26262B; border-radius: calc(16 * var(--u)); }\n  .mt-st:not(.mt-last)::after { content: \"→\"; position: absolute; right: calc(-34 * var(--u)); top: 50%; transform: translateY(-50%); color: #71717A; font: 700 max(16px, calc(22 * var(--u)))/1 var(--ko); }\n  .mt-st b { font: 700 max(15px, calc(19 * var(--u)))/1.3 var(--ko); }\n  .mt-st span { color: #A1A1AA; font: 500 max(12px, calc(15 * var(--u)))/1.4 var(--ko); }\n  .mt-last { background: #D65B54; }\n  .mt-last span { color: #FFE9E7; }\n  .mt-stack { list-style: none; margin: calc(48 * var(--u)) 0 0; padding: calc(32 * var(--u)) 0 0; border-top: 1px solid #2E2E33; display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(24 * var(--u)); }\n  .mt-stack li { display: flex; flex-direction: column; gap: calc(6 * var(--u)); }\n  .mt-stack span { color: #8B8B93; font: 500 max(12px, calc(14 * var(--u)))/1.4 var(--ko); }\n  .mt-stack b { font: 700 max(14px, calc(17 * var(--u)))/1.4 var(--ko); }\n  .mt-fixes { background: #fff; padding: calc(56 * var(--u)) calc(64 * var(--u)); }\n  .mt-fixes h4 { color: #111114; padding-bottom: calc(24 * var(--u)); margin-bottom: 0; border-bottom: 1px solid #E4E4E7; }\n  .mt-fixes ol { list-style: none; margin: 0; padding: 0; }\n  .mt-fx { display: grid; grid-template-columns: calc(60 * var(--u)) 1fr calc(48 * var(--u)) 1.7fr; align-items: center; gap: calc(16 * var(--u)); padding: calc(20 * var(--u)) 0; border-bottom: 1px solid #E4E4E7; }\n  .mt-fx:last-child { border-bottom: 0; padding-bottom: 0; }\n  .mt-fx em { font: 700 max(13px, calc(15 * var(--u)))/1 var(--ko); font-style: normal; color: #D65B54; }\n  .mt-fx small { display: block; margin-bottom: calc(6 * var(--u)); font: 700 max(11px, calc(12 * var(--u)))/1 var(--ko); color: #9A9AA2; }\n  .mt-q b { font: 700 max(15px, calc(18 * var(--u)))/1.4 var(--ko); color: #111114; }\n  .mt-fx i { font: 700 max(16px, calc(22 * var(--u)))/1 var(--ko); font-style: normal; color: #D65B54; text-align: center; }\n  .mt-a { background: #F4F4F5; border-radius: calc(12 * var(--u)); padding: calc(16 * var(--u)) calc(20 * var(--u)); }\n  .mt-a small { color: #D65B54; }\n  .mt-a p { margin: 0; font: 600 max(13px, calc(16 * var(--u)))/1.6 var(--ko); color: #26262B; }\n  @media (max-width: 1023px) {\n    .mt-dark, .mt-fixes { padding: 24px 20px; }\n    .mt-dark h4, .mt-fixes h4 { margin-bottom: 16px; }\n    .mt-fixes h4 { padding-bottom: 16px; margin-bottom: 0; }\n    .mt-flow { grid-template-columns: 1fr; gap: 28px; }\n    .mt-st { min-height: 0; padding: 16px; border-radius: 12px; }\n    .mt-st:not(.mt-last)::after { content: \"↓\"; right: auto; left: 50%; top: auto; bottom: -24px; transform: translateX(-50%); }\n    .mt-stack { grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; padding-top: 20px; }\n    .mt-fx { grid-template-columns: 1fr; gap: 10px; padding: 18px 0; }\n    .mt-fx i { display: none; }\n    .mt-a { padding: 14px 16px; border-radius: 10px; }\n  }\n</style>",
         "type": "code",
         "label": "만든 과정",
         "images": [],
         "layout": "1",
         "points": [],
-        "heading": "사용하며 찾은 불편을\nAI와 함께 풀었습니다."
+        "heading": "직접 쓰며 겪은 불편을 하나씩 고쳐 나갔습니다."
       }
     ],
     "published": true,
-    "sort_order": 11,
+    "sort_order": 19,
+    "custom_css": ""
+  },
+  {
+    "slug": "gangnam-welfare",
+    "title": "강남구청 스마트복지관",
+    "title_br": "강남구청\n스마트복지관",
+    "summary": "강남구 복지 정보를 한곳에서 찾고 신청까지 잇는 스마트복지관 제안시안",
+    "description": "강남구 복지 정보를 한곳에서 찾고 신청까지 이어지도록 만든 강남구 스마트복지관 제안 시안입니다. 메인에서 AI 검색이 눈에 띄도록 디자인했고, 각종 편의 서비스로 쉽게 접근할 수 있도록 퀵 메뉴와 상황별 안내를 배치했습니다. 메인과 AI 검색 결과, 서브 페이지를 PC와 모바일 화면으로 디자인했습니다.",
+    "category": "",
+    "client": "강남구청",
+    "role": "UI/UX 디자인",
+    "period": "2025",
+    "type": "제안",
+    "tags": [],
+    "kind": "WORK",
+    "platform": "RESPONSIVE WEB",
+    "extra_tags": [],
+    "filters": [
+      "UX DESIGN",
+      "VISUAL DESIGN"
+    ],
+    "contribution": "",
+    "site_url": "",
+    "show_on_wall": false,
+    "show_on_archive": true,
+    "thumbnail": "local:scripts/sample-img/2026-11-16__e73b3975-c01c-4ee2-930c-b3e9851cf7ac-gn-thumb.webp",
+    "sections": [
+      {
+        "id": "hero",
+        "body": "",
+        "html": "",
+        "type": "basic",
+        "label": "",
+        "images": [
+          {
+            "alt": "강남구청 스마트복지관 PC·모바일 메인 화면 목업",
+            "path": "local:scripts/sample-img/2026-11-16__e5f06588-cb2a-4daa-8306-1b76623490ac-gn-hero.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": ""
+      },
+      {
+        "id": "s1",
+        "body": "메인에는 \"이럴땐 어떻게 해야 하나요?\" 영역을 두어 생계, 갑작스러운 위기, 육아, 의료비처럼 상황별로 대표 복지 서비스를 고를 수 있게 했습니다.\n\n신청 가능한 정책은 건수와 마감일(D-day)로 보여 주고, 검색 결과 화면에서는 대화하듯 질문하면 AI가 결과를 요약해 주는 흐름을 그렸습니다.",
+        "html": "<div class=\"gn-pc\">\n  <div class=\"gn-win\" data-autoscroll=\"11\"><img src=\"{{1}}\" alt=\"강남구청 스마트복지관 PC 메인 화면\"></div>\n</div>\n<img class=\"gn-mo\" src=\"{{2}}\" alt=\"강남구청 스마트복지관 모바일 화면 3장\">\n<style>\n  .gn-pc { position: relative; aspect-ratio: 1328 / 756; background: #E6EFF0; overflow: hidden; }\n  .gn-win { position: absolute; left: 9.036%; top: 9.524%; width: 81.928%; height: 80.952%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #fff; box-shadow: 0 calc(24 * var(--u)) calc(60 * var(--u)) rgba(20, 30, 50, .18); }\n  .gn-win img { display: block; width: 100%; height: auto; }\n  .gn-mo { display: block; width: 100%; height: auto; margin-top: calc(20 * var(--u)); }\n</style>",
+        "type": "code",
+        "label": "메인 · AI 검색",
+        "images": [
+          {
+            "path": "local:scripts/sample-img/2026-11-16__cbfd217b-c6b6-425d-a2a3-5d7be1c65835-gn-pclong.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/2026-11-16__9f4ddd56-e3f2-4177-9212-57aff57e83be-gn-mo.webp",
+            "caption": ""
+          }
+        ],
+        "layout": "1",
+        "points": [],
+        "heading": "내 상황에서 시작해\n필요한 복지를 찾게 했습니다."
+      }
+    ],
+    "published": false,
+    "sort_order": 20,
     "custom_css": ""
   },
   {
@@ -1035,7 +1641,7 @@
     "title": "유물 복원 공방",
     "title_br": "유물\n복원 공방",
     "summary": "신라 유물 3D 데이터로 만든 복원 게임",
-    "description": "유물 복원 공방은 좋아서 만든 3D 복원 게임입니다. 국가유산청의 실제 3D 유물 데이터를 불러와, 도구로 문지르면 때가 벗겨지고 금동의 광택이 되살아나도록 구현했습니다. 기획과 디자인부터 Three.js 구현까지 AI와 함께 혼자 만들었고, PC와 모바일에서 모두 플레이할 수 있습니다.",
+    "description": "유물 복원 공방은 청소하는 게임이 좋아서 만든 3D 복원 게임입니다. 국가유산청이 공개한 실제 3D 유물 데이터를 활용해, 도구로 문지르면 때가 벗겨지고 금동의 광택이 되살아나도록 만들었습니다. 기획과 디자인부터 Three.js 구현까지 AI와 함께 혼자 만들었고, PC와 모바일에서 모두 플레이할 수 있습니다.",
     "category": "",
     "client": "",
     "role": "기획 · 디자인 · 개발",
@@ -1055,7 +1661,7 @@
     "site_url": "https://leedalnim.github.io/antique-restoration/",
     "show_on_wall": true,
     "show_on_archive": true,
-    "wall_order": 1,
+    "wall_order": 6,
     "thumbnail": "local:scripts/sample-img/t-relic.webp",
     "sections": [
       {
@@ -1133,112 +1739,8 @@
       }
     ],
     "published": true,
-    "sort_order": 12,
+    "sort_order": 21,
     "custom_css": ".dt-pts{gap:calc(20 * var(--u));margin-bottom:calc(20 * var(--u));counter-reset:pt}\n.dt-pts div{border:1px solid #96630B;background:#fff;padding:calc(28 * var(--u));counter-increment:pt}\n.dt-pts div::before{content:counter(pt,decimal-leading-zero);display:block;margin-bottom:calc(10 * var(--u));font:500 max(12px,calc(13 * var(--u)))/1.6 var(--en);color:#96630B}\n.dt-pts b{font:700 max(16px,calc(20 * var(--u)))/1.6 var(--ko);color:#121212}\n.dt-pts span{margin-top:calc(10 * var(--u));font:500 max(13px,calc(15 * var(--u)))/1.6 var(--ko);color:#545454}\n@media (max-width:1023px){.dt-pts{gap:12px}.dt-pts div{padding:20px}}"
-  },
-  {
-    "slug": "ggac",
-    "title": "경기아트센터 아카이브",
-    "summary": "경기아트센터와 경기도예술단의 공연 기록을 모은 디지털 아카이브",
-    "description": "경기아트센터 디지털 아카이브는 1991년 개관 이후 경기아트센터와 경기도예술단이 쌓아 온 공연기록, 사진, 영상, 문서, 홍보물을 보존하고 공개하는 사이트로, 메뉴 구조부터 화면까지 전부 새로 짠 리뉴얼 프로젝트입니다. 아카이브인 만큼 메인에서 카테고리별로 자료를 쉽게 찾을 수 있어야 했고, 그동안의 연혁을 연도·카테고리·단체별로 보기 쉽게 정리하는 것이 중요했습니다.",
-    "category": "",
-    "client": "경기아트센터",
-    "role": "UX/UI 디자인",
-    "period": "2026",
-    "type": "개편",
-    "tags": [],
-    "kind": "WORK",
-    "platform": "PC WEB",
-    "extra_tags": [],
-    "filters": [
-      "UX DESIGN",
-      "VISUAL DESIGN"
-    ],
-    "contribution": "",
-    "site_url": "https://archives.ggac.or.kr/service/ServiceMain.do",
-    "show_on_wall": true,
-    "show_on_archive": true,
-    "wall_order": 9,
-    "thumbnail": "local:scripts/sample-img/t-ggac-archive.webp",
-    "sections": [
-      {
-        "id": "s0",
-        "body": "",
-        "html": "<div class=\"gg-hero\">\n  <img class=\"gg-bg\" src=\"{{1}}\" alt=\"공연장 객석 앞 노트북 속 경기아트센터 아카이브 메인\">\n  <div class=\"gg-scr\" data-autoscroll=\"20\"><img src=\"{{2}}\" alt=\"경기아트센터 아카이브 메인 전체 화면\"></div>\n</div>\n<style>\n  .gg-hero { position: relative; aspect-ratio: 1328 / 747; overflow: hidden; background: #0a0d21; }\n  .gg-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }\n  .gg-scr { position: absolute; left: 21.439%; top: 12.182%; width: 57.123%; height: 64.014%; overflow: hidden; border-radius: calc(3 * var(--u)); background: #fff; }\n  .gg-scr img { display: block; width: 100%; height: auto; }\n</style>",
-        "type": "code",
-        "label": "",
-        "images": [
-          {
-            "path": "local:scripts/sample-img/gg-hero.webp",
-            "caption": ""
-          },
-          {
-            "path": "local:scripts/sample-img/gg-pcmain.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": ""
-      },
-      {
-        "id": "s1",
-        "body": "연혁은 디자인으로 풀어내기 가장 까다로웠던 화면입니다. 연대 탭으로 시기를 고르고, 센터이슈·예술단이슈·공연·단체 카테고리와 단체 필터, 키워드 검색을 함께 써서 필요한 기록만 모아 볼 수 있게 정리했습니다.\n\n분류별 기록은 장르·단체·형태 세 가지 기준에 연도와 검색어를 더해 걸러 볼 수 있게 했고, 상세 화면은 등록번호·생산일자 같은 자료 정보와 공연 일정·장소·출연진 같은 공연 정보를 나눠 정리했습니다. 큐레이션은 기획 글과 공연 목록, 관련 기록물을 한 화면에 이어 소장 자료를 이야기처럼 읽을 수 있게 했고, 통합검색은 단체별 결과 수로 나눠 보여 줍니다.",
-        "html": "",
-        "type": "basic",
-        "label": "서브 페이지",
-        "images": [
-          {
-            "alt": "경기아트센터 아카이브 서브 페이지: 분류별 기록, 큐레이션, 연혁, 통합검색",
-            "path": "local:scripts/sample-img/gg-sub.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": "쌓인 기록을\n원하는 기준으로 골라 보게 했습니다."
-      },
-      {
-        "id": "s2",
-        "body": "버튼·인풋·카드를 매번 새로 그리고, 색상 코드와 컴포넌트 이름을 매번 다시 설명해야 하는 문제를 줄이고 싶었습니다.\n\nKRDS를 참고해 컬러·타이포·간격·컴포넌트를 Figma Variables로 정리하고, Claude로 피그마 변수명과 CSS 변수명을 1:1로 맞춰 코드로 옮겼습니다. 경기아트센터에는 컬러 토큰만 브랜드 컬러로 바꾸고 구조와 접근성 규칙은 그대로 두어, 컴포넌트를 다시 만들지 않고 퍼블리싱까지 이어갔습니다.",
-        "html": "<div class=\"gd\">\n  <section class=\"gd-card\">\n    <h3 class=\"gd-h\"><span>01</span>배경과 문제</h3>\n    <ul class=\"gd-voice\">\n      <li>버튼·인풋·카드… <br>매번 새 파일에 또 그려야 하나요?</li>\n      <li>이 버튼 색상 코드가 뭐예요? <br>매번 찾기가 너무 힘들어요</li>\n      <li>컴포넌트 네이밍이 매번 달라서 <br>다시 설명해야 해요</li>\n      <li>색상 대비, 폰트 크기 등 <br>접근성 기준을 매번 수동으로 확인해야 해요</li>\n    </ul>\n    <div class=\"gd-link\"><span>그래서, 디자인 시스템을 만들었습니다.</span></div>\n    <div class=\"gd-cmp\">\n      <div class=\"gd-as\">\n        <p class=\"gd-tt\"><span>As is</span>디자인 시스템 없을 때</p>\n        <ol>\n          <li>디자인과 코드 간 네이밍이 다름</li>\n          <li>프로젝트마다 컴포넌트를 새로 정의</li>\n          <li>퍼블리셔와 반복적인 소통 필요</li>\n          <li>프로젝트 내 일관성 유지 어려움</li>\n          <li>접근성 기준을 프로젝트마다 매번 수동으로 재점검</li>\n        </ol>\n      </div>\n      <span class=\"gd-arrow\" aria-hidden=\"true\"></span>\n      <div class=\"gd-to\">\n        <p class=\"gd-tt\"><span>To be</span>디자인 시스템 구축 후</p>\n        <ol>\n          <li>약속된 변수명으로 정의되어 디자인·코드 간 일관성 유지</li>\n          <li>공통 컴포넌트 재사용</li>\n          <li>토큰 시스템을 활용하여 퍼블리셔뿐만 아니라 기획자·개발자 누구든 손쉽게 참조·유지보수 가능</li>\n          <li>프로젝트 전체에 동일한 시각 기준 적용</li>\n          <li>접근성 기준이 컴포넌트에 적용되어 별도 체크 없이 자동으로 준수</li>\n        </ol>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"gd-card\">\n    <h3 class=\"gd-h\"><span>02</span>토큰과 코드화</h3>\n    <div class=\"gd-top\">\n      <div>\n        <p class=\"gd-sub\"><img class=\"gd-ic\" src=\"{{4}}\" alt=\"\">Figma Variables 설계</p>\n        <img class=\"gd-shot\" src=\"{{1}}\" alt=\"Figma 변수 패널: 글자·여백·라운드·버튼 등 63개 변수를 PC·모바일 값으로 정리한 화면\">\n      </div>\n      <div>\n        <p class=\"gd-sub\"><span class=\"gd-ic gd-ic-ai\" aria-hidden=\"true\">✳</span>디자인 시스템을 코드로 연결</p>\n        <div class=\"gd-pr\"><span class=\"gd-tag\">작업목적</span><p>피그마 디자인 시스템을 읽어서 <b>MD 파일(컬러·타이포·간격·접근성 기준 총정리)과 컴포넌트별 MD 파일로 만들고 html/css로 제작해줘</b></p></div>\n        <div class=\"gd-pr\"><span class=\"gd-tag\">생성 규칙</span><p>피그마 변수명과 <b>CSS 변수명 1:1 매칭</b><br><b>PC/Mobile @media 자동 분기</b></p></div>\n        <p class=\"gd-note\">* 전체 프롬프트의 일부입니다</p>\n      </div>\n      <div>\n        <p class=\"gd-sub\"><img class=\"gd-ic\" src=\"{{5}}\" alt=\"\">CSS 변수로 변환된 토큰·컴포넌트</p>\n        <img class=\"gd-shot\" src=\"{{2}}\" alt=\"tokens.css와 component.css: 컬러 토큰과 버튼 컴포넌트가 CSS 변수로 정의된 코드\">\n      </div>\n    </div>\n    <div class=\"gd-cphead\"><p>토큰이 적용된 공통 컴포넌트 일부 예시</p><span>* 토큰만 바뀌어도 모든 컴포넌트가 프로젝트 톤에 맞게 자동 대응</span></div>\n    <div class=\"gd-comps\">\n      <div class=\"gd-c\"><p><b>Button</b><i>m</i></p><div class=\"gd-cv\"><span class=\"gd-btn\">버튼</span></div></div>\n      <div class=\"gd-c\"><p><b>Input</b><i>line</i></p><div class=\"gd-cv\"><span class=\"gd-in\">텍스트를 입력해주세요<svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"9\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M13.5 13.5L17 17\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg></span></div></div>\n      <div class=\"gd-c\"><p><b>Tag</b><i>line</i></p><div class=\"gd-cv\"><span class=\"gd-tg\">태그<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#222\"/><path d=\"M5.5 5.5l5 5M10.5 5.5l-5 5\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg></span></div></div>\n      <div class=\"gd-c\"><p><b>Toggle</b><i>on</i></p><div class=\"gd-cv\"><label class=\"gd-tog\"><input type=\"checkbox\" checked aria-label=\"토글 예시\"><span></span></label></div></div>\n      <div class=\"gd-c\"><p><b>Checkbox</b><i>checked</i></p><div class=\"gd-cv\"><label class=\"gd-chk\"><input type=\"checkbox\" checked aria-label=\"체크박스 예시\"><span></span></label></div></div>\n    </div>\n  </section>\n\n  <section class=\"gd-card\">\n    <h3 class=\"gd-h\"><span>03</span>실제 적용 · 경기아트센터</h3>\n    <img class=\"gd-apply\" src=\"{{3}}\" alt=\"실제 적용: 경기아트센터 분류별 기록 화면에 Tag·Select·Button 토큰이 적용된 모습\">\n  </section>\n</div>\n<style>\n  .gd { display: flex; flex-direction: column; gap: calc(32 * var(--u)); --b: #1A29EE; }\n  .gd-card { background: #fff; padding: calc(48 * var(--u)); }\n  .gd .gd-h { display: flex; letter-spacing: -0.01em; align-items: baseline; gap: calc(10 * var(--u)); margin: 0 0 calc(28 * var(--u)); font: 700 max(17px, calc(20 * var(--u)))/1.3 var(--ko); color: #111; }\n  .gd .gd-h span { font-size: max(13px, calc(15 * var(--u))); color: #162552; }\n  .gd p { margin: 0; }\n  .gd ul, .gd ol { list-style: none; margin: 0; padding: 0; }\n  /* 01 */\n  .gd .gd-voice { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(13 * var(--u)); padding: calc(13 * var(--u)) calc(22 * var(--u)); background: rgba(26,41,238,.05); border-radius: 100px; }\n  .gd-voice li { display: flex; align-items: center; justify-content: center; min-height: calc(64 * var(--u)); padding: calc(10 * var(--u)) calc(20 * var(--u)); background: #fff; border: 1px solid var(--b); border-radius: 100px; text-align: center; font: 600 max(13px, calc(15 * var(--u)))/1.4 var(--ko); color: var(--b); word-break: keep-all; }\n  .gd-link { position: relative; display: flex; justify-content: center; padding: calc(36 * var(--u)) 0; }\n  .gd-link::before { content: \"\"; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px dashed #333; }\n  .gd-link span { position: relative; padding: calc(9 * var(--u)) calc(22 * var(--u)); background: #1B1B24; border-radius: 999px; font: 700 max(13px, calc(16 * var(--u)))/1.3 var(--ko); color: #fff; }\n  .gd-cmp { display: grid; grid-template-columns: 380fr 56fr 664fr; gap: calc(13 * var(--u)); align-items: center; }\n  .gd-as, .gd-to { align-self: stretch; padding: calc(24 * var(--u)); border-radius: calc(22 * var(--u)); }\n  .gd-as { background: #F9F9F9; }\n  .gd-to { background: var(--b); }\n  .gd-tt { display: flex; align-items: center; gap: calc(8 * var(--u)); margin-bottom: calc(20 * var(--u)) !important; font: 700 max(13px, calc(15 * var(--u)))/1.3 var(--ko); color: #444; }\n  .gd-tt span { padding: calc(5 * var(--u)) calc(13 * var(--u)); border-radius: 999px; background: #E6E6E6; font-size: max(11px, calc(13 * var(--u))); }\n  .gd-to .gd-tt { color: #fff; }\n  .gd-to .gd-tt span { background: none; border: 1px solid #fff; }\n  .gd-as ol { counter-reset: n; display: grid; gap: calc(14 * var(--u)); }\n  .gd-as li { counter-increment: n; display: flex; align-items: center; gap: calc(12 * var(--u)); font: 500 max(13px, calc(15 * var(--u)))/1.45 var(--ko); color: #666; word-break: keep-all; }\n  .gd-as li::before { content: counter(n); flex: none; display: grid; place-items: center; width: calc(26 * var(--u)); height: calc(26 * var(--u)); min-width: 22px; min-height: 22px; border: 1px solid #B5B5B5; border-radius: 50%; font: 600 max(11px, calc(13 * var(--u)))/1 var(--ko); color: #666; }\n  .gd-to ol { counter-reset: n; display: grid; gap: calc(8 * var(--u)); }\n  .gd-to li { counter-increment: n; display: flex; align-items: center; gap: calc(12 * var(--u)); padding: calc(11 * var(--u)) calc(16 * var(--u)); background: #fff; border-radius: calc(10 * var(--u)); font: 700 max(13px, calc(15 * var(--u)))/1.45 var(--ko); color: var(--b); word-break: keep-all; }\n  .gd-to li::before { content: counter(n); flex: none; display: grid; place-items: center; width: calc(26 * var(--u)); height: calc(26 * var(--u)); min-width: 22px; min-height: 22px; border-radius: 50%; background: #EEF0FE; font: 700 max(11px, calc(13 * var(--u)))/1 var(--ko); }\n  .gd-arrow { height: calc(140 * var(--u)); background: linear-gradient(90deg, rgba(26,41,238,0), rgba(26,41,238,.55)); clip-path: polygon(0 32%, 45% 32%, 45% 0, 100% 50%, 45% 100%, 45% 68%, 0 68%); }\n  /* 02 */\n  .gd-top { display: grid; grid-template-columns: 395fr 291fr 595fr; gap: calc(24 * var(--u)); }\n  .gd-sub { display: flex; align-items: center; gap: calc(8 * var(--u)); margin-bottom: calc(12 * var(--u)) !important; font: 700 max(13px, calc(16 * var(--u)))/1.3 var(--ko); color: #111; }\n  .gd-ic { flex: none; width: calc(20 * var(--u)); height: calc(20 * var(--u)); min-width: 18px; min-height: 18px; border-radius: 50%; }\n  .gd-ic-ai { display: grid; place-items: center; background: #D97757; color: #fff; font-size: max(11px, calc(13 * var(--u))); line-height: 1; }\n  .gd-shot { display: block; width: 100%; height: auto; border-radius: calc(12 * var(--u)); }\n  .gd-pr { padding: calc(16 * var(--u)) calc(20 * var(--u)); margin-bottom: calc(10 * var(--u)); background: #F3F4F8; border-radius: calc(16 * var(--u)); }\n  .gd-tag { display: inline-block; margin-bottom: calc(10 * var(--u)); padding: calc(4 * var(--u)) calc(10 * var(--u)); border-radius: calc(6 * var(--u)); background: #E5E8FF; font: 700 max(11px, calc(13 * var(--u)))/1.3 var(--ko); color: var(--b); }\n  .gd-pr p { font: 500 max(13px, calc(15 * var(--u)))/1.6 var(--ko); color: #333; word-break: keep-all; }\n  .gd-pr b { color: #111; }\n  .gd-note { font: 500 max(11px, calc(12 * var(--u)))/1.4 var(--ko); color: #888; }\n  .gd-cphead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: calc(32 * var(--u)) 0 calc(12 * var(--u)); }\n  .gd-cphead p { font: 700 max(14px, calc(16 * var(--u)))/1.3 var(--ko); color: #111; }\n  .gd-cphead span { font: 500 max(11px, calc(12 * var(--u)))/1.4 var(--ko); color: #666; }\n  .gd-comps { display: grid; grid-template-columns: repeat(5, 1fr); gap: calc(12 * var(--u)); }\n  .gd-c { padding: calc(16 * var(--u)) calc(18 * var(--u)) calc(22 * var(--u)); border: 1px solid #E3E3E3; border-radius: calc(16 * var(--u)); }\n  .gd-c > p { display: flex; justify-content: space-between; align-items: center; }\n  .gd-c b { font: 700 max(13px, calc(15 * var(--u)))/1.3 var(--ko); color: #111; }\n  .gd-c i { font: 500 max(10px, calc(11 * var(--u)))/1 var(--ko); font-style: normal; color: #999; padding: calc(4 * var(--u)) calc(6 * var(--u)); background: #F5F5F5; border-radius: 4px; }\n  .gd-cv { display: flex; justify-content: center; align-items: center; min-height: calc(70 * var(--u)); padding-top: calc(10 * var(--u)); }\n  .gd-btn { padding: calc(9 * var(--u)) calc(22 * var(--u)); background: #444; border-radius: 6px; font: 500 max(12px, calc(14 * var(--u)))/1.3 var(--ko); color: #fff; }\n  .gd-in, .gd-tg { display: flex; min-width: 0; align-items: center; justify-content: space-between; gap: 8px; width: 100%; padding: calc(9 * var(--u)) calc(14 * var(--u)); border: 1px solid #DADADA; border-radius: 999px; font: 500 max(11px, calc(13 * var(--u)))/1.3 var(--ko); color: #555; white-space: nowrap; overflow: hidden; }\n  .gd-in { text-overflow: ellipsis; }\n  .gd-in svg { flex: none; width: calc(18 * var(--u)); min-width: 15px; color: #333; }\n  .gd-tg { color: #222; }\n  .gd-tg svg { flex: none; width: calc(15 * var(--u)); min-width: 13px; }\n  .gd-tog, .gd-chk { position: relative; display: inline-block; cursor: pointer; }\n  .gd-tog input, .gd-chk input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }\n  .gd-tog span { display: block; width: 46px; height: 26px; border-radius: 999px; background: #CFCFCF; transition: background .2s; }\n  .gd-tog span::after { content: \"\"; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; transition: transform .2s; }\n  .gd-tog input:checked + span { background: #555; }\n  .gd-tog input:checked + span::after { transform: translateX(20px); }\n  .gd-chk span { display: grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid #BDBDBD; border-radius: 5px; background: #fff; }\n  .gd-chk input:checked + span { background: #222; border-color: #222; }\n  .gd-chk input:checked + span::after { content: \"\"; width: 10px; height: 6px; border: solid #fff; border-width: 0 0 2px 2px; transform: translateY(-1px) rotate(-45deg); }\n  .gd-tog input:focus-visible + span, .gd-chk input:focus-visible + span { outline: 2px solid var(--b); outline-offset: 2px; }\n  /* 03 */\n  .gd-apply { display: block; width: 100%; height: auto; }\n  @media (max-width: 1023px) {\n    .gd { gap: 16px; }\n    .gd-card { padding: 22px 18px; }\n    .gd .gd-h { margin-bottom: 16px; }\n    .gd .gd-voice { grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px; border-radius: 18px; }\n    .gd-voice li { border-radius: 14px; padding: 10px 8px; min-height: 0; }\n    .gd-voice li br { display: none; }\n    .gd-link { padding: 20px 0; }\n    .gd-cmp { grid-template-columns: 1fr; gap: 10px; }\n    .gd-as, .gd-to { padding: 18px 16px; border-radius: 16px; }\n    .gd-arrow { width: 56px; height: 40px; justify-self: center; transform: rotate(90deg); }\n    .gd-top { grid-template-columns: 1fr; gap: 24px; }\n    .gd-comps { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; gap: 8px; }\n    .gd-c:nth-child(2) { grid-column: span 2; }\n    .gd-c { padding: 14px; }\n  }\n</style>",
-        "type": "code",
-        "label": "디자인 시스템 · AI 퍼블리싱",
-        "images": [
-          {
-            "alt": "",
-            "path": "local:scripts/sample-img/gg-ds-vars.webp",
-            "caption": ""
-          },
-          {
-            "alt": "",
-            "path": "local:scripts/sample-img/gg-ds-code.webp",
-            "caption": ""
-          },
-          {
-            "alt": "실제 적용: 경기아트센터 분류별 기록 화면에 적용된 Tag·Select·Button 토큰",
-            "path": "local:scripts/sample-img/gg-ds3.webp",
-            "caption": ""
-          },
-          {
-            "alt": "",
-            "path": "local:scripts/sample-img/gg-ic-figma.webp",
-            "caption": ""
-          },
-          {
-            "alt": "",
-            "path": "local:scripts/sample-img/gg-ic-code.webp",
-            "caption": ""
-          }
-        ],
-        "layout": "1",
-        "points": [],
-        "heading": "AI로 디자인 시스템을\n코드까지 연결했습니다."
-      }
-    ],
-    "published": true,
-    "sort_order": 13,
-    "custom_css": ""
   },
   {
     "slug": "sangsang-2023",
@@ -1248,7 +1750,7 @@
     "description": "상상마당 제안시안은 KT&G 상상마당 홈페이지 메인을 새로 제안한 시안입니다. 블로그와 SNS에서 쓰이던 상상마당 캐릭터를 중심으로 'Simple & Kitsch' 콘셉트를 잡았습니다. 공연, 영화, 전시는 포스터를 보듯 고를 수 있도록 포스터 비율에 맞춰 배치하고, 이벤트와 장소, 영상, 아카이브까지 메인에서 상상마당을 한 번에 둘러볼 수 있게 구성했습니다.",
     "category": "",
     "client": "KT&G",
-    "role": "화면설계 · UX/UI 디자인",
+    "role": "화면설계 · UI/UX 디자인",
     "period": "2022",
     "type": "제안",
     "tags": [],
@@ -1264,7 +1766,7 @@
     "contribution": "",
     "site_url": "",
     "show_on_wall": true,
-    "show_on_archive": false,
+    "show_on_archive": true,
     "wall_order": 2,
     "thumbnail": "local:scripts/sample-img/t-sangsang.svg",
     "sections": [
@@ -1290,7 +1792,7 @@
         "body": "기존 캐릭터를 더 '심플(Simple)'하게 다듬고, 특유의 컬러와 오브제는 '키치(Kitsch)'하게 활용했습니다.\n\nSimple은 정보를 간결하게 전달해 쉽게 이해할 수 있게 하고, Kitsch는 강렬한 색과 과장된 표현으로 쾌활하고 독특한 분위기를 만듭니다. 필요한 정보는 빠르게 읽히면서도 상상마당다운 즐거움이 느껴지도록 했습니다.",
         "html": "<div class=\"ss-tile\"><svg class=\"ss-chars\" role=\"img\" aria-label=\"상상마당 캐릭터와 키치한 오브제들\" viewBox=\"0 0 1248 585\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"ssc-a1\"><path d=\"M867.245 413.958C872.149 413.958 876.124 409.993 876.124 405.102C876.124 400.211 872.149 396.246 867.245 396.246C862.341 396.246 858.366 400.211 858.366 405.102C858.366 409.993 862.341 413.958 867.245 413.958Z\"/></clipPath><clipPath id=\"ssc-a2\"><path d=\"M885.002 413.958C889.905 413.958 893.88 409.993 893.88 405.102C893.88 400.211 889.905 396.246 885.002 396.246C880.098 396.246 876.123 400.211 876.123 405.102C876.123 409.993 880.098 413.958 885.002 413.958Z\"/></clipPath><clipPath id=\"ssc-k\"><path d=\"M1004.38 226.703C1009.01 229.377 1015.45 226.889 1018.76 221.146C1022.08 215.404 1021.01 208.581 1016.38 205.907C1011.75 203.233 1005.31 205.721 1001.99 211.464C998.678 217.206 999.745 224.029 1004.38 226.703Z\"/><path d=\"M1021.15 236.385C1025.78 239.059 1032.22 236.571 1035.53 230.828C1038.85 225.086 1037.78 218.263 1033.15 215.589C1028.52 212.915 1022.08 215.403 1018.76 221.146C1015.45 226.888 1016.51 233.711 1021.15 236.385Z\"/></clipPath></defs><g><g><mask id=\"ssm0\" style=\"mask-type:luminance\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1248\" height=\"585\"><g><path d=\"M1248 0H0V584.757H1248V0Z\" fill=\"white\"/></g></mask><g mask=\"url(#ssm0)\"><g><g><path d=\"M715.965 54.3472L744.339 28.033L760.528 63.225L796.823 49.7633L798.302 88.4657L836.976 89.9163L823.543 126.24L858.706 142.4L832.392 170.803L858.706 199.177L823.543 215.366L836.976 251.66L798.302 253.14L796.823 291.813L760.528 278.381L744.339 313.543L715.965 287.229L687.562 313.543L671.402 278.381L635.079 291.813L633.628 253.14L594.926 251.66L608.388 215.366L573.196 199.177L599.51 170.803L573.196 142.4L608.388 126.24L594.926 89.9163L633.628 88.4657L635.079 49.7633L671.402 63.225L687.562 28.033L715.965 54.3472Z\" fill=\"#DF0869\"/><path d=\"M419.277 54.8179C420.722 52.3155 423.392 50.7739 426.282 50.7739H555.633C558.523 50.7739 561.193 52.3155 562.638 54.818L627.313 166.84C628.758 169.342 628.758 172.425 627.313 174.928L562.638 286.949C561.193 289.452 558.523 290.993 555.633 290.993H426.282C423.392 290.993 420.722 289.452 419.277 286.949L354.601 174.928C353.157 172.425 353.157 169.342 354.601 166.84L419.277 54.8179Z\" fill=\"#FDBB11\" fill-opacity=\"0.9\"/><path d=\"M443.146 157.149C445.049 157.149 446.77 157.466 448.31 158.1C449.85 158.734 451.073 159.629 451.978 160.784C452.907 161.916 453.428 163.196 453.541 164.622H452.08C451.967 163.513 451.526 162.494 450.756 161.565C450.008 160.637 448.978 159.901 447.664 159.357C446.351 158.791 444.845 158.508 443.146 158.508C441.402 158.508 439.896 158.746 438.628 159.221C437.36 159.674 436.386 160.308 435.707 161.124C435.05 161.916 434.722 162.833 434.722 163.875C434.722 164.985 435.027 165.925 435.639 166.695C436.273 167.442 437.224 168.087 438.492 168.631C439.783 169.174 441.482 169.684 443.588 170.16C447.143 170.952 449.702 171.937 451.265 173.115C452.85 174.293 453.643 175.867 453.643 177.837C453.643 179.309 453.179 180.6 452.25 181.709C451.322 182.819 450.053 183.668 448.446 184.257C446.86 184.869 445.083 185.174 443.112 185.174C441.142 185.174 439.376 184.835 437.813 184.155C436.25 183.498 434.993 182.559 434.042 181.336C433.114 180.113 432.582 178.72 432.446 177.157H433.906C434.042 178.448 434.495 179.603 435.265 180.622C436.058 181.619 437.134 182.4 438.492 182.966C439.851 183.532 441.402 183.816 443.146 183.816C444.89 183.816 446.441 183.566 447.8 183.068C449.182 182.57 450.257 181.879 451.027 180.996C451.797 180.113 452.182 179.105 452.182 177.973C452.182 176.772 451.843 175.787 451.163 175.017C450.506 174.225 449.499 173.545 448.14 172.979C446.781 172.413 444.924 171.858 442.569 171.315C439.33 170.567 436.964 169.627 435.469 168.495C433.997 167.363 433.261 165.823 433.261 163.875C433.261 162.516 433.669 161.327 434.484 160.308C435.322 159.289 436.488 158.508 437.983 157.964C439.477 157.421 441.199 157.149 443.146 157.149ZM459.458 157.115C459.798 157.115 460.081 157.228 460.307 157.455C460.534 157.681 460.647 157.964 460.647 158.304C460.647 158.644 460.534 158.927 460.307 159.153C460.081 159.38 459.798 159.493 459.458 159.493C459.119 159.493 458.835 159.38 458.609 159.153C458.383 158.927 458.269 158.644 458.269 158.304C458.269 157.964 458.383 157.681 458.609 157.455C458.835 157.228 459.119 157.115 459.458 157.115ZM460.172 184.597H458.745V165.574H460.172V184.597ZM466.408 165.574H467.835V169.752C468.265 168.62 469.046 167.567 470.179 166.593C471.334 165.596 472.84 165.098 474.697 165.098C476.282 165.098 477.607 165.585 478.671 166.559C479.758 167.51 480.472 168.823 480.811 170.499C481.332 168.869 482.238 167.567 483.529 166.593C484.82 165.596 486.337 165.098 488.081 165.098C489.281 165.098 490.368 165.415 491.342 166.049C492.339 166.661 493.12 167.533 493.686 168.665C494.252 169.797 494.535 171.088 494.535 172.537V184.597H493.109V172.775C493.109 170.828 492.622 169.288 491.648 168.155C490.674 167 489.383 166.423 487.775 166.423C486.575 166.423 485.465 166.797 484.446 167.544C483.45 168.291 482.657 169.288 482.068 170.533C481.479 171.756 481.185 173.058 481.185 174.44V184.597H479.758V173.013C479.758 170.975 479.271 169.367 478.298 168.189C477.324 167.012 476.033 166.423 474.425 166.423C473.247 166.423 472.149 166.808 471.13 167.578C470.111 168.325 469.307 169.31 468.718 170.533C468.129 171.756 467.835 173.036 467.835 174.372V184.597H466.408V165.574ZM500.245 165.574H501.672V170.126C501.944 169.356 502.442 168.586 503.167 167.816C503.914 167.046 504.865 166.4 506.02 165.879C507.175 165.358 508.455 165.098 509.859 165.098C511.603 165.098 513.177 165.54 514.581 166.423C515.985 167.283 517.083 168.484 517.876 170.024C518.691 171.541 519.099 173.228 519.099 175.085C519.099 176.942 518.691 178.641 517.876 180.181C517.083 181.698 515.985 182.887 514.581 183.748C513.177 184.631 511.603 185.072 509.859 185.072C508.455 185.072 507.175 184.812 506.02 184.291C504.865 183.77 503.914 183.125 503.167 182.355C502.442 181.585 501.944 180.815 501.672 180.045V192.818H500.245V165.574ZM509.757 183.748C511.32 183.748 512.701 183.363 513.901 182.593C515.102 181.845 516.03 180.815 516.687 179.501C517.344 178.188 517.672 176.716 517.672 175.085C517.672 173.455 517.344 171.983 516.687 170.669C516.03 169.356 515.102 168.325 513.901 167.578C512.701 166.808 511.32 166.423 509.757 166.423C508.194 166.423 506.79 166.808 505.545 167.578C504.322 168.325 503.359 169.367 502.657 170.703C501.978 172.017 501.638 173.477 501.638 175.085C501.638 176.693 501.978 178.165 502.657 179.501C503.359 180.815 504.322 181.845 505.545 182.593C506.79 183.363 508.194 183.748 509.757 183.748ZM525.756 184.597H524.33V156.945H525.756V184.597ZM540.214 185.072C538.47 185.072 536.896 184.631 535.492 183.748C534.088 182.887 532.978 181.698 532.163 180.181C531.37 178.663 530.974 176.965 530.974 175.085C530.974 173.206 531.37 171.507 532.163 169.99C532.978 168.472 534.088 167.283 535.492 166.423C536.896 165.54 538.47 165.098 540.214 165.098C541.957 165.098 543.531 165.54 544.935 166.423C546.34 167.283 547.438 168.472 548.231 169.99C549.046 171.507 549.453 173.206 549.453 175.085C549.453 175.402 549.442 175.617 549.42 175.731H532.434C532.525 177.248 532.91 178.618 533.589 179.841C534.269 181.064 535.175 182.015 536.307 182.695C537.462 183.397 538.764 183.748 540.214 183.748C541.867 183.748 543.305 183.374 544.528 182.627C545.773 181.902 546.611 180.962 547.042 179.807H548.604C548.061 181.347 547.03 182.604 545.513 183.578C544.018 184.574 542.252 185.072 540.214 185.072ZM547.993 174.406C547.902 172.888 547.517 171.53 546.838 170.329C546.158 169.106 545.241 168.155 544.086 167.476C542.954 166.774 541.663 166.423 540.214 166.423C538.764 166.423 537.462 166.774 536.307 167.476C535.175 168.155 534.269 169.106 533.589 170.329C532.91 171.53 532.525 172.888 532.434 174.406H547.993Z\" fill=\"black\"/><path d=\"M670.817 171.213L665.212 177.191V184.597H663.751V157.76H665.212V175.153L681.518 157.76H683.488L671.802 170.194L684.337 184.597H682.401L670.817 171.213ZM689.341 157.115C689.681 157.115 689.964 157.228 690.19 157.455C690.417 157.681 690.53 157.964 690.53 158.304C690.53 158.644 690.417 158.927 690.19 159.153C689.964 159.38 689.681 159.493 689.341 159.493C689.001 159.493 688.718 159.38 688.492 159.153C688.265 158.927 688.152 158.644 688.152 158.304C688.152 157.964 688.265 157.681 688.492 157.455C688.718 157.228 689.001 157.115 689.341 157.115ZM690.054 184.597H688.628V165.574H690.054V184.597ZM704.885 166.898H700.265V184.597H698.839V166.898H694.219V165.574H698.839V159.663H700.265V165.574H704.885V166.898ZM715.963 165.098C717.458 165.098 718.806 165.324 720.006 165.777C721.206 166.208 722.157 166.808 722.859 167.578C723.561 168.325 723.924 169.152 723.946 170.058H722.52C722.497 169.378 722.18 168.755 721.569 168.189C720.98 167.623 720.187 167.182 719.191 166.864C718.194 166.547 717.084 166.389 715.862 166.389C714.684 166.389 713.619 166.547 712.668 166.864C711.717 167.182 710.97 167.623 710.426 168.189C709.883 168.755 709.611 169.378 709.611 170.058C709.611 170.828 709.792 171.484 710.155 172.028C710.54 172.571 711.242 173.036 712.261 173.421C713.28 173.806 714.729 174.111 716.609 174.338C719.417 174.655 721.421 175.255 722.622 176.138C723.844 177.022 724.456 178.165 724.456 179.569C724.456 180.702 724.094 181.675 723.369 182.491C722.644 183.329 721.648 183.963 720.38 184.393C719.111 184.846 717.696 185.072 716.133 185.072C714.457 185.072 713.008 184.835 711.785 184.359C710.585 183.883 709.645 183.249 708.966 182.457C708.309 181.664 707.924 180.792 707.811 179.841H709.271C709.339 180.498 709.634 181.132 710.155 181.743C710.675 182.332 711.445 182.819 712.465 183.204C713.484 183.589 714.741 183.782 716.235 183.782C717.526 183.782 718.681 183.6 719.7 183.238C720.742 182.898 721.557 182.411 722.146 181.777C722.735 181.143 723.029 180.43 723.029 179.637C723.029 178.89 722.814 178.267 722.384 177.769C721.953 177.248 721.217 176.806 720.176 176.444C719.134 176.082 717.673 175.787 715.794 175.561C713.031 175.221 711.072 174.61 709.917 173.726C708.762 172.843 708.184 171.666 708.184 170.194C708.184 169.174 708.513 168.28 709.169 167.51C709.849 166.74 710.777 166.151 711.955 165.743C713.133 165.313 714.469 165.098 715.963 165.098ZM746.549 178.482C746.028 180.453 744.987 182.038 743.424 183.238C741.884 184.461 740.095 185.072 738.057 185.072C736.268 185.072 734.648 184.631 733.199 183.748C731.75 182.887 730.606 181.698 729.768 180.181C728.953 178.641 728.545 176.942 728.545 175.085C728.545 173.228 728.953 171.541 729.768 170.024C730.583 168.484 731.704 167.283 733.131 166.423C734.58 165.54 736.188 165.098 737.955 165.098C739.993 165.098 741.782 165.698 743.322 166.898C744.885 168.099 745.949 169.673 746.515 171.62H745.055C744.534 170.058 743.639 168.801 742.371 167.85C741.125 166.898 739.653 166.423 737.955 166.423C736.415 166.423 735.033 166.808 733.81 167.578C732.61 168.325 731.67 169.356 730.991 170.669C730.312 171.983 729.972 173.455 729.972 175.085C729.972 176.716 730.312 178.188 730.991 179.501C731.67 180.815 732.61 181.845 733.81 182.593C735.033 183.363 736.415 183.748 737.955 183.748C739.653 183.748 741.148 183.261 742.439 182.287C743.73 181.313 744.613 180.045 745.089 178.482H746.549ZM751.691 156.945H753.118V170.295C753.322 169.593 753.763 168.846 754.443 168.053C755.122 167.238 756.017 166.547 757.126 165.981C758.259 165.392 759.55 165.098 760.999 165.098C762.448 165.098 763.739 165.438 764.872 166.117C766.027 166.797 766.921 167.77 767.555 169.039C768.189 170.284 768.506 171.722 768.506 173.353V184.597H767.08V173.591C767.08 171.303 766.513 169.537 765.381 168.291C764.249 167.046 762.686 166.423 760.693 166.423C759.334 166.423 758.066 166.83 756.889 167.646C755.734 168.438 754.816 169.48 754.137 170.771C753.458 172.039 753.118 173.341 753.118 174.678V184.597H751.691V156.945Z\" fill=\"black\"/></g><g><path d=\"M51.1924 330.957C79.4651 348.798 110.998 349.613 121.622 332.776C132.246 315.939 117.94 287.828 89.6669 269.987C61.3942 252.146 29.8618 251.331 19.2373 268.168C8.61289 285.005 22.9197 313.116 51.1924 330.957Z\" fill=\"#DF0869\"/><g><mask id=\"ssm1\" style=\"mask-type:luminance\" maskUnits=\"userSpaceOnUse\" x=\"19\" y=\"259\" width=\"103\" height=\"82\"><g><path d=\"M118.171 330.598C108.749 345.529 79.7364 344.144 53.3697 327.506C27.003 310.868 13.2663 285.276 22.688 270.346C32.1096 255.415 61.1218 256.799 87.4886 273.438C113.856 290.076 127.592 315.667 118.171 330.598Z\" fill=\"white\"/></g></mask><g mask=\"url(#ssm1)\"><path d=\"M118.171 330.598C108.749 345.529 79.7364 344.144 53.3697 327.506C27.003 310.868 13.2663 285.276 22.688 270.346C32.1096 255.415 61.1218 256.799 87.4886 273.438C113.856 290.076 127.592 315.667 118.171 330.598Z\" stroke=\"white\" stroke-width=\"1.36028\"/></g></g><path d=\"M64.7492 285.054L52.9165 303.806L48.729 301.163L53.5347 293.548L45.2519 288.321L40.4462 295.937L36.2588 293.294L48.0915 274.543L52.2789 277.185L47.5894 284.617L55.8722 289.843L60.5618 282.412L64.7492 285.054ZM65.2381 312.224C63.3208 311.015 61.8586 309.491 60.8514 307.655C59.8499 305.843 59.3814 303.918 59.446 301.878C59.5203 299.823 60.1478 297.86 61.3287 295.989C62.5095 294.118 64.0065 292.714 65.8197 291.778C67.6426 290.826 69.5871 290.413 71.6533 290.537C73.7445 290.656 75.7488 291.32 77.6661 292.53C79.5834 293.74 81.038 295.258 82.0298 297.085C83.0466 298.906 83.5179 300.844 83.4437 302.899C83.3791 304.939 82.7564 306.894 81.5755 308.765C80.3947 310.637 78.8928 312.048 77.07 312.999C75.2568 313.936 73.3095 314.337 71.2279 314.203C69.152 314.094 67.1554 313.434 65.2381 312.224ZM67.6192 308.451C68.7389 309.158 69.9158 309.536 71.1498 309.585C72.3839 309.635 73.5444 309.359 74.6313 308.758C75.7433 308.152 76.6622 307.273 77.3881 306.123C78.1237 304.957 78.5212 303.75 78.5804 302.5C78.655 301.261 78.4043 300.094 77.8284 299.002C77.2526 297.909 76.4048 297.01 75.285 296.303C74.1653 295.596 72.9884 295.218 71.7544 295.169C70.5203 295.119 69.3522 295.39 68.2499 295.981C67.163 296.582 66.2517 297.466 65.5161 298.631C64.7902 299.782 64.3851 300.984 64.3008 302.239C64.2416 303.489 64.4999 304.66 65.0758 305.752C65.6517 306.845 66.4995 307.745 67.6192 308.451ZM102.105 313.806L96.0077 309.959L86.5125 325.006L82.3251 322.363L91.8203 307.316L85.7232 303.469L88.0607 299.765L104.442 310.102L102.105 313.806Z\" fill=\"white\"/></g><g><path d=\"M1003.55 298.839C1007.23 298.353 1010.94 299.35 1013.87 301.608L1027.38 311.97C1031.84 315.4 1038.05 315.4 1042.5 311.97L1056.52 301.209C1059.14 299.201 1062.44 298.315 1065.71 298.752L1083.24 301.059C1088.81 301.795 1094.19 298.69 1096.35 293.49L1103.09 277.178C1104.35 274.123 1106.77 271.704 1109.83 270.444L1126.14 263.698C1131.34 261.553 1134.44 256.166 1133.7 250.592L1131.49 233.695C1131 230.016 1132 226.3 1134.25 223.369L1144.62 209.864C1148.04 205.4 1148.04 199.189 1144.62 194.737L1133.85 180.721C1131.85 178.102 1130.96 174.797 1131.4 171.53L1133.7 153.997C1134.44 148.423 1131.34 143.048 1126.14 140.891L1109.83 134.144C1106.77 132.885 1104.35 130.466 1103.09 127.41L1096.35 111.099C1094.2 105.899 1088.81 102.794 1083.24 103.53L1065.71 105.837C1062.44 106.286 1059.14 105.4 1056.53 103.405L1042.51 92.6434C1038.05 89.214 1031.84 89.214 1027.39 92.6434L1013.37 103.405C1010.75 105.4 1007.45 106.286 1004.18 105.862L986.651 103.555C981.077 102.819 975.703 105.924 973.546 111.124L966.812 127.435C965.54 130.478 963.121 132.897 960.079 134.169L943.768 140.903C938.568 143.061 935.464 148.435 936.199 154.01L938.506 171.543C938.93 174.81 938.045 178.115 936.05 180.721L925.288 194.737C921.859 199.202 921.859 205.412 925.288 209.864L936.05 223.88C938.057 226.499 938.943 229.804 938.506 233.071L936.199 250.604C935.464 256.178 938.568 261.553 943.768 263.71L960.079 270.457C963.134 271.716 965.553 274.136 966.812 277.191L973.558 293.502C975.703 298.702 981.09 301.807 986.664 301.071L1003.55 298.839Z\" fill=\"#FDBB11\"/><g><mask id=\"ssm2\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"922\" y=\"90\" width=\"226\" height=\"225\"><g><path d=\"M1003.55 298.839C1007.23 298.353 1010.94 299.35 1013.87 301.608L1027.38 311.97C1031.84 315.4 1038.05 315.4 1042.5 311.97L1056.52 301.209C1059.14 299.201 1062.44 298.315 1065.71 298.752L1083.24 301.059C1088.81 301.795 1094.19 298.69 1096.35 293.489L1103.09 277.178C1104.35 274.123 1106.77 271.704 1109.83 270.444L1126.14 263.698C1131.34 261.553 1134.44 256.166 1133.7 250.592L1131.49 233.695C1131 230.016 1132 226.3 1134.25 223.369L1144.62 209.864C1148.04 205.4 1148.04 199.189 1144.62 194.737L1133.85 180.721C1131.85 178.102 1130.96 174.797 1131.4 171.53L1133.7 153.997C1134.44 148.423 1131.34 143.048 1126.14 140.891L1109.83 134.144C1106.77 132.885 1104.35 130.466 1103.09 127.41L1096.35 111.099C1094.2 105.899 1088.81 102.794 1083.24 103.53L1065.71 105.837C1062.44 106.286 1059.14 105.4 1056.53 103.405L1042.51 92.6434C1038.05 89.214 1031.84 89.214 1027.39 92.6434L1013.37 103.405C1010.75 105.4 1007.45 106.286 1004.18 105.862L986.651 103.555C981.077 102.819 975.703 105.924 973.546 111.124L966.812 127.435C965.54 130.478 963.121 132.897 960.079 134.169L943.768 140.903C938.568 143.061 935.464 148.435 936.199 154.01L938.506 171.543C938.93 174.81 938.045 178.115 936.05 180.721L925.288 194.737C921.859 199.202 921.859 205.412 925.288 209.864L936.05 223.88C938.057 226.499 938.943 229.804 938.506 233.071L936.199 250.604C935.464 256.178 938.568 261.553 943.768 263.71L960.079 270.457C963.134 271.716 965.553 274.136 966.812 277.191L973.558 293.502C975.703 298.702 981.09 301.807 986.664 301.071L1003.55 298.839Z\" fill=\"#FDBB11\"/></g></mask><g mask=\"url(#ssm2)\"><g><path id=\"yk-star\" d=\"M1034.95 146.189V202.307M1034.95 202.307V258.425M1034.95 202.307L1074.63 162.626M1034.95 202.307L995.27 241.988M1034.95 202.307H1091.07M1034.95 202.307H978.833M1034.95 202.307L1074.63 241.988M1034.95 202.307L995.27 162.626\" stroke=\"#288736\" stroke-width=\"26.1013\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g><g><path d=\"M1041.7 170.111C1046.06 167.6 1051.49 170.739 1051.49 175.762V361.118C1051.49 366.141 1046.06 369.281 1041.7 366.769L881.181 274.091C876.831 271.58 876.831 265.301 881.181 262.789L1041.7 170.111Z\" fill=\"#DF0869\"/><g><path d=\"M1004.38 226.703C1009.01 229.377 1015.45 226.889 1018.76 221.146C1022.08 215.404 1021.01 208.581 1016.38 205.907C1011.75 203.233 1005.31 205.721 1001.99 211.464C998.678 217.206 999.745 224.029 1004.38 226.703Z\" fill=\"white\"/><path d=\"M1021.15 236.385C1025.78 239.059 1032.22 236.571 1035.53 230.828C1038.85 225.086 1037.78 218.263 1033.15 215.589C1028.52 212.915 1022.08 215.403 1018.76 221.146C1015.45 226.888 1016.51 233.711 1021.15 236.385Z\" fill=\"white\"/><g clip-path=\"url(#ssc-k)\"><g id=\"yk-pupils\"><path d=\"M1009.33 225.091C1012.29 226.803 1016.43 225.186 1018.57 221.481C1020.7 217.777 1020.04 213.386 1017.07 211.675C1014.11 209.963 1009.97 211.58 1007.83 215.285C1005.69 218.989 1006.36 223.38 1009.33 225.091Z\" fill=\"black\"/><path d=\"M1026.11 234.774C1029.07 236.486 1033.21 234.869 1035.35 231.164C1037.48 227.46 1036.82 223.069 1033.85 221.358C1030.89 219.646 1026.75 221.263 1024.61 224.968C1022.47 228.672 1023.14 233.063 1026.11 234.774Z\" fill=\"black\"/></g></g></g></g></g></g></g></g></g><g><mask id=\"ssm3\" style=\"mask-type:luminance\" maskUnits=\"userSpaceOnUse\" x=\"21\" y=\"14\" width=\"225\" height=\"225\"><g><path d=\"M245.471 14H21V238.471H245.471V14Z\" fill=\"white\"/></g></mask><g mask=\"url(#ssm3)\"><g><path d=\"M133.247 34.6885L155.555 14L168.283 41.6683L196.818 31.0845L197.981 61.5128L228.387 62.6533L217.826 91.2111L245.471 103.916L224.783 126.247L245.471 148.555L217.826 161.283L228.387 189.818L197.981 190.981L196.818 221.387L168.283 210.826L155.555 238.471L133.247 217.783L110.916 238.471L98.2111 210.826L69.6533 221.387L68.5128 190.981L38.0845 189.818L48.6683 161.283L21 148.555L41.6885 126.247L21 103.916L48.6683 91.2111L38.0845 62.6533L68.5128 61.5128L69.6533 31.0845L98.2111 41.6683L110.916 14L133.247 34.6885Z\" fill=\"#DF0869\"/><g><mask id=\"ssm4\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"21\" y=\"14\" width=\"225\" height=\"225\"><g><path d=\"M133.247 34.6885L155.555 14L168.283 41.6683L196.818 31.0845L197.981 61.5128L228.387 62.6533L217.826 91.2111L245.471 103.916L224.783 126.247L245.471 148.555L217.826 161.283L228.387 189.818L197.981 190.981L196.818 221.387L168.283 210.826L155.555 238.471L133.247 217.783L110.916 238.471L98.2111 210.826L69.6533 221.387L68.5128 190.981L38.0845 189.818L48.6683 161.283L21 148.555L41.6885 126.247L21 103.916L48.6683 91.2111L38.0845 62.6533L68.5128 61.5128L69.6533 31.0845L98.2111 41.6683L110.916 14L133.247 34.6885Z\" fill=\"#DF0869\"/></g></mask><g mask=\"url(#ssm4)\"><g><path d=\"M99.3037 68.8127L110.857 98.8511C112.477 103.061 113.286 105.167 114.545 106.937C115.661 108.507 117.033 109.878 118.602 110.994C120.373 112.253 122.478 113.063 126.688 114.682L156.727 126.236L126.688 137.789C122.478 139.408 120.373 140.218 118.602 141.477C117.033 142.593 115.661 143.964 114.545 145.534C113.286 147.304 112.477 149.41 110.857 153.62L99.3037 183.658L87.7505 153.62C86.1311 149.41 85.3214 147.304 84.0623 145.534C82.9463 143.964 81.5751 142.593 80.0057 141.477C78.2349 140.218 76.1297 139.408 71.9193 137.789L41.8809 126.236L71.9193 114.682C76.1297 113.063 78.2349 112.253 80.0057 110.994C81.5751 109.878 82.9463 108.507 84.0623 106.937C85.3214 105.167 86.1311 103.061 87.7505 98.8511L99.3037 68.8127Z\" fill=\"#FDBB11\"/><g><g><path d=\"M133.236 80.5582C158.463 80.5582 178.913 60.1078 178.913 34.881C178.913 9.65418 158.463 -10.7962 133.236 -10.7962C108.009 -10.7962 87.5586 9.65418 87.5586 34.881C87.5586 60.1078 108.009 80.5582 133.236 80.5582Z\" fill=\"#885DC1\"/><path d=\"M133.236 171.913C158.463 171.913 178.913 151.463 178.913 126.236C178.913 101.009 158.463 80.5588 133.236 80.5588C108.009 80.5588 87.5586 101.009 87.5586 126.236C87.5586 151.463 108.009 171.913 133.236 171.913Z\" fill=\"#885DC1\"/><path d=\"M133.236 263.267C158.463 263.267 178.913 242.817 178.913 217.59C178.913 192.363 158.463 171.913 133.236 171.913C108.009 171.913 87.5586 192.363 87.5586 217.59C87.5586 242.817 108.009 263.267 133.236 263.267Z\" fill=\"#885DC1\"/></g><path d=\"M144.184 18.413C145.906 18.9433 147.99 17.1395 148.839 14.3841C149.687 11.6287 148.979 8.9651 147.257 8.43481C145.535 7.90452 143.451 9.70833 142.602 12.4637C141.754 15.2191 142.462 17.8827 144.184 18.413Z\" fill=\"black\"/><path d=\"M159.931 23.0572C161.653 23.5875 163.737 21.7837 164.586 19.0283C165.434 16.2729 164.726 13.6093 163.004 13.079C161.282 12.5487 159.198 14.3525 158.349 17.1079C157.501 19.8633 158.209 22.5269 159.931 23.0572Z\" fill=\"black\"/><path d=\"M123.448 203.234C125.25 203.234 126.711 200.897 126.711 198.014C126.711 195.131 125.25 192.794 123.448 192.794C121.646 192.794 120.186 195.131 120.186 198.014C120.186 200.897 121.646 203.234 123.448 203.234Z\" fill=\"black\"/><path d=\"M140.414 203.234C142.216 203.234 143.677 200.897 143.677 198.014C143.677 195.131 142.216 192.794 140.414 192.794C138.612 192.794 137.151 195.131 137.151 198.014C137.151 200.897 138.612 203.234 140.414 203.234Z\" fill=\"black\"/><g id=\"yp-eyes\"><path d=\"M97.2019 133.259C98.924 133.789 101.008 131.986 101.856 129.23C102.705 126.475 101.997 123.811 100.274 123.281C98.5523 122.751 96.4684 124.554 95.62 127.31C94.7715 130.065 95.4797 132.729 97.2019 133.259Z\" fill=\"black\"/><path d=\"M112.949 137.903C114.671 138.433 116.755 136.63 117.603 133.874C118.452 131.119 117.744 128.455 116.021 127.925C114.299 127.395 112.216 129.198 111.367 131.954C110.519 134.709 111.227 137.373 112.949 137.903Z\" fill=\"black\"/></g></g></g></g></g></g></g></g><g><mask id=\"ssm5\" style=\"mask-type:luminance\" maskUnits=\"userSpaceOnUse\" x=\"148\" y=\"301\" width=\"227\" height=\"227\"><g><path d=\"M374.064 301.786H148.288V527.563H374.064V301.786Z\" fill=\"white\"/></g></mask><g mask=\"url(#ssm5)\"><g><path d=\"M364.948 383.614C360.845 380.653 355.763 379.498 350.857 380.314C355.098 377.717 358.185 373.525 359.339 368.594C361.724 358.48 355.462 348.353 345.36 345.957C340.442 344.79 335.297 345.668 331.08 348.303C334.004 344.288 335.247 339.231 334.443 334.224C332.775 323.972 323.112 316.995 312.86 318.664C307.866 319.48 303.462 322.253 300.575 326.293C301.742 321.462 300.952 316.317 298.292 312.013C292.833 303.179 281.238 300.431 272.392 305.902C268.088 308.563 265.076 312.816 263.959 317.66C263.181 312.754 260.483 308.299 256.38 305.338C247.948 299.264 236.19 301.172 230.116 309.592C227.155 313.695 226.001 318.777 226.816 323.683C224.219 319.442 220.028 316.355 215.096 315.201C204.982 312.816 194.856 319.078 192.459 329.18C191.292 334.098 192.17 339.243 194.805 343.46C190.79 340.536 185.733 339.293 180.726 340.097C170.474 341.765 163.497 351.428 165.166 361.68C165.982 366.674 168.755 371.078 172.796 373.965C167.964 372.798 162.82 373.588 158.516 376.248C149.694 381.719 146.959 393.314 152.417 402.161C155.077 406.465 159.331 409.476 164.175 410.593C159.268 411.371 154.814 414.069 151.852 418.172C145.779 426.605 147.686 438.363 156.106 444.436C160.21 447.397 165.292 448.552 170.198 447.736C165.957 450.334 162.87 454.525 161.715 459.456C159.331 469.57 165.593 479.697 175.694 482.094C180.613 483.261 185.745 482.382 189.974 479.747C187.051 483.763 185.808 488.82 186.624 493.814C188.293 504.066 197.955 511.043 208.207 509.374C213.201 508.558 217.606 505.785 220.504 501.744C219.337 506.576 220.128 511.733 222.788 516.037C228.247 524.871 239.841 527.619 248.688 522.148C252.992 519.488 256.004 515.234 257.12 510.39C257.898 515.297 260.596 519.751 264.7 522.713C273.132 528.786 284.89 526.879 290.963 518.459C293.925 514.355 295.079 509.273 294.264 504.367C296.861 508.608 301.052 511.695 305.984 512.85C316.098 515.234 326.224 508.972 328.621 498.871C329.788 493.952 328.91 488.82 326.274 484.591C330.29 487.515 335.347 488.757 340.341 487.941C350.593 486.272 357.57 476.61 355.901 466.358C355.085 461.364 352.312 456.959 348.272 454.061C353.103 455.228 358.26 454.437 362.564 451.777C371.398 446.318 374.146 434.724 368.675 425.877C366.015 421.573 361.761 418.561 356.918 417.445C361.824 416.667 366.279 413.969 369.24 409.865C375.288 401.458 373.381 389.7 364.948 383.614Z\" fill=\"#288736\"/><g><mask id=\"ssm6\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"148\" y=\"301\" width=\"225\" height=\"226\"><g><path d=\"M364.948 383.614C360.845 380.653 355.763 379.498 350.857 380.314C355.098 377.717 358.185 373.525 359.339 368.594C361.724 358.48 355.462 348.353 345.36 345.957C340.442 344.79 335.297 345.668 331.08 348.303C334.004 344.288 335.247 339.231 334.443 334.224C332.775 323.972 323.112 316.995 312.86 318.664C307.866 319.48 303.462 322.253 300.575 326.293C301.742 321.462 300.952 316.317 298.292 312.013C292.833 303.179 281.238 300.431 272.392 305.902C268.088 308.563 265.076 312.816 263.959 317.66C263.181 312.754 260.483 308.299 256.38 305.338C247.948 299.264 236.19 301.172 230.116 309.592C227.155 313.695 226.001 318.777 226.816 323.683C224.219 319.442 220.028 316.355 215.096 315.201C204.982 312.816 194.856 319.078 192.459 329.18C191.292 334.098 192.17 339.243 194.805 343.46C190.79 340.536 185.733 339.293 180.726 340.097C170.474 341.765 163.497 351.428 165.166 361.68C165.982 366.674 168.755 371.078 172.796 373.965C167.964 372.798 162.82 373.588 158.516 376.248C149.694 381.719 146.959 393.314 152.417 402.161C155.077 406.465 159.331 409.476 164.175 410.593C159.268 411.371 154.814 414.069 151.852 418.172C145.779 426.605 147.686 438.363 156.106 444.436C160.21 447.397 165.292 448.552 170.198 447.736C165.957 450.334 162.87 454.525 161.715 459.456C159.331 469.57 165.593 479.697 175.694 482.094C180.613 483.261 185.745 482.382 189.974 479.747C187.051 483.763 185.808 488.82 186.624 493.814C188.293 504.066 197.955 511.043 208.207 509.374C213.201 508.558 217.606 505.785 220.504 501.744C219.337 506.576 220.128 511.733 222.788 516.037C228.247 524.871 239.841 527.619 248.688 522.148C252.992 519.488 256.004 515.234 257.12 510.39C257.898 515.297 260.596 519.751 264.7 522.713C273.132 528.786 284.89 526.879 290.963 518.459C293.925 514.355 295.079 509.273 294.264 504.367C296.861 508.608 301.052 511.695 305.984 512.85C316.098 515.234 326.224 508.972 328.621 498.871C329.788 493.952 328.91 488.82 326.274 484.591C330.29 487.515 335.347 488.757 340.341 487.941C350.593 486.272 357.57 476.61 355.901 466.358C355.085 461.364 352.312 456.959 348.272 454.061C353.103 455.228 358.26 454.437 362.564 451.777C371.398 446.318 374.146 434.724 368.675 425.877C366.015 421.573 361.761 418.561 356.918 417.445C361.824 416.667 366.279 413.969 369.24 409.865C375.288 401.458 373.381 389.7 364.948 383.614Z\" fill=\"#288736\"/></g></mask><g mask=\"url(#ssm6)\"><g><path d=\"M153.509 470.219L256.689 648.933C306.039 620.441 322.947 557.333 294.453 507.98C265.965 458.638 202.859 441.727 153.509 470.219Z\" fill=\"#FDBB11\"/><path d=\"M242.866 418.629L346.046 597.343C395.396 568.85 412.303 505.743 383.809 456.39C355.322 407.048 292.216 390.137 242.866 418.629Z\" fill=\"#DF0869\"/><g id=\"yb-body\"><path d=\"M216.152 351.378H304.896C309.221 351.378 312.727 354.884 312.727 359.208V646.323C312.727 650.647 309.221 654.153 304.896 654.153H216.152C211.827 654.153 208.322 650.647 208.322 646.323V359.208C208.322 354.884 211.827 351.378 216.152 351.378Z\" fill=\"#04B6E1\"/><g class=\"yb-blink\"><path d=\"M272.083 374.496C265.699 374.497 260.525 380.006 260.524 386.801C260.524 393.597 265.699 399.106 272.083 399.106C278.467 399.106 283.643 393.597 283.643 386.801C283.642 380.005 278.467 374.496 272.083 374.496ZM249.338 374.496C243.16 374.497 238.151 380.006 238.151 386.801C238.151 393.597 243.16 399.106 249.338 399.106C255.516 399.106 260.524 393.597 260.524 386.801C260.524 380.005 255.516 374.496 249.338 374.496Z\" fill=\"white\"/></g><path d=\"M240.389 373.005H281.405C283.464 373.005 285.134 374.674 285.134 376.734V376.734C285.134 378.793 283.464 380.463 281.405 380.463H240.389C238.329 380.463 236.66 378.793 236.66 376.734C236.66 374.674 238.329 373.005 240.389 373.005Z\" fill=\"black\"/><g class=\"yb-blink\"><path d=\"M259.032 378.226H245.383C244.583 379.952 244.117 381.998 244.117 384.191C244.117 390.369 247.791 395.377 252.321 395.377C256.852 395.377 260.524 390.369 260.524 384.191C260.524 383.941 260.518 383.692 260.506 383.445H260.543C260.531 383.692 260.524 383.941 260.524 384.191C260.525 390.369 264.197 395.377 268.728 395.377C273.258 395.377 276.93 390.369 276.931 384.191C276.931 381.998 276.465 379.952 275.665 378.226H262.762V377.479H259.032V378.226Z\" fill=\"black\"/></g></g></g></g></g></g></g></g><g><path d=\"M789.976 348.115C792.308 344.077 796.616 341.589 801.279 341.589H898.444C903.107 341.589 907.415 344.077 909.747 348.115L958.33 432.263C960.661 436.301 960.661 441.275 958.33 445.313L909.747 529.462C907.415 533.499 903.107 535.987 898.444 535.987H801.279C796.616 535.987 792.308 533.499 789.976 529.462L741.393 445.313C739.062 441.275 739.062 436.301 741.393 432.263L789.976 348.115Z\" fill=\"#885DC1\"/><g><mask id=\"ssm7\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"739\" y=\"341\" width=\"222\" height=\"195\"><g><path d=\"M789.976 348.115C792.308 344.077 796.616 341.589 801.279 341.589H898.444C903.107 341.589 907.415 344.077 909.747 348.115L958.33 432.263C960.661 436.301 960.661 441.275 958.33 445.313L909.747 529.462C907.415 533.499 903.107 535.987 898.444 535.987H801.279C796.616 535.987 792.308 533.499 789.976 529.462L741.393 445.313C739.062 441.275 739.062 436.301 741.393 432.263L789.976 348.115Z\" fill=\"#885DC1\"/></g></mask><g mask=\"url(#ssm7)\"><g><path id=\"ya-star\" d=\"M849.236 496.527L803.936 538.654L808.42 476.772L747.441 467.406L798.32 432.333L767.604 378.527L826.586 396.69L849.236 338.979L871.887 396.69L930.868 378.527L900.115 432.333L951.031 467.406L890.052 476.772L894.537 538.654L849.236 496.527Z\" fill=\"#FDBB11\"/><g><path d=\"M844.859 434.031H843.461C840.578 434.031 838.241 436.368 838.241 439.251V442.39C838.241 445.273 840.578 447.61 843.461 447.61H844.859C847.742 447.61 850.079 445.273 850.079 442.39V439.251C850.079 436.368 847.742 434.031 844.859 434.031Z\" fill=\"#F4F4F4\"/><path d=\"M901.44 388.572C905.765 388.572 909.27 392.077 909.271 396.402V418.091H838.968C834.643 418.091 831.138 421.597 831.138 425.921V433.876C831.138 438.201 834.643 441.706 838.968 441.706H909.271V479.926C909.271 484.251 905.765 487.756 901.44 487.756H700.46C696.135 487.756 692.63 484.251 692.63 479.926V396.402C692.63 392.077 696.136 388.572 700.46 388.572H901.44Z\" fill=\"#288736\"/><g id=\"ya-eyes\"><path d=\"M867.245 413.958C872.149 413.958 876.124 409.993 876.124 405.102C876.124 400.211 872.149 396.246 867.245 396.246C862.341 396.246 858.366 400.211 858.366 405.102C858.366 409.993 862.341 413.958 867.245 413.958Z\" fill=\"white\"/><path d=\"M885.002 413.958C889.905 413.958 893.88 409.993 893.88 405.102C893.88 400.211 889.905 396.246 885.002 396.246C880.098 396.246 876.123 400.211 876.123 405.102C876.123 409.993 880.098 413.958 885.002 413.958Z\" fill=\"white\"/><g id=\"ya-pupils\"><g clip-path=\"url(#ssc-a2)\"><g class=\"ya-p\"><path d=\"M883.226 411.006C886.495 411.006 889.145 408.363 889.145 405.102C889.145 401.841 886.495 399.198 883.226 399.198C879.957 399.198 877.307 401.841 877.307 405.102C877.307 408.363 879.957 411.006 883.226 411.006Z\" fill=\"black\"/></g></g><g clip-path=\"url(#ssc-a1)\"><g class=\"ya-p\"><path d=\"M869.02 411.006C872.289 411.006 874.939 408.363 874.939 405.102C874.939 401.841 872.289 399.198 869.02 399.198C865.751 399.198 863.101 401.841 863.101 405.102C863.101 408.363 865.751 411.006 869.02 411.006Z\" fill=\"black\"/></g></g></g></g></g></g></g></g></g><path d=\"M418.967 371.429L437.743 420.246C440.374 427.088 441.69 430.51 443.737 433.388C445.55 435.938 447.779 438.167 450.329 439.98C453.207 442.026 456.628 443.342 463.471 445.974L512.288 464.75L463.471 483.526C456.628 486.158 453.207 487.473 450.329 489.52C447.779 491.333 445.55 493.562 443.737 496.112C441.69 498.99 440.374 502.412 437.743 509.254L418.967 558.071L400.191 509.254C397.559 502.412 396.243 498.99 394.197 496.112C392.383 493.562 390.155 491.333 387.604 489.52C384.726 487.473 381.305 486.158 374.463 483.526L325.645 464.75L374.462 445.974C381.305 443.342 384.726 442.026 387.604 439.98C390.155 438.167 392.383 435.938 394.197 433.387C396.243 430.51 397.559 427.088 400.191 420.246L418.967 371.429Z\" fill=\"#FDBB11\"/><path d=\"M1125.69 484.329C1146.2 477.402 1159.9 464.848 1159.9 450.52C1159.89 428.689 1128.14 411 1088.95 411C1049.77 411 1018 428.689 1018 450.511C1018 464.848 1031.71 477.393 1052.22 484.32C1031.71 491.256 1018 503.801 1018 518.139C1018 539.96 1049.77 557.649 1088.95 557.649C1128.14 557.649 1159.9 539.96 1159.9 518.139C1159.89 503.801 1146.2 491.256 1125.69 484.329Z\" fill=\"#885DC1\"/><path d=\"M66.8 483.359C73.3091 478.63 82.123 478.63 88.632 483.359L118.904 505.354C125.413 510.083 128.137 518.465 125.65 526.117L114.087 561.704C111.601 569.356 104.471 574.537 96.4253 574.537H59.0067C50.9611 574.537 43.8305 569.356 41.3442 561.704L29.7813 526.117C27.295 518.465 30.0187 510.083 36.5277 505.354L66.8 483.359Z\" fill=\"#DF0869\"/><path d=\"M1238.71 271.111L1224.79 285.04M1224.79 285.04L1210.86 298.968M1224.79 285.04L1238.71 298.968M1224.79 285.04L1210.86 271.111\" stroke=\"#151618\" stroke-width=\"18.5714\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M561.668 353.786C568.816 341.405 586.687 341.405 593.835 353.786L601.474 367.018C608.622 379.399 599.687 394.875 585.391 394.875H570.112C555.815 394.875 546.88 379.399 554.028 367.018L561.668 353.786Z\" fill=\"#288736\"/><path d=\"M315.357 202.893C315.357 210.329 309.329 216.357 301.893 216.357C294.457 216.357 288.429 210.329 288.429 202.893C288.429 195.457 294.457 189.429 301.893 189.429C309.329 189.429 315.357 195.457 315.357 202.893Z\" stroke=\"#151618\" stroke-width=\"14.8571\"/><g><mask id=\"ssm8\" style=\"mask-type:luminance\" maskUnits=\"userSpaceOnUse\" x=\"568\" y=\"430\" width=\"154\" height=\"150\"><g><path d=\"M721.217 430.857H568.931V579.574H721.217V430.857Z\" fill=\"white\"/></g></mask><g mask=\"url(#ssm8)\"><g><path d=\"M645.074 548.198L611.188 579.574L614.543 533.484L568.931 526.509L606.988 500.386L584.013 460.312L628.131 473.84L645.074 430.857L662.016 473.84L706.134 460.312L683.131 500.386L721.216 526.509L675.604 533.484L678.959 579.574L645.074 548.198Z\" fill=\"#04B6E1\"/></g></g></g></g></g></g></g></svg></div>\n<style>\n  .ss-img { display: block; width: 100%; height: auto; }\n  /* 컨셉 타일: 피그마 1328×665, 안쪽 여백 40 */\n  .ss-tile { background: #EFEFF9; border-radius: 0; padding: 3.012%; }\n  .ss-chars { display: block; width: 100%; height: auto; overflow: visible; }\n  .ss-chars g[id] { transform-box: fill-box; }\n  /* 파란 네모: 키가 줄었다 늘었다 + 눈 깜박 */\n  #yb-body { transform-origin: 50% 100%; animation: ss-squash 2.6s ease-in-out infinite; }\n  .yb-blink { transform-box: fill-box; transform-origin: 50% 50%; animation: ss-blink 4.2s infinite; }\n  /* 분홍 톱니 보라 동그라미: 가운데 눈이 여기저기 */\n  #yp-eyes { animation: ss-look 7s ease-in-out infinite; }\n  /* 노란 꽃 분홍 세모: 초록 별 회전 + 눈동자 굴리기 */\n  #yk-star { transform-box: fill-box; transform-origin: 50% 50%; animation: ss-spin 9s linear infinite; }\n  #yk-pupils { animation: ss-roll 4.6s ease-in-out infinite; }\n  /* 보라 육각 초록 악어: 노란 별 커졌다 작아졌다 + 깜박 + 좌우 */\n  #ya-star { transform-box: fill-box; transform-origin: 50% 55%; animation: ss-pulse 2.8s ease-in-out infinite; }\n  #ya-eyes { transform-origin: 50% 50%; animation: ss-blink 3.7s 1.3s infinite; }\n  .ya-p { animation: ss-side 4s ease-in-out infinite; }\n  @keyframes ss-squash { 0%, 100% { transform: scaleY(1); } 30% { transform: scaleY(.86); } 55% { transform: scaleY(1.04); } 75% { transform: scaleY(.98); } }\n  @keyframes ss-blink { 0%, 90%, 100% { transform: scaleY(1); } 94% { transform: scaleY(.1); } }\n  @keyframes ss-look { 0%, 8%, 100% { transform: translate(0, 0); } 14%, 26% { transform: translate(-6px, 0); } 32%, 44% { transform: translate(18px, 2px); } 50%, 62% { transform: translate(6px, -14px); } 68%, 80% { transform: translate(6px, 14px); } 86%, 94% { transform: translate(0, 0); } }\n  @keyframes ss-spin { to { transform: rotate(360deg); } }\n  @keyframes ss-roll { 0%, 100% { transform: translate(0, 0); } 20% { transform: translate(-1px, -3px); } 40% { transform: translate(-5px, -3px); } 60% { transform: translate(-5px, 1px); } 80% { transform: translate(-2px, 2px); } }\n  @keyframes ss-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(.8); } }\n  @keyframes ss-side { 0%, 15%, 100% { transform: translateX(0); } 30%, 45% { transform: translateX(-3.5px); } 60%, 80% { transform: translateX(3.5px); } }\n  @media (prefers-reduced-motion: reduce) { .ss-chars * { animation: none !important; } }\n</style>",
         "type": "code",
-        "label": "컨셉",
+        "label": "콘셉트",
         "images": [],
         "layout": "1",
         "points": [],
@@ -1299,7 +1801,7 @@
       {
         "id": "s2",
         "body": "기존 홈페이지에서는 공연, 영화, 전시 같은 핵심 콘텐츠를 메인에서 한눈에 보기 어려웠습니다. 이를 Play Now 영역으로 모아 포스터 비율 그대로 크게 보여 주고, 진행 중인 공연은 날짜별, 지역별로 나눠 내 일정과 장소에 맞는 공연을 바로 찾을 수 있게 했습니다.\n\n왼쪽에 고정한 Event&Place 영역은 이벤트와 장소 정보를 늘 보여 주어 원하는 곳으로 바로 이동할 수 있게 했습니다. 유튜브 핫클립, 상상 Place, 상상 아카이브로 이어지는 구성에는 캐릭터를 곳곳에 넣어 페이지 전체를 하나로 묶었습니다.",
-        "html": "<img class=\"ss-img\" src=\"{{1}}\" alt=\"Play Now: 날짜별 공연 포스터 목록\">\n<img class=\"ss-img ss-gap\" src=\"{{2}}\" alt=\"메인 주요 화면: Play Now, 유튜브 핫클립, 상상 Place, 상상 아카이브\">\n<style>\n  .ss-img { display: block; width: 100%; height: auto; }\n  .ss-gap { margin-top: calc(20 * var(--u)); }\n</style>",
+        "html": "<img class=\"ss-img\" src=\"{{1}}\" alt=\"Play Now: 날짜별 공연 포스터 목록\">\n<div class=\"ss-full ss-gap\">\n  <div class=\"ss-win\" data-autoscroll=\"18\"><img src=\"{{2}}\" alt=\"상상마당 메인 PC 전체 화면\"></div>\n</div>\n<style>\n  .ss-full { position: relative; aspect-ratio: 1328 / 756; background: #E0086A; overflow: hidden; }\n  .ss-win { position: absolute; left: 9.036%; top: 9.524%; width: 81.928%; height: 80.952%; overflow: hidden; border-radius: calc(12 * var(--u)); background: #fff; box-shadow: 0 calc(24 * var(--u)) calc(60 * var(--u)) rgba(60, 0, 30, .28); }\n  .ss-win img { display: block; width: 100%; height: auto; }\n  .ss-img { display: block; width: 100%; height: auto; }\n  .ss-gap { margin-top: calc(20 * var(--u)); }\n</style>",
         "type": "code",
         "label": "메인 구성",
         "images": [
@@ -1308,7 +1810,8 @@
             "caption": ""
           },
           {
-            "path": "local:scripts/sample-img/ss-main.webp",
+            "alt": "상상마당 메인 PC 전체 화면",
+            "path": "local:scripts/sample-img/2026-12-07__c33980f7-46a7-486a-856f-58bbd37ed8bd-ss-main-full.webp",
             "caption": ""
           }
         ],
@@ -1318,34 +1821,33 @@
       }
     ],
     "published": true,
-    "sort_order": 14,
+    "sort_order": 22,
     "custom_css": ""
   },
   {
-    "slug": "smart-stroke",
-    "title": "Smart Stroke",
-    "title_br": "Smart\nStroke",
-    "summary": "대한뇌졸중학회 뇌졸중 예후 예측·관리 앱",
-    "description": "Smart Stroke는 대한뇌졸중학회의 뇌졸중 예후 예측·관리 앱입니다. 시민에게는 뇌졸중에 대한 올바른 인식과 위험성을 알리고, 의료진에게는 환자 관리와 처치를 돕고, 환자에게는 혈압·복용 약물 관리와 약물 알람으로 재발 관리를 돕습니다. 2018년 2~3월에 작업해 출시했고, 앱 화면 디자인을 혼자 맡았습니다.",
+    "slug": "shinhyup",
+    "title": "신협사회공헌재단",
+    "title_br": "신협사회\n공헌재단",
+    "summary": "재단의 나눔 사업과 참여 방법을 한눈에 보여 주는 사업관리 홈페이지 제안 시안",
+    "description": "신협사회공헌재단의 재단 사업관리 홈페이지 구축 제안 시안으로, 실제 수주로 이어진 프로젝트입니다. 재단의 나눔 사업과 참여 방법을 한눈에 보여 주는 메인을 각기 다른 분위기의 A·B안으로 나눠, PC와 모바일 화면까지 디자인했습니다.",
     "category": "",
-    "client": "대한뇌졸중학회",
-    "role": "UI 디자인 (디자인 100%)",
-    "period": "2018",
-    "type": "구축",
+    "client": "신협사회공헌재단",
+    "role": "UI/UX 디자인",
+    "period": "",
+    "type": "제안",
     "tags": [],
     "kind": "WORK",
-    "platform": "APP",
+    "platform": "RESPONSIVE WEB",
     "extra_tags": [],
     "filters": [
-      "UX DESIGN",
-      "VISUAL DESIGN"
+      "VISUAL DESIGN",
+      "UX DESIGN"
     ],
     "contribution": "",
     "site_url": "",
     "show_on_wall": false,
-    "show_on_archive": false,
-    "wall_order": 3,
-    "thumbnail": "local:scripts/sample-img/t-smartstroke.webp",
+    "show_on_archive": true,
+    "thumbnail": "local:scripts/sample-img/sh-thumb.webp",
     "sections": [
       {
         "id": "hero",
@@ -1355,8 +1857,8 @@
         "label": "",
         "images": [
           {
-            "alt": "Smart Stroke 주요 화면 목업: 사용자 선택, 메인, 혈압 그래프",
-            "path": "local:scripts/sample-img/sk-hero.webp",
+            "alt": "두 손으로 든 태블릿 속 신협사회공헌재단 메인 화면",
+            "path": "local:scripts/sample-img/sh-hero.webp",
             "caption": ""
           }
         ],
@@ -1366,79 +1868,42 @@
       },
       {
         "id": "s1",
-        "body": "처음 화면에서 일반인인지 의료진인지 고르면 그에 맞는 카테고리로 메뉴가 보이도록 설계했습니다. 환자는 혈압을 기록해 그래프로 흐름을 보고, 복용하는 약을 등록해 알람을 받을 수 있습니다. 자주 쓰는 작업은 플로팅 액션 버튼으로 바로 할 수 있게 하고, 밝고 팬시한 색으로 친근한 이미지를 주도록 했습니다.",
-        "html": "<img class=\"sk-img\" src=\"{{1}}\" alt=\"Smart Stroke 화면 목업: 환자 정보, 플로팅 메뉴, 약물 리스트와 알람, 약물 추가, 약 선택\">\n<div class=\"sk-cs\" aria-label=\"컬러 시스템\">\n  <ul><li class=\"sk-c\" style=\"background:#FFFFFF\"><b>white</b><span>#FFFFFF</span></li><li class=\"sk-c\" style=\"background:#58D3EF\"><b>aqua</b><span>#58D3EF</span></li><li class=\"sk-c sk-w\" style=\"background:#8A86F5\"><b>purple</b><span>#8A86F5</span></li><li class=\"sk-c\" style=\"background:#FFE200\"><b>yellow</b><span>#FFE200</span></li><li class=\"sk-c sk-w\" style=\"background:#5499F4\"><b>blue</b><span>#5499F4</span></li><li class=\"sk-c sk-w\" style=\"background:#3B4D5B\"><b>deep gray</b><span>#3B4D5B</span></li></ul>\n</div>\n<style>\n  .sk-img { display: block; width: 100%; height: auto; }\n  .sk-cs { margin-top: calc(20 * var(--u)); padding: calc(40 * var(--u)); background: #F1F2F6; }\n  .sk-cs ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(12 * var(--u)); }\n  .sk-c { display: flex; flex-direction: column; justify-content: space-between; height: calc(180 * var(--u)); padding: calc(24 * var(--u)); border-radius: calc(14 * var(--u)); box-sizing: border-box; color: #111; }\n  .sk-w { color: #fff; }\n  .sk-c b { font: 700 max(15px, calc(18 * var(--u)))/1.3 var(--ko); }\n  .sk-c span { font: 500 max(12px, calc(14 * var(--u)))/1.3 var(--ko); }\n  @media (max-width: 1023px) {\n    .sk-cs { margin-top: 12px; padding: 16px; }\n    .sk-cs ul { grid-template-columns: 1fr 1fr; gap: 8px; }\n    .sk-c { height: 104px; padding: 16px; border-radius: 12px; }\n  }\n</style>",
+        "body": "A안은 파란 배경에 캐릭터 일러스트를 두어 밝고 친근한 분위기로 만들었습니다. B안은 개인화에 초점을 맞춰, 손을 맞잡은 사진으로 나눔의 의미를 앞세우고 사업 성과를 원형 그래프로 정리해 좀 더 정적이고 정돈된 톤으로 구성했습니다.",
+        "html": "",
+        "type": "basic",
+        "label": "메인 · A·B안",
+        "images": [],
+        "layout": "1",
+        "points": [],
+        "heading": "두 가지 첫 화면을\n제안했습니다."
+      },
+      {
+        "id": "s1v",
+        "body": "",
+        "html": "<style>\n.dt-sec:has(+ .dt-code .sh-ab){margin-bottom:0!important}\n.sh-ab{background:linear-gradient(97deg,#FAF5ED 0%,#E3EAEF 45%,#C5DAEA 100%);border-radius:16px;padding:44px 3.6% 52px;display:grid;grid-template-columns:1fr 1fr;gap:2.4%}\n.sh-ab .lab{font-size:15px;font-weight:600;color:#17171a;margin:0 0 14px}\n.sh-ab .win{aspect-ratio:600/500;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 10px 32px rgba(15,20,31,.12)}\n.sh-ab .win img{width:100%;display:block;animation:shA 12s ease-in-out infinite alternate}\n.sh-ab .win.b img{animation-name:shB;animation-duration:16s}\n.sh-mo{display:block;width:100%;height:auto;border-radius:16px;margin-top:20px}\n@keyframes shA{0%,15%{transform:translateY(0)}85%,100%{transform:translateY(-26.9%)}}\n@keyframes shB{0%,12%{transform:translateY(0)}88%,100%{transform:translateY(-49.9%)}}\n@media (prefers-reduced-motion:reduce){.sh-ab .win{overflow-y:auto}.sh-ab .win img{animation:none}}\n@media (max-width:640px){.sh-ab{grid-template-columns:1fr;row-gap:28px;padding:28px 5%}}\n.sh-ab .win:hover img{animation-play-state:paused}\n</style>\n<div class=\"sh-ab\">\n  <div><p class=\"lab\">A안</p><div class=\"win\" aria-label=\"신협사회공헌재단 메인 A안 (위아래로 천천히 스크롤)\"><img src=\"{{1}}\" alt=\"신협사회공헌재단 메인 A안: 파란 배경과 캐릭터 일러스트\"></div></div>\n  <div><p class=\"lab\">B안</p><div class=\"win b\" aria-label=\"신협사회공헌재단 메인 B안 (위아래로 천천히 스크롤)\"><img src=\"{{2}}\" alt=\"신협사회공헌재단 메인 B안: 손을 맞잡은 사진과 지원사업 운영결과\"></div></div>\n</div>\n<img class=\"sh-mo\" src=\"{{3}}\" alt=\"신협사회공헌재단 모바일 메인 A·B안을 보여 주는 휴대폰 3대\">",
         "type": "code",
-        "label": "구성",
+        "label": "",
         "images": [
           {
-            "path": "local:scripts/sample-img/sk-screens.webp",
+            "path": "local:scripts/sample-img/sh-pcA.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/sh-pcB.webp",
+            "caption": ""
+          },
+          {
+            "path": "local:scripts/sample-img/sh-mobile.webp",
             "caption": ""
           }
         ],
         "layout": "1",
         "points": [],
-        "heading": "사용자에 따라 메뉴를 나누고,\n환자의 매일을 기록하게."
+        "heading": ""
       }
     ],
     "published": true,
-    "sort_order": 15,
-    "custom_css": ""
-  },
-  {
-    "slug": "kocom-wallpad",
-    "title": "Kocom 월패드",
-    "summary": "",
-    "description": "",
-    "category": "",
-    "client": "",
-    "role": "",
-    "period": "2019",
-    "type": "개인 프로젝트",
-    "tags": [],
-    "kind": "NOT WORK",
-    "platform": "",
-    "extra_tags": [],
-    "filters": [
-      "UX DESIGN",
-      "VISUAL DESIGN"
-    ],
-    "contribution": "",
-    "site_url": "",
-    "show_on_wall": false,
-    "show_on_archive": false,
-    "sections": [],
-    "published": false,
-    "sort_order": 16,
-    "custom_css": ""
-  },
-  {
-    "slug": "weekly-chest",
-    "title": "Weekly Chest Cases",
-    "summary": "",
-    "description": "",
-    "category": "",
-    "client": "",
-    "role": "",
-    "period": "2017",
-    "type": "구축",
-    "tags": [],
-    "kind": "WORK",
-    "platform": "APP",
-    "extra_tags": [],
-    "filters": [
-      "UX DESIGN",
-      "VISUAL DESIGN"
-    ],
-    "contribution": "",
-    "site_url": "",
-    "show_on_wall": false,
-    "show_on_archive": false,
-    "wall_order": 3,
-    "thumbnail": "local:scripts/sample-img/t-wcc.webp",
-    "sections": [],
-    "published": false,
-    "sort_order": 17,
+    "sort_order": 23,
     "custom_css": ""
   }
 ]
